@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="monsoon-clothesline-loop-labelled-t monsoon-clothesline-loop-labelled-d" data-card="monsoon-clothesline">
+<title id="monsoon-clothesline-loop-labelled-t">Monsoon Clothesline: labelled side view</title>
+<desc id="monsoon-clothesline-loop-labelled-d">Side cutaway of a balcony. A concrete overhang shelters the inner half. An endless cord loop runs from a drive pulley and gear motor under the overhang to an idler pulley on the outer railing. Shirts are pegged to the loop. A tilted rain comb sensor sits on the outer post. A controller box with battery is fed by a small solar panel on the overhang.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M8 468H792"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="300" y="487">MONSOON CLOTHESLINE · SIDE VIEW</text><text class="sm mt" x="660" y="487">NOT TO SCALE</text>
+<text class="hd" x="30" y="44">LABELLED SIDE VIEW</text>
+<path class="hv" d="M40 90H420V118H40Z"/><rect class="fm" x="40" y="90" width="380" height="28"/><path class="hv" d="M40 90V440H720"/>
+<path class="ln" d="M700 440V300M700 300H540M540 300V440"/><text class="sm mt" x="560" y="460">railing</text>
+<g id="monsoon-clothesline-shelter" class="part" data-part="Shelter canopy"><path class="dsh" d="M420 118L440 140"/><text class="lb" x="250" y="80">SHELTER CANOPY</text><text class="sm mt" x="250" y="62">chajja or folding canopy</text></g>
+<g id="monsoon-clothesline-ctrl" class="part" data-part="Controller and battery"><path class="ln" d="M120 90l14-18h50l-14 18"/><rect class="ln fa" x="60" y="150" width="70" height="46" rx="4"/><path class="th" d="M74 166h42M74 178h30"/><path class="th" d="M150 90V130H96V150"/><text class="lb" x="56" y="222">CONTROLLER</text><text class="lb" x="56" y="238">AND BATTERY</text><text class="sm mt" x="56" y="254">+ 5 W panel</text></g>
+<g id="monsoon-clothesline-drive" class="part" data-part="Drive pulley and geared motor"><circle class="hv fa" cx="180" cy="200" r="20"/><circle class="fs" cx="180" cy="200" r="3"/><rect class="ln fm" x="160" y="150" width="40" height="24"/><text class="lb" x="160" y="296">DRIVE PULLEY</text><text class="lb" x="160" y="312">+ GEAR MOTOR</text><path class="th" d="M180 222V282"/></g>
+<g id="monsoon-clothesline-loop" class="part" data-part="Endless loop line"><path class="ln acc" d="M180 180H650M180 220H650"/><path class="ln acc" d="M590 172l12 8l-12 8M300 212l-12 8l12 8"/><text class="lb" x="400" y="290">ENDLESS LOOP LINE</text><path class="th" d="M450 274V222"/></g>
+<g id="monsoon-clothesline-idler" class="part" data-part="Idler pulley"><circle class="hv" cx="650" cy="200" r="20"/><circle class="fs" cx="650" cy="200" r="3"/><path class="ln" d="M650 220V300"/><text class="lb" x="600" y="140">IDLER PULLEY</text><path class="th" d="M650 146V178"/></g>
+<path class="ln" d="M260 180v8h-14v50h40v-50h-14v-8"/><path class="ln" d="M340 180v6l-20 10v30h40v-30l-20-10"/><path class="ln" d="M520 180v10h-16v44h32v-44h-16v-10"/>
+<g id="monsoon-clothesline-sensor" class="part" data-part="Rain comb sensor"><g transform="rotate(-20 710 263)"><rect class="ln fa" x="690" y="250" width="40" height="26"/><path class="th acc" d="M698 258h24M698 264h24M698 270h24"/></g><text class="lb" x="590" y="360">RAIN COMB</text><text class="lb" x="590" y="376">SENSOR</text><path class="th" d="M660 350L700 280"/></g>
+<path class="th wat" d="M740 200l-6 14M760 230l-6 14M720 160l-6 14M770 170l-6 14"/>
+</svg>

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "monsoon-clothesline",
+  "title": "The Monsoon Clothesline",
+  "tagline": "A balcony washing line that feels the first raindrop and reels your clothes under cover before you reach the door.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["everyday-life-redesigned", "ideas-worth-prototyping"],
+  "tags": ["monsoon", "laundry", "rain sensor", "balcony", "India"],
+  "problem": "Every monsoon, millions of households play the same game: hang the washing on the balcony, watch the sky, and sprint when the first drops fall. Often nobody is home. A load that was nearly dry is soaked again, and in humid weather it may then sit damp for a day.\n\nThe idea is not a dryer. It is a clothesline that knows when to hide.",
+  "users": ["Apartment households who dry clothes on balconies", "Working families who are out when the rain arrives", "Hostels and paying-guest homes with shared lines", "Elderly people who cannot rush to the balcony"],
+  "principle": "An endless-loop clothesline runs between two pulleys: one at the open edge of the balcony, one deep under the overhang (the chajja) or a small folding canopy. Clothes are pegged to the loop, so turning the driven pulley carries every garment along the line like a conveyor.\n\nA rain sensor of the kind used in irrigation shut-offs and car wipers sits on the outer post. When drops bridge its conductive comb, a controller runs a small geared motor and the loop carries the clothes under cover in well under a minute. When the sensor has stayed dry for a set time, the line can roll them back out into the breeze, or simply wait for a human.\n\nThe energy needed is tiny: dragging a few kilograms of laundry three metres on pulleys costs tens of joules, which a palm-sized solar panel and a small battery cover with a huge margin.",
+  "components": [
+    { "name": "Rain comb sensor", "material": "Interleaved copper or nickel-plated traces on a tilted board", "role": "Detects the first raindrops when water bridges the traces" },
+    { "name": "Endless loop line", "material": "UV-stabilised polyester cord with fixed peg clips", "role": "Carries the garments like a conveyor between the two pulleys" },
+    { "name": "Drive pulley and geared motor", "material": "12 V DC gear motor in a sealed housing, nylon pulley", "role": "Turns the loop to pull the clothes inwards or outwards" },
+    { "name": "Idler pulley", "material": "Stainless bracket with nylon sheave", "role": "Holds the far end of the loop at the balcony edge and keeps it taut" },
+    { "name": "Shelter canopy", "material": "Existing chajja or a folding polyester canopy", "role": "Keeps the parked clothes out of the rain" },
+    { "name": "Controller and battery", "material": "Microcontroller, motor driver, small sealed battery, 5 W solar panel", "role": "Reads the sensor, runs the motor and stores solar energy for night storms" }
+  ],
+  "steps": [
+    { "title": "Hang as usual", "text": "Peg clothes onto the loop at the open end of the balcony, where sun and breeze reach them." },
+    { "title": "First drop", "text": "A raindrop bridges the sensor comb. The controller waits a second or two to ignore a single splash from a neighbour's plant." },
+    { "title": "Reel in", "text": "The geared motor turns the drive pulley and the loop carries every garment under the canopy." },
+    { "title": "Wait it out", "text": "The sensor dries. After a dry spell you choose, the line rolls back out, or it stays parked until someone presses the button." }
+  ],
+  "diagrams": [
+    {
+      "id": "loop-labelled",
+      "kind": "labelled",
+      "title": "The loop and its parts",
+      "caption": "Plan of a balcony: the loop runs from the open edge to the sheltered corner. Not to scale.",
+      "alt": "A cutaway of an apartment balcony seen from the side. A concrete overhang shelters the inner part. An endless cord loop runs between a motorised drive pulley under the overhang and an idler pulley on the outer railing, with shirts pegged along it. A small tilted rain sensor with a comb of traces sits on the outer post. A box under the overhang holds the controller and battery, fed by a small solar panel. Labels name each part.",
+      "src": "loop-labelled.svg"
+    },
+    {
+      "id": "rain-steps",
+      "kind": "steps",
+      "title": "From first drop to dry shelter",
+      "caption": "Four panels: hang, detect, reel in, wait.",
+      "alt": "Four comic-style panels. Panel 1: a sunny balcony with clothes on the outer part of the line. Panel 2: a cloud drops one raindrop onto the sensor, which lights up. Panel 3: arrows show the loop moving and the clothes sliding under the overhang while rain falls. Panel 4: rain falls on the empty outer line while the clothes hang dry under cover.",
+      "src": "rain-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "rain-sensor", "text": "Rain sensors are established switching devices, used to shut off irrigation systems in rain and to trigger automatic windscreen wipers in cars.", "status": "referenced", "confidence": "high", "refs": ["wiki-rain-sensor"] },
+    { "id": "humid-evap", "text": "Evaporation, and so drying, slows as the surrounding air approaches saturation; evaporative devices work poorly in high humidity.", "status": "referenced", "confidence": "high", "refs": ["wiki-evap-cooler"] },
+    { "id": "drag-energy", "text": "Pulling about 8 kg of wet laundry 3 m along a pulley line takes on the order of tens of joules, assuming an effective friction coefficient near 0.05 and a 30% efficient motor and gearbox.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "parts-cost", "text": "The parts are commodity hobby electronics, but nobody has priced a weatherproof, child-safe balcony unit built to last several monsoons.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "pinch", "text": "A moving cord and pulleys create a pinch point; a slow drive, a clutch that slips under small loads and covered pulleys should make it safe around children.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-rain-sensor", "title": "Rain sensor", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Rain_sensor", "accessed": "2026-12-24" },
+    { "id": "wiki-evap-cooler", "title": "Evaporative cooler", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Evaporative_cooler", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Detecting rain and moving a cord on pulleys is ordinary physics.", "claimIds": ["rain-sensor"] },
+    "materials": { "state": "open", "reason": "UV-stable cord, sealed gear motors and plated sensor boards are off-the-shelf.", "claimIds": ["rain-sensor"] },
+    "energy": { "state": "open", "reason": "Each retraction costs tens of joules; a 5 W panel refills that in seconds.", "claimIds": ["drag-energy"] },
+    "safety": { "state": "ajar", "reason": "Low voltage is safe, but the moving loop needs a slipping clutch and guarded pulleys.", "claimIds": ["pinch"] },
+    "cost": { "state": "ajar", "reason": "Cheap parts, but a unit that survives years of monsoon has not been priced.", "claimIds": ["parts-cost"] },
+    "ethics": { "state": "open", "reason": "Saves repeated unpaid household work; no data leaves the balcony.", "claimIds": ["humid-evap"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "low",
+  "limitations": [
+    "Wind-driven rain can still reach clothes under a shallow overhang.",
+    "Heavy items such as wet towels and saris add load and sag; the loop must be tensioned for the worst case.",
+    "Housing societies may restrict fixtures on balcony railings.",
+    "It saves the load from rain; it does not dry clothes faster in humid air."
+  ],
+  "trl": [
+    { "component": "Rain sensor switch", "level": 9, "note": "Sold for irrigation and cars.", "claimIds": ["rain-sensor"] },
+    { "component": "Motorised loop clothesline", "level": 3, "note": "Editorial concept; mechanism is simple but untested as a product.", "claimIds": ["drag-energy"] },
+    { "component": "Weatherproof balcony unit", "level": 2, "note": "Durability over a monsoon season unknown.", "claimIds": ["parts-cost"] }
+  ],
+  "energyBudget": {
+    "title": "Energy per rescue",
+    "question": "How much energy does one retraction cost, and how many can a small battery do?",
+    "inputs": [
+      { "key": "mass", "label": "Wet laundry on the line", "unit": "kg", "value": 8, "min": 1, "max": 20, "step": 0.5, "assumption": "A large family load, still wet." },
+      { "key": "mu", "label": "Effective friction coefficient on pulleys", "unit": "", "value": 0.05, "min": 0.01, "max": 0.3, "step": 0.01, "assumption": "Rolling sheaves and a taut cord; a pessimist should raise it." },
+      { "key": "dist", "label": "Distance to shelter", "unit": "m", "value": 3, "min": 1, "max": 6, "step": 0.5, "assumption": "A typical balcony depth plus margin." },
+      { "key": "eff", "label": "Motor and gearbox efficiency", "unit": "", "value": 0.3, "min": 0.1, "max": 0.8, "step": 0.05, "assumption": "Small cheap gear motors are inefficient." },
+      { "key": "batt_wh", "label": "Battery capacity", "unit": "Wh", "value": 24, "min": 5, "max": 100, "step": 1, "assumption": "A 12 V, 2 Ah sealed battery." }
+    ],
+    "outputs": [
+      { "key": "work", "label": "Mechanical work per retraction", "unit": "J", "expr": "mass * 9.81 * mu * dist" },
+      { "key": "elec", "label": "Electrical energy per retraction", "unit": "J", "expr": "work / eff" },
+      { "key": "rescues", "label": "Retractions per full battery", "unit": "", "expr": "batt_wh * 3600 / elec", "digits": 2 }
+    ],
+    "conclusion": "About 40 J per rescue: a small battery could do thousands. Energy is not the problem; weatherproofing and safety are."
+  },
+  "art": {
+    "palette": { "bg": "#e9f1f0", "ink": "#16323b", "accent": "#2a7d9e", "accent2": "#f0b23a" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "raindrop",
+    "layout": "comic"
+  },
+  "relatives": [
+    { "title": "Rain sensor", "url": "https://en.wikipedia.org/wiki/Rain_sensor", "note": "The same switch that stops sprinklers and starts wipers.", "kind": "product" },
+    { "title": "Pulley clothesline", "url": "https://en.wikipedia.org/wiki/Clothes_line", "note": "Pulley-operated washing lines are an old urban design (the article pictures one strung across a street in Leeds); this card only adds a motor and a sensor.", "kind": "history" }
+  ],
+  "smallestExperiment": "String a 3 m loop between two pulleys on a balcony, drive one with a cheap 12 V gear motor and a rain-sensor module from an electronics shop, and log how long it takes to reel in a full wet load and how often false triggers happen over a week of monsoon.",
+  "concepts": ["rain sensor", "clothes drying humidity"],
+  "wikipedia": ["Rain_sensor", "Clothes_line"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

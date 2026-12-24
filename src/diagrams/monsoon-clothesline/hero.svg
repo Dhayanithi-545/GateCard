@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="monsoon-clothesline-hero-t monsoon-clothesline-hero-d" data-card="monsoon-clothesline">
+<title id="monsoon-clothesline-hero-t">Monsoon Clothesline: the washing runs for cover</title>
+<desc id="monsoon-clothesline-hero-d">A cheerful apartment balcony at the moment the monsoon breaks. A grumpy grey cloud drops its first raindrop onto a small sensor on the railing, and a row of shirts, a kurta and socks zip along a looped line towards the concrete overhang, with motion lines behind them. The sensor glows, a little solar panel sits on the overhang, and a cat watches from the doorway.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M440 120H760V150H440Z"/><rect class="fm" x="440" y="120" width="320" height="30"/>
+<path class="hv" d="M750 150V430"/><path class="ln" d="M740 190h-60v200h60"/><circle class="fs" cx="688" cy="300" r="3"/>
+<path class="hv" d="M40 430H760"/><path class="ln" d="M40 360H330M40 360V430M90 360V430M140 360V430M190 360V430M240 360V430M290 360V430"/>
+<g id="monsoon-clothesline-hero-cloud"><path class="hv fbg" d="M40 110q-6-40 34-44q14-34 54-20q36-18 52 18q34 4 26 46Z"/><path class="ln" d="M92 82l14 6M146 82l-14 6"/><path class="ln" d="M104 104q12-8 24 0"/></g>
+<path class="ln wat" d="M118 150c8 10 8 18 0 18c-8 0-8-8 0-18z"/><circle class="fs" cx="115" cy="160" r="1.2"/><circle class="fs" cx="121" cy="160" r="1.2"/>
+<path class="th wat" d="M60 140l-6 14M80 150l-6 14M150 150l-6 14M40 180l-6 14M190 130l-6 14"/>
+<g id="monsoon-clothesline-hero-sensor"><rect class="hv fa" x="96" y="300" width="44" height="30" rx="4"/><path class="th acc" d="M104 308h28M104 315h28M104 322h28"/><path class="ln" d="M118 330v30"/><path class="ln sun" d="M86 296l-10-8M150 296l10-8M118 290v-12"/></g>
+<path class="ln" d="M120 210H660M120 236H660"/><circle class="hv" cx="120" cy="223" r="13"/><circle class="hv fa" cx="660" cy="223" r="13"/>
+<path class="ln acc" d="M330 236v12l-16 6v40h40v-40l-16-6"/><path class="ln" d="M314 260l-12 22M354 260l12 22"/>
+<path class="ln" d="M410 236v8h-18v62h44v-62h-18v-8"/><path class="th" d="M414 252v40"/>
+<path class="ln acc" d="M500 236v6l-24 12v20h48v-20l-24-12"/><path class="ln" d="M476 274l-8 40h64l-8-40"/>
+<path class="ln" d="M580 236v10h10v30h-14l4 10h20M620 236v10h10v30h-14l4 10h20"/>
+<path class="th mut" d="M290 262h-40M290 278h-30M380 270h-40M460 276h-40M560 270h-30"/>
+<text class="xxl" x="250" y="190">WHOOSH!</text>
+<g id="monsoon-clothesline-hero-sun-panel"><path class="ln" d="M560 120l20-24h60l-20 24"/><path class="th" d="M580 96l-20 24M600 96l-20 24M620 96l-20 24"/></g>
+<g id="monsoon-clothesline-hero-cat"><path class="ln" d="M692 390v-30q0-16 16-16q16 0 16 16v30M696 346l4-14l8 10l8-10l4 14"/><circle class="fs" cx="702" cy="356" r="1.6"/><circle class="fs" cx="714" cy="356" r="1.6"/><path class="ln" d="M724 380q20 0 14-20"/></g>
+<text class="lb" x="40" y="470">THE FIRST DROP WAKES THE LINE</text>
+</svg>
