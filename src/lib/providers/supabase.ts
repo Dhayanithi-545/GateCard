@@ -43,9 +43,12 @@ export class SupabaseProvider implements DataProvider, CloudFeatures {
   async user(): Promise<UserInfo | null> {
     const { data } = await this.sb.auth.getUser();
     if (!data.user) return null;
-    const prof = await this.sb.from('gc_profiles').select('handle, display_name, is_moderator').eq('id', data.user.id).maybeSingle();
+    const [prof, admin] = await Promise.all([
+      this.sb.from('gc_profiles').select('handle, display_name').eq('id', data.user.id).maybeSingle(),
+      this.sb.from('gc_admins').select('user_id').eq('user_id', data.user.id).maybeSingle(),
+    ]);
     const p = (prof.data ?? {}) as Row;
-    return { id: data.user.id, email: data.user.email ?? undefined, handle: p.handle as string | undefined, displayName: p.display_name as string | undefined, isModerator: !!p.is_moderator };
+    return { id: data.user.id, email: data.user.email ?? undefined, handle: p.handle as string | undefined, displayName: p.display_name as string | undefined, isModerator: !!admin.data };
   }
   async signInWithEmail(email: string, redirectTo: string) {
     const { error } = await this.sb.auth.signInWithOtp({ email, options: { emailRedirectTo: redirectTo } });
