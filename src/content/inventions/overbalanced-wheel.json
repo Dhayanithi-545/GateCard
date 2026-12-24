@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "overbalanced-wheel",
+  "title": "The Overbalanced Wheel Generator",
+  "tagline": "A wheel that turns forever because one side is always heavier. It never has.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["useful-impossibilities"],
+  "tags": ["perpetual motion", "energy", "history", "thermodynamics"],
+  "problem": "A village with no grid and no fuel wants a lamp that never needs charging. The oldest answer in the book is a wheel that drives a small generator by itself, for ever, using nothing but gravity.\n\nThis exhibit shows that machine as people have drawn it for at least 850 years, and shows exactly where it fails.",
+  "users": ["Off-grid households (as imagined by the original proposals)", "Physics teachers looking for a classic, debuggable impossibility", "Writers who want an honest reason a device cannot work"],
+  "principle": "Weights hang on hinged arms around a rim. On the descending side the arms are meant to flop outward, far from the axle; on the rising side they fold inward. Far weights have more leverage, so the descending side should always win and the wheel should keep turning.\n\n**What actually happens:** the inward-folded side holds *more* weights, at shorter radius. Over a full turn every weight rises exactly as far as it falls, and gravity does zero net work on anything that returns to its starting height. Leverage is redistributed, never created. Bearing friction and the generator's load then drain the spin you gave it, and the wheel stops.",
+  "components": [
+    { "name": "Rim and hub", "material": "Steel or timber", "role": "Carries the arms and turns on the axle" },
+    { "name": "Hinged arms with end weights", "material": "Steel arms, lead or iron weights", "role": "Supposed to fall outward on the descending side and fold inward on the rising side" },
+    { "name": "Axle bearings", "material": "Steel ball bearings", "role": "Let the wheel turn; every bearing loses a little energy as heat" },
+    { "name": "Small generator", "material": "Copper windings, magnets", "role": "Turns rotation into electricity, which removes energy from the wheel" },
+    { "name": "Lamp", "material": "LED", "role": "The load the wheel was meant to power" }
+  ],
+  "steps": [
+    { "title": "Give it a push", "text": "Every working demonstration starts with a hand spin. That push is the only energy the wheel ever receives." },
+    { "title": "Arms flop outward on the way down", "text": "Hinged weights on the descending side swing to the rim, far from the axle, where they have more leverage." },
+    { "title": "Arms fold inward on the way up", "text": "On the rising side the weights fall against the hub. They have less leverage each, but there are more of them." },
+    { "title": "The torques cancel", "text": "Add up weight times lever arm on both sides and the totals balance. Over one turn every weight rises exactly as far as it falls." },
+    { "title": "Friction and load win", "text": "Bearings warm up and the generator lights the lamp briefly. The wheel slows to a stop, usually with the heavy side at the bottom." }
+  ],
+  "diagrams": [
+    {
+      "id": "wheel-torques",
+      "kind": "labelled",
+      "title": "Where the weights really sit",
+      "caption": "Eight hinged weights at rest. Four flung-out weights descend on the right; five tucked-in weights rise on the left. Their turning effects balance.",
+      "alt": "A wheel with eight hinged arms. On the right (descending) side three weights hang at the rim, far from the axle. On the left (rising) side five weights rest against the hub, close to the axle. Labels show that the right side has larger lever arms but fewer weights, and the left side has shorter lever arms but more weights, so the total torque on each side is equal and the wheel does not turn by itself. A generator and lamp are attached to the axle.",
+      "src": "wheel-torques.svg"
+    }
+  ],
+  "claims": [
+    { "id": "bhaskara", "text": "The Indian mathematician Bhāskara II described a perpetual-motion wheel around 1150 CE, with curved or tilted spokes partly filled with mercury.", "status": "referenced", "confidence": "high", "refs": ["wiki-bhaskara-wheel"] },
+    { "id": "villard", "text": "A drawing of a perpetual motion machine appears in the sketchbook of the 13th-century French master mason Villard de Honnecourt, dated to about 1230.", "status": "referenced", "confidence": "high", "refs": ["wiki-history-pm"] },
+    { "id": "first-kind", "text": "A perpetual motion machine of the first kind would produce work without any energy input, and so would violate the law of conservation of energy.", "status": "referenced", "confidence": "high", "refs": ["wiki-perpetual-motion"] },
+    { "id": "conservative", "text": "Gravity is a conservative force: the total work it does on an object that travels a closed loop is zero.", "status": "referenced", "confidence": "high", "refs": ["wiki-conservative-force"] },
+    { "id": "uspto", "text": "The USPTO's examining manual says it does not ordinarily require a model to show that a device works, except in cases involving perpetual motion.", "status": "referenced", "confidence": "high", "refs": ["uspto-mpep-608"] },
+    { "id": "uk-practice", "text": "UK patent practice treats perpetual motion machines, being clearly contrary to well-established physical laws, as not having industrial application (as quoted by Wikipedia).", "status": "referenced", "confidence": "medium", "refs": ["wiki-perpetual-motion"] },
+    { "id": "redheffer", "text": "In 1812 Charles Redheffer exhibited a supposed perpetual-motion generator in Philadelphia and charged admission; in New York in 1813 it was found to be secretly driven by a man turning a crank.", "status": "referenced", "confidence": "high", "refs": ["wiki-history-pm"] },
+    { "id": "flywheel", "text": "A flywheel stores energy honestly as rotation; taking energy out slows it down, as conservation of energy requires.", "status": "referenced", "confidence": "high", "refs": ["wiki-flywheel"] },
+    { "id": "ordinary-parts", "text": "The parts are ordinary: a wheel, hinges, weights, bearings and a small generator could be built in any school workshop.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "low-hazard", "text": "A slow, hand-sized wheel poses little hazard beyond pinched fingers.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-bhaskara-wheel", "title": "Bhāskara's wheel", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Bh%C4%81skara%27s_wheel", "accessed": "2026-12-24", "note": "Cites Lynn White Jr., American Historical Review 65(3), 1960." },
+    { "id": "wiki-history-pm", "title": "History of perpetual motion machines", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/History_of_perpetual_motion_machines", "accessed": "2026-12-24" },
+    { "id": "wiki-perpetual-motion", "title": "Perpetual motion", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Perpetual_motion", "accessed": "2026-12-24" },
+    { "id": "wiki-conservative-force", "title": "Conservative force", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Conservative_force", "accessed": "2026-12-24" },
+    { "id": "uspto-mpep-608", "title": "MPEP 608.03: Models, Exhibits, Specimens", "publisher": "United States Patent and Trademark Office", "url": "https://www.uspto.gov/web/offices/pac/mpep/s608.html", "accessed": "2026-12-24" },
+    { "id": "wiki-flywheel", "title": "Flywheel energy storage", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "closed", "reason": "Gravity does no net work over a closed loop, so the wheel cannot supply energy; a machine that did would break conservation of energy.", "claimIds": ["first-kind", "conservative"] },
+    "materials": { "state": "open", "reason": "Ordinary workshop parts. Materials were never the problem.", "claimIds": ["ordinary-parts"] },
+    "energy": { "state": "closed", "reason": "There is no energy source. The only input is the starting push, and friction plus the load use it up.", "claimIds": ["first-kind", "flywheel"] },
+    "safety": { "state": "open", "reason": "A slow wheel is about as dangerous as a bicycle wheel.", "claimIds": ["low-hazard"] },
+    "cost": { "state": "open", "reason": "Cheap to build, which is why it keeps being rebuilt.", "claimIds": ["ordinary-parts"] },
+    "ethics": { "state": "ajar", "reason": "Harmless as a lesson, harmful as a sales pitch: perpetual-motion claims have been used to take people's money.", "claimIds": ["redheffer", "uspto", "uk-practice"] }
+  },
+  "derivedClass": "violates-known-constraints",
+  "complexity": "low",
+  "limitations": [
+    "Cannot deliver net energy in any configuration of weights, hinges, mercury or magnets.",
+    "Any demonstration that seems to run unaided has a hidden energy source or has not run long enough.",
+    "Hand-spun energy is tiny: see the budget below."
+  ],
+  "trl": [
+    { "component": "Small generator and LED (off the shelf)", "level": 9, "note": "Mature mass-produced parts. Editorial judgement, not separately cited.", "claimIds": ["ordinary-parts"] },
+    { "component": "Overbalanced wheel as a power source", "level": 1, "note": "Listed at the floor only to show that no level applies: the principle it relies on has never been observed, because it conflicts with conservation of energy.", "claimIds": ["first-kind"] }
+  ],
+  "energyBudget": {
+    "title": "What a hand spin is worth",
+    "question": "If you spin the wheel by hand, how long can its stored rotation light the lamp?",
+    "inputs": [
+      { "key": "I", "label": "Wheel moment of inertia", "unit": "kg·m²", "value": 2, "min": 0.1, "max": 20, "step": 0.1, "assumption": "A 1 m wheel with about 8 kg of weights near the rim." },
+      { "key": "rpm", "label": "Spin speed after the push", "unit": "rpm", "value": 60, "min": 5, "max": 300, "step": 5, "assumption": "One turn per second: a brisk hand spin." },
+      { "key": "P", "label": "Lamp power", "unit": "W", "value": 3, "min": 0.5, "max": 60, "step": 0.5, "assumption": "A small LED reading lamp." }
+    ],
+    "outputs": [
+      { "key": "omega", "label": "Angular speed", "unit": "rad/s", "expr": "rpm * 2 * 3.14159 / 60" },
+      { "key": "E", "label": "Stored rotational energy", "unit": "J", "expr": "0.5 * I * omega ^ 2" },
+      { "key": "t", "label": "Lamp time from that energy (ignoring friction)", "unit": "s", "expr": "E / P" }
+    ],
+    "conclusion": "A brisk spin stores about 40 joules: roughly a dozen seconds of a small lamp, before friction takes its share. The hinged weights add nothing over a full turn, because gravity's work around a closed loop is zero."
+  },
+  "relatives": [
+    { "title": "Bhāskara's wheel (c. 1150)", "url": "https://en.wikipedia.org/wiki/Bh%C4%81skara%27s_wheel", "note": "An early recorded design of the same idea, using mercury instead of hinged weights.", "kind": "history" },
+    { "title": "Redheffer's generator (1812 to 1813)", "url": "https://en.wikipedia.org/wiki/History_of_perpetual_motion_machines", "note": "A public 'perpetual motion' exhibit that turned out to be crank-driven from an attic.", "kind": "history" },
+    { "title": "Flywheel energy storage", "url": "https://en.wikipedia.org/wiki/Flywheel_energy_storage", "note": "The honest cousin: a spinning wheel that stores energy you put in, and gives back less.", "kind": "product" }
+  ],
+  "smallestExperiment": "Build a cardboard version with eight hinged arms and steel washers. Give it one push, film it, and count the turns until it stops. Then, at rest, count how many weights sit on each side of the axle.",
+  "concepts": ["perpetual motion machine", "conservation of energy mechanical"],
+  "wikipedia": ["Perpetual_motion", "Bhāskara's_wheel"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

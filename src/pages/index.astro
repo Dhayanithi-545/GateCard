@@ -1,0 +1,6 @@
+---
+import { getCollection } from 'astro:content';
+const cards = await getCollection('inventions');
+---
+<html lang="en"><head><meta charset="utf-8"><title>GateCard</title></head>
+<body><h1>GateCard</h1><ul>{cards.map((c) => <li>{c.data.title}</li>)}</ul></body></html>
