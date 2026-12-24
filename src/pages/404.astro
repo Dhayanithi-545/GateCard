@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/config';
+---
+<Base title="Not found" section="none" noindex>
+  <section class="section">
+    <div class="wrap" style="max-width:40rem">
+      <h1>This gate is closed.</h1>
+      <p class="muted" style="font-size:var(--fs-lg)">There is no exhibit at this address. It may have been renamed, or it may not exist yet, which is rather the point of this museum.</p>
+      <div class="btn-row"><a class="btn" href={href('')}>Back to the entrance</a><a class="btn ghost" href={href('catalogue/')}>Search the catalogue</a></div>
+    </div>
+  </section>
+</Base>

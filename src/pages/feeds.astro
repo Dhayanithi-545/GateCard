@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCards } from '../lib/cards';
+import { href } from '../lib/config';
+import { ROOMS } from '../data/collections';
+const cards = await getCards();
+const creators = new Map<string, string>();
+for (const c of cards) for (const a of c.authors) creators.set(a.handle, a.name);
+---
+<Base title="Feeds" description="Follow GateCard halls and creators with RSS. No account, no tracking." section="none">
+  <section class="section">
+    <div class="wrap" style="max-width:48rem">
+      <h1>Follow with RSS</h1>
+      <p class="muted" style="font-size:var(--fs-lg)">Feeds are the honest way to follow: no account, no tracking, no counts. Paste a link into any feed reader.</p>
+      <ul class="live-list" style="margin-top:var(--sp-5)">
+        <li><a href={href('rss.xml')}>All exhibits</a></li>
+        {ROOMS.map((r) => <li><a href={href(`halls/${r.id}/rss.xml`)}>{r.title}</a><div class="meta">{r.blurb}</div></li>)}
+        {[...creators].map(([h, n]) => <li><a href={href(`creators/${h}/rss.xml`)}>Cards by {n}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>

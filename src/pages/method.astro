@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { TRL_DEFS } from '../data/trl';
+import { CLASS_LABELS, CLASS_MEANINGS, GATE_KEYS, GATE_LABELS, GATE_QUESTIONS, GATE_STATES, STATE_LABELS, STATE_MEANINGS } from '../lib/types';
+import { href } from '../lib/config';
+---
+<Base title="Method" description="How GateCard judges speculative inventions: six gates, an evidence ledger, a derived verdict and NASA readiness levels." section="method">
+  <section class="section">
+    <div class="wrap measure" style="max-width:52rem">
+      <h1>How a verdict is reached</h1>
+      <p style="font-size:var(--fs-lg);color:var(--c-ink-2)">GateCard is not a vote and not a prediction. Every exhibit is judged against six gates. Every gate cites claims, and every claim cites a source or admits it is a hypothesis.</p>
+
+      <h2 id="gates" style="margin-top:var(--sp-7)">The six gates</h2>
+      <div class="table-scroll"><table>
+        <thead><tr><th scope="col">Gate</th><th scope="col">The question it asks</th></tr></thead>
+        <tbody>{GATE_KEYS.map((k) => <tr><td><strong>{GATE_LABELS[k]}</strong></td><td>{GATE_QUESTIONS[k]}</td></tr>)}</tbody>
+      </table></div>
+      <h3 style="margin-top:var(--sp-5)">Four states</h3>
+      <ul class="gate-details">
+        {GATE_STATES.map((s) => <li class="gate-detail" data-state={s}><div><h3>{STATE_LABELS[s]}</h3></div><div><p>{STATE_MEANINGS[s]}</p></div></li>)}
+      </ul>
+
+      <h2 id="rule" style="margin-top:var(--sp-7)">The rule</h2>
+      <p>Curators never pick the feasibility label. The site computes it from the gates, in this order, and the build fails if a card disagrees:</p>
+      <ol class="rules" style="grid-template-columns:minmax(0,1fr)">
+        <li><span class="verdict" data-class="violates-known-constraints">{CLASS_LABELS['violates-known-constraints']}</span><p>The Physics gate is closed. {CLASS_MEANINGS['violates-known-constraints']}</p></li>
+        <li><span class="verdict" data-class="established-science">{CLASS_LABELS['established-science']}</span><p>All six gates are open. {CLASS_MEANINGS['established-science']}</p></li>
+        <li><span class="verdict" data-class="speculative">{CLASS_LABELS.speculative}</span><p>Any other gate is closed, or any gate is unassessed. {CLASS_MEANINGS.speculative}</p></li>
+        <li><span class="verdict" data-class="engineering-extrapolation">{CLASS_LABELS['engineering-extrapolation']}</span><p>Otherwise: nothing is closed and at least one gate is ajar. {CLASS_MEANINGS['engineering-extrapolation']}</p></li>
+      </ol>
+      <p class="small muted">A closed non-physics gate outranks "ajar" on purpose: an invention whose material does not exist should never be called engineering extrapolation.</p>
+
+      <h2 id="ledger" style="margin-top:var(--sp-7)">The evidence ledger</h2>
+      <p>Each factual claim has an id, a status and a confidence. A <span class="chip ref">Referenced</span> claim cites at least one source a curator has checked. An <span class="chip hyp">Unverified hypothesis</span> is honest guesswork, with a stated confidence. Gates may only cite claims that exist in the ledger, and a gate that is open, ajar or closed must cite at least one.</p>
+      <p>Calculators work the same way: every input is tied to a claim or written down as an assumption, and the formula is shown next to the answer.</p>
+
+      <h2 id="trl" style="margin-top:var(--sp-7)">Technology readiness levels</h2>
+      <p>Each card rates its components on NASA's technology readiness scale. Definitions are quoted from <a href="https://esto.nasa.gov/trl" rel="noopener noreferrer">NASA's Earth Science Technology Office</a> (a US government work).</p>
+      <ol>{TRL_DEFS.map((d, i) => <li><strong>TRL {i + 1}:</strong> {d}</li>)}</ol>
+
+      <h2 id="pledge" style="margin-top:var(--sp-7)">The no-fake-activity pledge</h2>
+      <ul>
+        <li>No invented creators, likes, ratings, comments or visitor counts. The cards here today are editorial demos, labelled as such.</li>
+        <li>If accounts are switched on, numbers shown come from the database and are hidden when they are zero.</li>
+        <li>Drawings are technical drawings or labelled illustrations, never photorealistic renders presented as real products.</li>
+        <li>AI features, where enabled, are labelled "AI suggestion, not verified" and never write into the evidence ledger.</li>
+        <li>Live research panels show external search results as they come, labelled, and never count as evidence for a gate.</li>
+      </ul>
+      <p><a class="btn" href={href('contribute/')}>Propose an invention</a></p>
+    </div>
+  </section>
+</Base>

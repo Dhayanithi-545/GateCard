@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, SUBMIT_ENABLED, SUBMIT_REPO, SUPABASE_CONFIGURED } from '../lib/config';
+const issue = (t: string) => `https://github.com/${SUBMIT_REPO}/issues/new?template=${t}`;
+---
+<Base title="Contribute" description="How to propose an invention, remix a card, correct a claim or report a problem." section="contribute">
+  <section class="section">
+    <div class="wrap" style="max-width:52rem">
+      <h1>Propose to the curators</h1>
+      <p style="font-size:var(--fs-lg);color:var(--c-ink-2)">Submitting means proposing, not publishing. A curator reads every proposal; nothing appears in the museum until it is accepted.</p>
+
+      <ol class="steps" style="margin-top:var(--sp-6)">
+        <li><div><h3>Draft it in your studio</h3><p>Use the <a href={href('studio/edit/')}>remix studio</a>. Your draft is saved in your browser. The checklist tells you what is missing before a curator could accept it.</p></div></li>
+        <li><div><h3>Back every claim</h3><p>Cite a source for each factual claim, or label it an unverified hypothesis with your confidence. Proposals that present guesses as facts are sent back.</p></div></li>
+        <li><div><h3>Propose it</h3><p>{SUPABASE_CONFIGURED ? 'Signed in, "Propose to the curators" sends it to the moderation queue. ' : ''}Without an account, the button opens a prefilled GitHub issue form (you need your own GitHub account). Attach your exported .gatecard.json file.</p></div></li>
+        <li><div><h3>Review</h3><p>A curator checks sources, gates and safety. Accepted cards are added to the repository, so git history records every version.</p></div></li>
+      </ol>
+
+      {SUBMIT_ENABLED && (
+        <div class="panel" style="margin-top:var(--sp-6)">
+          <h2 style="font-size:var(--fs-lg)">Issue forms</h2>
+          <ul>
+            <li><a href={issue('submit-invention.yml')} rel="noopener noreferrer">Submit a new invention</a></li>
+            <li><a href={issue('remix.yml')} rel="noopener noreferrer">Submit a remix of an existing card</a></li>
+            <li><a href={issue('claim-correction.yml')} rel="noopener noreferrer">Correct a claim (with a source)</a></li>
+            <li><a href={issue('report.yml')} rel="noopener noreferrer">Report a problem or unsafe content</a></li>
+          </ul>
+        </div>
+      )}
+
+      <h2 style="margin-top:var(--sp-7)">Licence</h2>
+      <p>Everything you propose is licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener noreferrer">CC BY-SA 4.0</a>: anyone may share and adapt it, with attribution and the same licence. Only submit work you have the right to license. Images must be your own, or compatible with CC BY-SA, with the source named.</p>
+      <p>Read the <a href={href('policy/')}>content policy</a> before proposing.</p>
+    </div>
+  </section>
+</Base>

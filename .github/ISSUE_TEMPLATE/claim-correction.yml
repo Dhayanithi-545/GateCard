@@ -1,0 +1,21 @@
+name: Correct a claim
+description: Challenge one claim or gate on a card, with a source.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: card
+    attributes: { label: Card, description: Title, id and version }
+    validations: { required: true }
+  - type: input
+    id: claim
+    attributes: { label: Claim id or gate, placeholder: "e.g. claim 'yield' or the Materials gate" }
+    validations: { required: true }
+  - type: textarea
+    id: correction
+    attributes: { label: What is wrong, and what it should say }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: Source, description: A link to the evidence. Corrections without a source are not actioned. }
+    validations: { required: true }

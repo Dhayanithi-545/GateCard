@@ -1,0 +1,59 @@
+name: Submit an invention
+description: Propose a new GateCard to the curators. Nothing is published until it is reviewed.
+title: "[Invention] "
+labels: ["submission", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing. Every factual claim needs a source, or must be labelled an **unverified hypothesis** with a confidence. Read the [content policy](https://dhayanithi-545.github.io/GateCard/policy/) first. Attach your exported `.gatecard.json` file if you drafted it in the studio.
+  - type: input
+    id: invention-title
+    attributes: { label: Title, placeholder: The Fog Shelter }
+    validations: { required: true }
+  - type: input
+    id: tagline
+    attributes: { label: One-line tagline }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Hall
+      options: [useful-impossibilities, near-future-tools, climate-inventions, everyday-life-redesigned, wild-engineering, ideas-worth-prototyping]
+    validations: { required: true }
+  - type: input
+    id: tags
+    attributes: { label: Tags, description: Comma separated }
+  - type: textarea
+    id: problem
+    attributes: { label: The problem it solves, description: Who has this problem and why it matters }
+    validations: { required: true }
+  - type: textarea
+    id: principle
+    attributes: { label: How it would work, description: The operating principle, components and materials }
+    validations: { required: true }
+  - type: textarea
+    id: gates
+    attributes:
+      label: The six gates
+      description: Physics, Materials, Energy, Safety, Cost, Ethics. For each, Open, Ajar, Closed or Unassessed, with a one-line reason.
+    validations: { required: true }
+  - type: textarea
+    id: claims
+    attributes: { label: Claims, description: "One per line: the claim, then its source id, or 'unverified hypothesis, low/medium/high confidence'" }
+    validations: { required: true }
+  - type: textarea
+    id: references
+    attributes: { label: References, description: Title, publisher, year and link for each source }
+  - type: upload
+    id: diagrams
+    attributes: { label: Diagrams or the exported .gatecard.json, description: "PNG, JPEG or WebP drawings only. No photorealistic renders presented as real." }
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence and policy
+      options:
+        - label: I license this submission under CC BY-SA 4.0 and I have the right to do so.
+          required: true
+        - label: It contains no instructions for weapons, pathogens or defeating safety systems, and no invented facts presented as real.
+          required: true

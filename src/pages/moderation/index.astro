@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import Moderation from '../../islands/Moderation';
+---
+<Base title="Moderation" section="none" noindex>
+  <section class="section">
+    <div class="wrap" style="max-width:56rem">
+      <h1>Moderation queue</h1>
+      <Moderation client:only="react" />
+    </div>
+  </section>
+</Base>

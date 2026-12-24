@@ -1,0 +1,49 @@
+name: Submit a remix
+description: Propose an improved or alternative version of an existing GateCard. Attribution to the original is kept.
+title: "[Remix] "
+labels: ["remix", "needs-review"]
+body:
+  - type: input
+    id: remix-of
+    attributes: { label: Remix of, description: Title, card id and version of the parent card }
+    validations: { required: true }
+  - type: input
+    id: invention-title
+    attributes: { label: Title of your remix }
+    validations: { required: true }
+  - type: input
+    id: tagline
+    attributes: { label: One-line tagline }
+  - type: input
+    id: category
+    attributes: { label: Hall }
+  - type: input
+    id: tags
+    attributes: { label: Tags }
+  - type: textarea
+    id: problem
+    attributes: { label: What you changed and why }
+    validations: { required: true }
+  - type: textarea
+    id: principle
+    attributes: { label: How the remix would work }
+  - type: textarea
+    id: gates
+    attributes: { label: Gates that changed, description: Which gates moved, and the evidence }
+    validations: { required: true }
+  - type: textarea
+    id: claims
+    attributes: { label: New or changed claims }
+  - type: textarea
+    id: references
+    attributes: { label: References }
+  - type: upload
+    id: diagrams
+    attributes: { label: Diagrams or the exported .gatecard.json }
+  - type: checkboxes
+    id: licence
+    attributes:
+      label: Licence
+      options:
+        - label: I license this remix under CC BY-SA 4.0, credit the original, and have the right to do so.
+          required: true

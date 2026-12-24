@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /GateCard/studio/
+Disallow: /GateCard/moderation/
