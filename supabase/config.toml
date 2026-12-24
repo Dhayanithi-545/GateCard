@@ -1,0 +1,22 @@
+# Supabase CLI config (functions sections owned by the AI gateway).
+# The owner deploys via the Dashboard; these settings mirror the dashboard
+# "Verify JWT with legacy secret" toggle, which must be OFF for each function.
+# Why: the project's publishable key (sb_publishable_...) is not a JWT, so the
+# platform JWT check would reject it. Each function instead checks the `apikey`
+# header against the project's publishable keys itself (see docs/AI_GATEWAY.md).
+project_id = "npphpdhfkizrosvpwobm"
+
+[functions.sugar-label]
+verify_jwt = false
+
+[functions.gatecard-ai]
+verify_jwt = false
+
+[functions.tat-identify]
+verify_jwt = false
+
+[functions.tat-facts]
+verify_jwt = false
+
+[functions.tat-price]
+verify_jwt = false
