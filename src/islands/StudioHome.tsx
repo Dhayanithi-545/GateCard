@@ -198,6 +198,7 @@ export default function StudioHome() {
         <p className="muted measure">{prov ? cloudNote[prov.cloudStatus] : 'Checking...'}</p>
         {prov?.cloud && !prov.signedIn && (
           <div className="stack measure">
+            <p className="small" style={{ margin: 0 }}>You can also use the <a href={baseHref('account/?next=' + encodeURIComponent(baseHref('studio/')))}>sign-in page</a>.</p>
             <form className="btn-row" onSubmit={async (e) => { e.preventDefault(); try { await prov.cloud!.signInWithEmail(email, location.href); toast('Check your email for a sign-in link.'); } catch (err) { toast((err as Error).message); } }}>
               <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.org" aria-label="Email address" style={{ flex: 1, minWidth: '12rem' }} />
               <button className="btn" type="submit">Email me a link</button>

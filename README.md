@@ -6,6 +6,8 @@ GateCard is a museum of inventions that do not exist yet. Each exhibit stands be
 
 **Live demo:** https://dhayanithi-545.github.io/GateCard/
 
+**Sign in:** https://dhayanithi-545.github.io/GateCard/account/ (or use **Sign in** at the top right of any page). Accounts are optional: browsing, remixing and collecting work without one.
+
 > Every exhibit on the site today is an **editorial demo** written by the GateCard desk and labelled as one. There are no invented creators, likes, follower counts or comments.
 
 ---

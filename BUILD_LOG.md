@@ -47,3 +47,11 @@ GateCard: "The Internet of Things That Don't Exist". A museum of inventions that
 - Supabase and AI paths were tested with mocks and PGlite only. They are untested against the live project, because the owner holds the keys.
 - There is no per-card OG image, only a site-wide one.
 - Lighthouse scores have not been measured in CI.
+
+## 2026-12-24: sign-in made findable (owner feedback)
+- Every page's header now has a **Sign in** link, also in the mobile menu. Once signed in it becomes an avatar and handle with a menu: My studio, My collections, Account, Moderation (admins only), Sign out.
+- There is a dedicated page at `/GateCard/account/`, and the studio's `#account` section still works. The page offers an email magic link and "Continue with GitHub". It shows states for sending, "check your email", signed in, plain-language errors, and "accounts not configured" with the local fallback.
+- The return path is a validated `?next=` parameter: a same-site path inside the base, so off-site and protocol-relative values fall back to the studio.
+- The editor (propose) and comments now show "Sign in" prompts when accounts exist.
+- e2e: 6 new tests in `tests/e2e/account.spec.ts`. They run against a mocked provider via a `window.__GATECARD_TEST_PROVIDERS__` hook. All 15 e2e tests and all 88 unit tests pass.
+- Environment note: on this machine vitest must run from an upper-case `D:\` working directory. With `d:\` it loads two copies of the runner and reports "no tests". CI is unaffected.

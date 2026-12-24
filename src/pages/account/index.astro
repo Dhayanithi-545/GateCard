@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import AccountPanel from '../../islands/AccountPanel';
+import { href } from '../../lib/config';
+---
+<Base title="Sign in" description="Sign in to GateCard with an email link or GitHub to propose cards, comment and follow." section="account" noindex>
+  <section class="section">
+    <div class="wrap" style="max-width:30rem">
+      <h1>Sign in</h1>
+      <p class="muted">Propose cards straight to the moderators, comment and follow. Browsing, remixing and collecting never need an account.</p>
+      <noscript><p class="notice">Signing in needs JavaScript. Everything in the museum works without it, and you can still <a href="https://github.com/Dhayanithi-545/GateCard/issues/new/choose">propose on GitHub</a>.</p></noscript>
+      <div class="panel" style="margin-top:var(--sp-5)"><AccountPanel client:only="react" /></div>
+      <p class="xsmall muted" style="margin-top:var(--sp-4)">By signing in you agree to the <a href={href('policy/')}>content policy</a>. We store your email for sign-in and your handle for attribution.</p>
+    </div>
+  </section>
+</Base>

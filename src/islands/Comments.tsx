@@ -3,6 +3,7 @@ import { getProviders } from '../lib/providers/index';
 import type { CommentRecord } from '../lib/providers/types';
 import type { SupabaseProvider } from '../lib/providers/supabase';
 import { toast } from '../lib/ui';
+import { signInHref } from '../lib/auth';
 
 /**
  * Comments, only when the Supabase backend is configured AND reachable.
@@ -60,7 +61,7 @@ export default function Comments({ itemRef }: { itemRef: string }) {
           <p className="xsmall muted">Plain text. Be specific and kind; claims about facts belong in a correction with a source.</p>
           <button className="btn small" type="submit" disabled={busy || body.trim().length < 2}>{busy ? 'Posting...' : 'Post comment'}</button>
         </form>
-      ) : <p className="small"><a href={`${document.body.dataset.base ?? '/'}studio/#account`}>Sign in</a> to join the discussion.</p>}
+      ) : <p className="small"><a href={signInHref(location.pathname + '#record')} data-signin-prompt>Sign in</a> to join the discussion.</p>}
     </section>
   );
 }

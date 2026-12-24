@@ -6,12 +6,13 @@ import '@fontsource/ibm-plex-mono/500.css';
 import '../styles/global.css';
 import '../styles/art.css';
 import GateGlyph from '../components/GateGlyph.astro';
+import AccountMenu from '../islands/AccountMenu';
 import { href, SITE_NAME, SITE_TAGLINE, SUPABASE_CONFIGURED } from '../lib/config';
 
 interface Props {
   title?: string;
   description?: string;
-  section?: 'home' | 'halls' | 'catalogue' | 'studio' | 'method' | 'contribute' | 'community' | 'none';
+  section?: 'home' | 'halls' | 'catalogue' | 'studio' | 'method' | 'contribute' | 'community' | 'account' | 'none';
   ogImage?: string;
   noindex?: boolean;
 }
@@ -65,6 +66,7 @@ const nav: { id: Props['section']; label: string; path: string }[] = [
           <a class="tray-link" href={href('studio/#collections')} aria-current={undefined}>
             Collected <span class="tray-count" data-tray-count hidden>0</span>
           </a>
+          <AccountMenu client:idle base={href('')} />
         </nav>
       </div>
     </header>

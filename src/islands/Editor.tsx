@@ -9,6 +9,7 @@ import { getProviders, local } from '../lib/providers/index';
 import { reencodeImage, ImageRejected, cleanText } from '../lib/sanitize';
 import { ROOMS } from '../data/collections';
 import { aiAvailable } from '../lib/ai';
+import { signInHref } from '../lib/auth';
 import { baseHref, downloadText, toast } from '../lib/ui';
 import {
   CLAIM_STATUSES, COMPLEXITIES, CONFIDENCES, GATE_KEYS, GATE_LABELS, GATE_QUESTIONS, GATE_STATES, STATE_LABELS,
@@ -81,6 +82,7 @@ export default function Editor() {
   const [preview, setPreview] = useState<'card' | 'principle'>('card');
   const [ai, setAi] = useState(false);
   const [milestone, setMilestone] = useState('');
+  const [cloudSignedOut, setCloudSignedOut] = useState(false);
   const loaded = useRef(false);
 
   // Load: ?id= existing draft, ?remix= curated card, or a new blank draft.
@@ -114,6 +116,7 @@ export default function Editor() {
       }
     })();
     aiAvailable().then(setAi);
+    getProviders().then((p) => setCloudSignedOut(!!p.cloud && !p.signedIn));
   }, []);
 
   // Autosave to this browser.
@@ -345,6 +348,7 @@ export default function Editor() {
             <ul className="check-list">{strict.errors.slice(0, 8).map((e) => <li key={e} className="bad">{e}</li>)}{strict.errors.length > 8 && <li className="muted">and {strict.errors.length - 8} more</li>}</ul>
           )}
           <p className="xsmall muted" style={{ marginTop: 'var(--sp-3)' }}>{saved ? `Saved in this browser at ${saved}.` : 'Changes save automatically in this browser.'}</p>
+          {cloudSignedOut && <p className="small" style={{ margin: '0 0 var(--sp-2)' }} data-signin-prompt><a href={signInHref()}>Sign in</a> to propose straight to the moderators, or propose through GitHub without an account.</p>}
           <div className="btn-row">
             <button type="button" className="btn small" onClick={propose}>Propose to the curators</button>
             <a className="btn ghost small" href={baseHref(`studio/view/?id=${card.id}`)}>Open full view</a>

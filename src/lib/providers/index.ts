@@ -23,6 +23,9 @@ export const local = new LocalProvider();
 export function getProviders(): Promise<ProviderState> {
   if (cached) return cached;
   cached = (async (): Promise<ProviderState> => {
+    // Test seam for e2e: a page-level mock injected before load (never set in production).
+    const mock = typeof window !== 'undefined' ? (window as unknown as { __GATECARD_TEST_PROVIDERS__?: ProviderState }).__GATECARD_TEST_PROVIDERS__ : undefined;
+    if (mock) return { ...mock, provider: mock.provider ?? local };
     if (!SUPABASE_CONFIGURED) return { provider: local, cloud: null, signedIn: false, cloudStatus: 'off' };
     try {
       const [{ createClient }, { SupabaseProvider, isMissingSchema }] = await Promise.all([import('@supabase/supabase-js'), import('./supabase')]);

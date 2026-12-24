@@ -18,7 +18,7 @@ export default defineConfig({
     trace: 'off',
   },
   webServer: {
-    command: `npx astro preview --port ${port} --force`,
+    command: `npx astro preview --port ${port}`,
     url: `http://localhost:${port}/GateCard/`,
     reuseExistingServer: true,
     timeout: 60_000,
