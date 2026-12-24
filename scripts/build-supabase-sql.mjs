@@ -6,10 +6,14 @@ import { join } from 'node:path';
 const dir = 'src/content/inventions';
 const files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
 const tag = '$gc_card$';
+// Cards already seeded when the owner first ran setup.sql (2026-12-24).
+const FIRST_SEED = ['dew-jar', 'fog-shelter', 'footstep-doormat', 'gravity-train', 'l1-sunshade', 'monsoon-clothesline', 'night-sky-tile', 'overbalanced-wheel', 'pedal-washer', 'self-sealing-street', 'space-elevator', 'transporter-booth', 'whistle-counter', 'wifi-charger'];
+const ids = [];
 const rows = files.map((f) => {
   const card = JSON.parse(readFileSync(join(dir, f), 'utf8'));
   const json = JSON.stringify(card);
   if (json.includes(tag)) throw new Error(`${f} contains the dollar-quote tag`);
+  ids.push(card.id);
   const title = card.title.replace(/'/g, "''");
   return `insert into public.gc_inventions (slug, owner_id, is_editorial, title, card, version, status, published_at)
 values ('${card.id}', null, true, '${title}', ${tag}${json}${tag}::jsonb, ${card.version}, 'approved', now())
@@ -32,4 +36,10 @@ ${schema}
 
 -- ---------------------------------------------------------------- seed
 ${seed}`);
-console.log(`setup.sql written with ${rows.length} editorial cards`);
+const newRows = rows.filter((_, i) => !FIRST_SEED.includes(ids[i]));
+writeFileSync('supabase/seed_update.sql', `-- GateCard seed update: editorial cards added after the first setup.sql run.
+-- Paste into Supabase Dashboard -> SQL Editor -> New query -> Run. Idempotent (upserts by slug).
+-- Includes ${newRows.length} cards: ${ids.filter((id) => !FIRST_SEED.includes(id)).join(', ')}.
+${newRows.join('\n\n')}
+`);
+console.log(`setup.sql written with ${rows.length} editorial cards; seed_update.sql with ${newRows.length}`);
