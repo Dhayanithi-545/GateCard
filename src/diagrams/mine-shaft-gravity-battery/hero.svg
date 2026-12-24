@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="mine-shaft-gravity-battery-hero-t mine-shaft-gravity-battery-hero-d" data-card="mine-shaft-gravity-battery">
+<title id="mine-shaft-gravity-battery-hero-t">Mine-Shaft Gravity Battery: the weight that lifts with the sun</title>
+<desc id="mine-shaft-gravity-battery-hero-d">A cutaway of the earth beneath a rural landscape. On the surface, a tall headframe stands beside solar panels under a smiling sun. Far below, at the end of long cables in a deep shaft, hangs a huge iron weight with a hard hat and a determined face, riding upwards like a lift. A miner's lamp glows on its helmet, and coal seams stripe the rock around it. To the right, a village's evening lights wait.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M8 150H792"/>
+<g id="mine-shaft-gravity-battery-hero-sun"><circle class="ln sun" cx="90" cy="70" r="26"/><path class="ln" d="M80 66l4 2M100 66l-4 2M82 78q8 6 16 0"/><path class="ln sun" d="M124 70L136 70"/><path class="ln sun" d="M114 94L123 103"/><path class="ln sun" d="M90 104L90 116"/><path class="ln sun" d="M66 94L57 103"/><path class="ln sun" d="M56 70L44 70"/><path class="ln sun" d="M66 46L57 37"/><path class="ln sun" d="M90 36L90 24"/><path class="ln sun" d="M114 46L123 37"/></g>
+<path class="hv" d="M150 150l20-30h80l-20 30zM260 150l20-30h80l-20 30z"/>
+<g id="mine-shaft-gravity-battery-hero-headframe"><path class="hv" d="M400 150L430 40L460 150M412 110h36M420 80h20"/><circle class="hv" cx="430" cy="40" r="12"/></g>
+<path class="hv" d="M410 150V480M450 150V480"/>
+<path class="th mut" d="M8 230H400M460 230H792M8 330H400M460 330H792M8 420H400M460 420H792"/><path class="th mut" d="M8 238H400M460 238H792"/>
+<path class="ln" d="M424 40V300M436 40V300"/>
+<g id="mine-shaft-gravity-battery-hero-weight"><rect class="hv fa" x="414" y="300" width="32" height="60"/><path class="hv" d="M412 300q18-24 36 0"/><circle class="facc" cx="430" cy="292" r="3"/><path class="th acc" d="M430 286l-16-12M430 286l16-12"/><circle class="fs" cx="424" cy="318" r="2"/><circle class="fs" cx="436" cy="318" r="2"/><path class="ln" d="M424 332h12"/></g>
+<path class="ln acc" d="M480 340V260M472 272l8-12l8 12"/><text class="lb" x="496" y="300">UP WITH THE SUN</text>
+<g id="mine-shaft-gravity-battery-hero-village"><path class="ln" d="M620 150v-40l24-20l24 20v40M690 150v-30l18-16l18 16v30"/><rect class="ln fa" x="636" y="120" width="10" height="10"/><rect class="ln fa" x="702" y="126" width="8" height="8"/></g>
+<text class="xl" x="40" y="480">THE OLD PIT, REHIRED</text>
+</svg>

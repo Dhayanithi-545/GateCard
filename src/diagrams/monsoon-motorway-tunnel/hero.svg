@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="monsoon-motorway-tunnel-hero-t monsoon-motorway-tunnel-hero-d" data-card="monsoon-motorway-tunnel">
+<title id="monsoon-motorway-tunnel-hero-t">Monsoon Motorway Tunnel: the road that drinks the flood</title>
+<desc id="monsoon-motorway-tunnel-hero-d">A comic split scene. On the left, under a sunny sky, cars and a bus zoom through a round tunnel mouth beneath the city. On the right, under a furious cloud pouring sheets of rain, the same tunnel mouth has its gates swung open and a wide river of floodwater gushes in while a relieved little building with a face keeps its feet dry. A big burst of lettering reads GULP!</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="hv" d="M400 8V492"/>
+<circle class="ln sun" cx="80" cy="70" r="22"/><path class="th sun" d="M80 38v-10M112 70h10M48 70H38M102 48l7-7M58 48l-7-7"/>
+<path class="hv" d="M20 300H380"/><path class="hv fbg" d="M120 420a100 100 0 0 1 200 0"/><path class="th" d="M136 380h168M128 400h184"/>
+<g id="monsoon-motorway-tunnel-hero-car"><path class="hv fa" d="M150 376v-14l10-10h30l10 10v14z"/><circle class="fs" cx="162" cy="378" r="4"/><circle class="fs" cx="190" cy="378" r="4"/></g>
+<g id="monsoon-motorway-tunnel-hero-bus"><rect class="hv" x="230" y="372" width="60" height="26" rx="4"/><circle class="fs" cx="244" cy="400" r="4"/><circle class="fs" cx="278" cy="400" r="4"/></g>
+<path class="th mut" d="M130 366h-30M130 380h-20M226 386h-30"/>
+<path class="ln" d="M40 300v-80h40v80M260 300v-120h50v120M330 300v-60h40v60"/>
+<text class="lb" x="40" y="470">360 DAYS: TRAFFIC</text>
+<g id="monsoon-motorway-tunnel-hero-cloud"><path class="hv fbg" d="M470 110q-6-40 34-44q14-34 54-20q36-18 52 18q34 4 26 46Z"/><path class="ln" d="M520 82l14 8M580 82l-14 8M530 104q20-10 40 0"/></g>
+<path class="th wat" d="M480 130l-10 30M510 130l-10 30M540 130l-10 30M570 130l-10 30M600 130l-10 30M630 130l-10 30M490 180l-10 30M560 180l-10 30M620 180l-10 30"/>
+<path class="hv" d="M420 300H780"/><path class="hv fwt" d="M520 420a100 100 0 0 1 200 0z"/><path class="hv" d="M520 420l-30-60M720 420l30-60"/>
+<path class="ln wat" d="M420 330q30-10 60 0t60 10t60-10t60 10t60-10M430 360q40 20 90 40"/>
+<g id="monsoon-motorway-tunnel-hero-house"><path class="hv" d="M680 300v-70l30-24l30 24v70"/><circle class="fs" cx="700" cy="254" r="2.5"/><circle class="fs" cx="720" cy="254" r="2.5"/><path class="ln" d="M700 270q10 8 20 0"/></g>
+<text class="xxl" x="540" y="270">GULP!</text>
+<text class="lb" x="420" y="470">THE WORST DAY: FLOOD DRAIN</text>
+</svg>

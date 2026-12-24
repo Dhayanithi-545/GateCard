@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "mine-shaft-gravity-battery",
+  "title": "The Mine-Shaft Gravity Battery",
+  "tagline": "Hang a thousand-tonne weight in a worked-out coal mine, lift it with noon sunshine, lower it at dinnertime. The old pit becomes a battery.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["wild-engineering", "climate-inventions"],
+  "tags": ["energy storage", "gravity battery", "coal mines", "just transition", "solar"],
+  "problem": "Solar power floods the grid at noon and vanishes at sunset, just as homes switch on lights, fans and cookers. Storing energy for a few hours is the missing piece, and chemical batteries need mined metals and wear out.\n\nMeanwhile, coal regions face mines closing as the energy system changes, leaving deep shafts, hoisting know-how and skilled workers with no next job. A deep hole is, physically, a place where something heavy can fall a long way.",
+  "users": ["Grid operators that need evening power", "Coal-mining regions planning life after coal", "Mining engineers and hoist operators"],
+  "principle": "Lifting a mass stores energy; lowering it gives the energy back. The amount is simple: mass × gravity × height. In a mine shaft hundreds of metres deep, a weight of hundreds or thousands of tonnes, hung on cables from a winch, can store megawatt-hours.\n\nAt noon, cheap solar electricity drives the winch motors to raise the weight. In the evening, the weight is lowered and the motors run as generators, feeding the grid. Because the weight can be dropped in seconds, it can also respond fast to sudden demand. The machinery is close to ordinary mine hoists.\n\nA company called Gravitricity built a 15-metre, 250-kilowatt demonstrator near Edinburgh and connected it to the grid in 2021; its plans describe weights of 500 to 5,000 tonnes in mine shafts. The honest catch is energy density: a tonne lifted 500 metres stores only about 1.4 kWh, so a useful battery needs enormous weights and very deep shafts.",
+  "components": [
+    { "name": "Mine shaft", "material": "Existing vertical shaft, inspected and lined", "role": "Provides the height for the weight to travel" },
+    { "name": "Suspended weight", "material": "Steel or iron-ore-filled containers, hundreds to thousands of tonnes", "role": "Stores energy as height" },
+    { "name": "Winch and motor-generator", "material": "Mine-hoist drums with electric machines that work both ways", "role": "Lifts the weight using power, or generates power as it descends" },
+    { "name": "Cables", "material": "Steel wire ropes, several in parallel", "role": "Carry the load and share it for safety" },
+    { "name": "Headframe", "material": "Steel headframe over the shaft", "role": "Holds the sheaves and winches above the shaft" },
+    { "name": "Grid converter", "material": "Power electronics and transformer", "role": "Connects the machines to the grid" }
+  ],
+  "steps": [
+    { "title": "Noon: charge", "text": "Surplus solar electricity drives the winches; the weight rises up the shaft." },
+    { "title": "Afternoon: hold", "text": "Brakes hold the weight near the top with almost no losses." },
+    { "title": "Evening: discharge", "text": "The weight is lowered; the motors become generators and feed the evening peak." },
+    { "title": "Night: reset", "text": "The weight rests at the bottom until tomorrow's sunshine." }
+  ],
+  "diagrams": [
+    {
+      "id": "shaft-blueprint",
+      "kind": "labelled",
+      "title": "Blueprint of a shaft battery",
+      "caption": "Headframe, winches, cables and weight in a deep shaft. Not to scale.",
+      "alt": "A blueprint-style vertical section through the ground. At the surface, a steel headframe holds sheaves and two winch drums connected to a grid converter and a power line. Several cables run down a long vertical shaft, drawn hundreds of metres deep with a height dimension line, to a large rectangular weight. Labels name each part, with an energy formula E equals m g h beside the dimension line.",
+      "src": "shaft-blueprint.svg"
+    },
+    {
+      "id": "shaft-steps",
+      "kind": "steps",
+      "title": "One day, two directions",
+      "caption": "The weight's height through a day: up with the sun, down at dinner.",
+      "alt": "Four numbered panels side by side, each showing the same shaft. Panel 1: sun icon, weight rising with an up arrow. Panel 2: weight held near the top with a brake icon. Panel 3: moon and house lights, weight descending with a down arrow and lightning bolt into the grid. Panel 4: weight at the bottom, resting.",
+      "src": "shaft-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "gravity-def", "text": "A gravity battery stores energy as the gravitational potential energy given to an object when it is raised.", "status": "referenced", "confidence": "high", "refs": ["wiki-gravity-battery"] },
+    { "id": "gravitricity", "text": "Gravitricity, founded in 2011, built a 15-metre, 250-kilowatt prototype near Edinburgh that began trial operations and grid connection in April 2021; its underground design lifts a 500 to 5,000 tonne weight.", "status": "referenced", "confidence": "medium", "refs": ["wiki-gravity-battery"] },
+    { "id": "eff", "text": "Round-trip efficiencies around 80 to 90% are expected for such systems, but the published figure for the demonstrator is not well sourced.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "density", "text": "Energy stored is mass × g × height: one tonne raised 500 m stores about 4.9 MJ, or 1.4 kWh.", "status": "referenced", "confidence": "high", "refs": ["wiki-gravity-battery"] },
+    { "id": "shafts-available", "text": "Coal regions contain deep shafts that will close in coming decades; which of them are structurally fit for heavy cyclic loads is unknown.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "jobs", "text": "Reusing mines and hoisting skills for storage could offer some work in coal regions, though far fewer jobs than mining.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-gravity-battery", "title": "Gravity battery", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gravity_battery", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Lifting and lowering a mass to store energy is textbook mechanics.", "claimIds": ["gravity-def", "density"] },
+    "materials": { "state": "open", "reason": "Wire ropes, hoist drums and steel weights are standard mining equipment.", "claimIds": ["gravitricity"] },
+    "energy": { "state": "ajar", "reason": "Only about 1.4 kWh per tonne per 500 m; megawatt-hours need thousands of tonnes.", "claimIds": ["density", "eff"] },
+    "safety": { "state": "ajar", "reason": "Thousand-tonne weights cycling daily in old shafts need proven shaft stability and redundant ropes.", "claimIds": ["shafts-available"] },
+    "cost": { "state": "ajar", "reason": "Shaft-scale units have not yet shown costs competitive with batteries.", "claimIds": ["gravitricity", "eff"] },
+    "ethics": { "state": "open", "reason": "Gives worked-out mines and their communities a role in clean power.", "claimIds": ["jobs"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "high",
+  "limitations": [
+    "Low energy density: suits short, fast storage, not days of backup.",
+    "Every shaft is different; inspection and reinforcement may cost more than the battery.",
+    "Water ingress and gas in old mines complicate access."
+  ],
+  "trl": [
+    { "component": "Mine hoists and winches", "level": 9, "note": "Used in mining for over a century.", "claimIds": ["gravitricity"] },
+    { "component": "Gravity storage demonstrator", "level": 6, "note": "15 m, 250 kW demonstrator grid-connected in 2021.", "claimIds": ["gravitricity"] },
+    { "component": "Thousand-tonne mine-shaft battery", "level": 4, "note": "Designs published; no full-scale shaft unit reported in the source.", "claimIds": ["gravitricity", "shafts-available"] }
+  ],
+  "energyBudget": {
+    "title": "Energy in a hanging weight",
+    "question": "How much evening electricity does a weight in a mine shaft store?",
+    "inputs": [
+      { "key": "tonnes", "label": "Suspended mass", "unit": "t", "value": 2000, "min": 100, "max": 5000, "step": 100, "claimId": "gravitricity" },
+      { "key": "depth", "label": "Usable shaft height", "unit": "m", "value": 500, "min": 50, "max": 1500, "step": 50, "claimId": "shafts-available" },
+      { "key": "eff", "label": "Round-trip efficiency", "unit": "", "value": 0.8, "min": 0.5, "max": 0.95, "step": 0.05, "claimId": "eff" },
+      { "key": "home_kwh", "label": "Evening use per household", "unit": "kWh", "value": 1.5, "min": 0.5, "max": 5, "step": 0.5, "assumption": "Lights, fans, TV and cooking appliances for a few evening hours." }
+    ],
+    "outputs": [
+      { "key": "stored_mwh", "label": "Energy stored", "unit": "MWh", "expr": "tonnes * 1000 * 9.81 * depth / 3600000000", "digits": 3 },
+      { "key": "delivered_mwh", "label": "Energy delivered", "unit": "MWh", "expr": "stored_mwh * eff", "digits": 3 },
+      { "key": "homes", "label": "Households' evening covered", "unit": "homes", "expr": "delivered_mwh * 1000 / home_kwh", "digits": 2 }
+    ],
+    "conclusion": "Two thousand tonnes falling 500 m delivers about 2.2 MWh, an evening for roughly 1,500 homes. Useful, but it takes an enormous weight; the depth of the shaft is the single number that decides it."
+  },
+  "art": {
+    "palette": { "bg": "#e8e6e1", "ink": "#1c1f22", "accent": "#f2a900", "accent2": "#4a6b7c" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "weight",
+    "layout": "blueprint"
+  },
+  "relatives": [
+    { "title": "Gravitricity demonstrator, Edinburgh", "url": "https://en.wikipedia.org/wiki/Gravity_battery", "note": "A 15 m, 250 kW rig that proved the controls; the shaft version is the next step.", "kind": "prototype" },
+    { "title": "Pumped-storage hydroelectricity", "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity", "note": "The giant, proven cousin: water instead of steel, mountains instead of mines.", "kind": "product" }
+  ],
+  "smallestExperiment": "Lift a 10 kg bag of sand 3 m with a small DC motor-generator and a pulley, then let it fall back driving the same motor into a resistor. Measure the energy in and out, and multiply up to see how big a weight and how deep a shaft a town would need.",
+  "concepts": ["gravity energy storage mine shaft", "grid energy storage"],
+  "wikipedia": ["Gravity_battery", "Pumped-storage_hydroelectricity", "Grid_energy_storage"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
