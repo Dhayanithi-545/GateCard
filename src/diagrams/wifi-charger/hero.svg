@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="wifi-charger-hero-t wifi-charger-hero-d" data-card="wifi-charger">
+<title id="wifi-charger-hero-t">Wi-Fi Charger: any minute now</title>
+<desc id="wifi-charger-hero-d">A comic living room. A router on a shelf beams cheerful wifi arcs toward a phone in a charging case lying on a table. The phone has a worried face and a nearly empty battery. A wall calendar reads year 9,600 and a thought bubble from the phone says any minute now.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<path class="hv" d="M20 430H780"/>
+<rect class="hv fm" x="60" y="170" width="170" height="10"/><rect class="hv fm" x="111" y="144" width="68" height="24" rx="4"/><path class="hv" d="M123 144l-8 -34M167 144l8 -34"/><circle class="fs" cx="131" cy="156" r="2"/><circle class="fs" cx="141" cy="156" r="2"/><circle class="facc" cx="151" cy="156" r="2"/>
+<path class="ln wat" d="M213 112a40 40 0 0 1 0 44"/><path class="ln wat" d="M241 104a80 80 0 0 1 0 88"/><path class="ln wat" d="M269 96a120 120 0 0 1 0 132"/>
+<rect class="hv fm" x="420" y="360" width="260" height="14"/><path class="hv" d="M440 374v56M660 374v56"/>
+<g id="wifi-charger-part-patch-antenna" class="part" data-part="Patch antenna"><rect class="hv fp" x="500" y="312" width="110" height="48" rx="10"/><rect class="ln fm" x="514" y="320" width="26" height="22" rx="3"/></g>
+<g id="wifi-charger-part-phone-battery" class="part" data-part="Phone battery"><rect class="ln" x="560" y="322" width="36" height="16" rx="3"/><rect class="facc" x="562" y="325" width="4" height="10"/><path class="hv" d="M596 327v6"/></g>
+<circle class="fs" cx="465" cy="334" r="1.6"/><circle class="fs" cx="475" cy="334" r="1.6"/><circle class="ln" cx="470" cy="342" r="2.5"/>
+<path class="hv fp" d="M600 150h170v70h-120l-24 22l4 -22h-30z"/><text class="lb" x="612" y="178">any minute</text><text class="lb" x="612" y="198">now…</text>
+<rect class="hv fp" x="330" y="70" width="110" height="100"/><path class="ln" d="M330 96h110"/><text class="sm" x="385" y="88" text-anchor="middle">YEAR</text><text class="hd ta" x="385" y="136" text-anchor="middle">9 600</text>
+<text class="lb" x="40" y="470">ROUTER → PHONE: ABOUT 0.16 µW</text><text class="sm mt" x="40" y="486">a phone needs about 50 000 J</text>
+</svg>

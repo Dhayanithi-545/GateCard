@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "l1-sunshade",
+  "title": "The L1 Sunshade",
+  "tagline": "Trillions of gram-sized flyers parked between Earth and Sun to dim the sunlight by under two percent.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["wild-engineering", "climate-inventions"],
+  "tags": ["space", "geoengineering", "Lagrange point", "climate", "megastructure"],
+  "problem": "If the climate ever shifted abruptly, cutting emissions would act too slowly to help. Could we turn the Sun down slightly, from space, without putting anything into the air we breathe?",
+  "users": ["Climate scientists studying emergency options", "Space engineers sizing megaprojects", "Citizens and governments who would have to agree to it"],
+  "principle": "Between the Earth and the Sun there is a balance point, L1, where a small object can keep pace with Earth's orbit. A cloud of objects there casts a faint, permanent shadow across the whole planet.\n\nRoger Angel's 2006 design replaces one giant mirror with trillions of free-flying discs of thin transparent film, each about a gram. They deflect a little sunlight away from Earth and steer by trimming the push of sunlight on their surfaces. They would be launched in stacks by electromagnetic acceleration, then carried to L1 by ion propulsion and dealt out into a long cloud.",
+  "components": [
+    { "name": "Flyers", "material": "Thin transparent film discs, about 0.6 m wide and about 1 g each", "role": "Deflect a small share of sunlight away from Earth" },
+    { "name": "Radiation-pressure trim", "material": "Adjustable reflective patches on each flyer", "role": "Steers each flyer by changing the push of sunlight, holding it near L1" },
+    { "name": "Electromagnetic launcher", "material": "Long electromagnetic accelerator on Earth (unbuilt)", "role": "Throws stacks of flyers to escape speed without chemical rockets" },
+    { "name": "Ion-propelled carrier stack", "material": "Stack of flyers with an ion thruster module", "role": "Carries each stack from Earth to L1 and releases the flyers" }
+  ],
+  "steps": [
+    { "title": "Launch", "text": "Stacks of flyers are fired off Earth by an electromagnetic launcher." },
+    { "title": "Cruise", "text": "An ion thruster slowly pushes each stack out to the L1 point." },
+    { "title": "Deal out", "text": "At L1 the stack releases its flyers one by one into a long cloud pointing at the Sun." },
+    { "title": "Hold the shadow", "text": "Each flyer trims its sunlight push to stay in place; together they deflect about 1.8% of the sunlight headed for Earth." }
+  ],
+  "diagrams": [
+    {
+      "id": "shade-geometry",
+      "kind": "labelled",
+      "title": "Sun, cloud and Earth",
+      "caption": "Where the cloud sits and what it does. Distances are wildly out of scale.",
+      "alt": "A wide, not-to-scale diagram. The Sun is on the left and the Earth on the right. Near Earth, at a point labelled L1 about 1.5 million km sunward, a long cylindrical cloud of tiny flyers lies along the Sun-Earth line. Rays from the Sun pass through the cloud; a few are bent aside, and a label says about 1.8 percent of sunlight is deflected. A callout zooms in on one flyer, a thin disc with small trim patches, labelled about 0.6 m wide and 1 gram.",
+      "src": "shade-geometry.svg"
+    },
+    {
+      "id": "launch-steps",
+      "kind": "steps",
+      "title": "From launcher to cloud",
+      "caption": "The four stages of the delivery chain in Angel's proposal.",
+      "alt": "Four numbered panels. 1, launch: a long electromagnetic launcher on Earth fires a cylindrical stack of flyers upward. 2, cruise: the stack with an ion thruster glows faintly as it travels outward. 3, deal out: at L1 flyers peel off the stack like cards from a deck. 4, hold the shadow: a cloud of flyers deflects a few sunlight rays away from a small Earth.",
+      "src": "launch-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "angel-block", "text": "Angel proposed blocking 1.8% of the solar flux with a sunshade made of many small spacecraft orbiting near the inner Lagrange point (L1).", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "angel-mass", "text": "The design uses about 16 trillion flyers weighing about a gram each, launched in stacks of 800,000, for a total mass of about 20 million tons.", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "angel-areal", "text": "The complete flyer has an average areal density of about 4.2 g/m².", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "angel-launch", "text": "Flyers would reach escape speed by electromagnetic acceleration and then travel to L1 by ion propulsion.", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "angel-cost", "text": "Angel estimated a cost of a few trillion dollars, under 0.5% of world GDP, over about 25 years, with a projected lifetime of 50 years.", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "l1-distance", "text": "The paper places the cloud at least 1.5 million km from Earth, with a baseline of about 1.85 million km.", "status": "referenced", "confidence": "high", "refs": ["angel-2006"] },
+    { "id": "l1-unstable", "text": "L1 is an unstable equilibrium, so objects there drift unless they actively keep station.", "status": "referenced", "confidence": "high", "refs": ["wiki-sunshade"] },
+    { "id": "no-prototype", "text": "No prototype space sunshade has been launched.", "status": "referenced", "confidence": "high", "refs": ["wiki-sunshade"] },
+    { "id": "ion-flown", "text": "Ion thrusters are flight-proven, first space-tested on Deep Space 1 in 1998, but produce very low thrust.", "status": "referenced", "confidence": "high", "refs": ["wiki-ion"] },
+    { "id": "launcher-unbuilt", "text": "No electromagnetic launcher able to send payloads to escape speed has been built.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "termination", "text": "If solar dimming stopped abruptly, the climate would warm rapidly toward the level it would otherwise have reached (termination shock).", "status": "referenced", "confidence": "high", "refs": ["wiki-srm"] },
+    { "id": "regional", "text": "Solar dimming can leave substantial residual or overcompensating climate change at regional and seasonal scales.", "status": "referenced", "confidence": "high", "refs": ["wiki-srm"] },
+    { "id": "governance", "text": "Governing solar radiation modification is unresolved; rules made too early risk being too restrictive or too permissive.", "status": "referenced", "confidence": "medium", "refs": ["wiki-srm"] },
+    { "id": "not-substitute", "text": "Angel described the sunshade as no substitute for renewable energy, only a fallback for an abrupt climate crisis.", "status": "referenced", "confidence": "medium", "refs": ["wiki-sunshade"] }
+  ],
+  "references": [
+    { "id": "angel-2006", "title": "Feasibility of cooling the Earth with a cloud of small spacecraft near the inner Lagrange point (L1)", "publisher": "PNAS 103(46), 17184–17189 (R. Angel)", "year": 2006, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859907/", "accessed": "2026-12-24" },
+    { "id": "wiki-sunshade", "title": "Space sunshade", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Space_sunshade", "accessed": "2026-12-24" },
+    { "id": "wiki-srm", "title": "Solar radiation modification", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Solar_radiation_modification", "accessed": "2026-12-24" },
+    { "id": "wiki-ion", "title": "Ion thruster", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ion_thruster", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Shading from L1 is straightforward orbital mechanics and optics, if station is actively kept.", "claimIds": ["angel-block", "l1-unstable"] },
+    "materials": { "state": "ajar", "reason": "Thin film exists, but 16 trillion flyers and 20 million tons have never been made or flown.", "claimIds": ["angel-mass", "no-prototype"] },
+    "energy": { "state": "ajar", "reason": "Launch would rely on an electromagnetic launcher nobody has built, plus slow ion cruise.", "claimIds": ["angel-launch", "launcher-unbuilt", "ion-flown"] },
+    "safety": { "state": "ajar", "reason": "A failing cloud risks termination shock; regional climate effects are uneven.", "claimIds": ["termination", "regional"] },
+    "cost": { "state": "ajar", "reason": "The author's own estimate is a few trillion dollars over 25 years; nothing has been prototyped.", "claimIds": ["angel-cost", "no-prototype"] },
+    "ethics": { "state": "ajar", "reason": "One structure would dim sunlight for everyone; who decides is unresolved.", "claimIds": ["governance", "regional", "not-substitute"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "extreme",
+  "limitations": [
+    "Treats a symptom: it does nothing about ocean acidification from carbon dioxide.",
+    "Years of launches would pass before any measurable cooling.",
+    "Every flyer must keep station for decades; losses must be replaced continuously."
+  ],
+  "trl": [
+    { "component": "Ion propulsion", "level": 9, "note": "Flight-proven on deep-space missions.", "claimIds": ["ion-flown"] },
+    { "component": "Gram-scale film flyers with radiation-pressure trim", "level": 2, "note": "Concept analysed on paper; no prototype launched.", "claimIds": ["angel-mass", "no-prototype"] },
+    { "component": "Electromagnetic launch to escape speed", "level": 2, "note": "Proposed, not built.", "claimIds": ["launcher-unbuilt"] }
+  ],
+  "energyBudget": {
+    "title": "Shade budget",
+    "question": "How much shade, and how much mass, does dimming the Sun 1.8% take?",
+    "inputs": [
+      { "key": "f", "label": "Share of sunlight to remove", "unit": "fraction", "value": 0.018, "min": 0.005, "max": 0.05, "step": 0.001, "claimId": "angel-block" },
+      { "key": "R", "label": "Earth's radius", "unit": "m", "value": 6371000, "assumption": "Mean radius of the Earth, 6,371 km." },
+      { "key": "sigma", "label": "Areal density of the flyers", "unit": "kg/m²", "value": 0.0042, "min": 0.001, "max": 0.02, "step": 0.0002, "claimId": "angel-areal" },
+      { "key": "m1", "label": "Mass of one flyer", "unit": "kg", "value": 0.001, "claimId": "angel-mass" },
+      { "key": "rate", "label": "Launch rate", "unit": "kg/day", "value": 100000, "min": 10000, "max": 2000000, "step": 10000, "assumption": "A hypothetical 100 tonnes a day, every day." }
+    ],
+    "outputs": [
+      { "key": "area", "label": "Minimum shade area (perfect blocking)", "unit": "km²", "expr": "f * 3.1416 * R ^ 2 / 1000000", "digits": 3 },
+      { "key": "mass", "label": "Minimum flyer mass", "unit": "tonnes", "expr": "area * 1000000 * sigma / 1000", "digits": 3 },
+      { "key": "flyers", "label": "Number of flyers", "unit": "flyers", "expr": "mass * 1000 / m1", "digits": 2 },
+      { "key": "years", "label": "Years of launches", "unit": "years", "expr": "mass * 1000 / rate / 365", "digits": 3 }
+    ],
+    "conclusion": "Even with perfect blocking, the shade covers over two million square kilometres and weighs millions of tonnes. Angel's real design weighs about 20 million tons because its flyers deflect rather than block light. That is why it needs a launcher that does not exist yet."
+  },
+  "art": { "palette": { "bg": "#120d05", "ink": "#ffeccc", "accent": "#ffb000", "accent2": "#4fb3ff" }, "motif": "eclipse", "layout": "poster", "pattern": "pattern.svg", "hero": "hero.svg" },
+  "relatives": [
+    { "title": "Angel (2006), PNAS: cooling the Earth with a cloud of small spacecraft", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1859907/", "note": "The engineering study this card is built on.", "kind": "paper" },
+    { "title": "Space sunshade", "url": "https://en.wikipedia.org/wiki/Space_sunshade", "note": "History of sunshade proposals and their critics.", "kind": "history" },
+    { "title": "Solar radiation modification", "url": "https://en.wikipedia.org/wiki/Solar_radiation_modification", "note": "The wider debate on dimming sunlight, including stratospheric options.", "kind": "history" }
+  ],
+  "smallestExperiment": "Take Angel's flyer: cut a 0.6 m disc of 5 µm transparent film and weigh it. Then shine a lamp through a grid of such discs onto a light meter and measure how much light a sparse cloud actually removes compared with the naive area estimate.",
+  "concepts": ["space sunshade L1", "solar radiation management"],
+  "wikipedia": ["Space_sunshade", "Lagrange_point", "Solar_radiation_modification"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

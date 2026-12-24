@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "wifi-charger",
+  "title": "The Wi-Fi Charger",
+  "tagline": "A phone case that sips leftover router signal so you never plug in again. The maths says: see you in ten thousand years.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["everyday-life-redesigned", "useful-impossibilities"],
+  "tags": ["wi-fi", "phone", "energy harvesting", "radio", "inverse-square law"],
+  "problem": "Phones die at the worst moment, and every home is already bathed in Wi-Fi. Radio waves carry energy, and real devices already run on harvested radio power. Why not a phone case that quietly drinks the router's leftover signal and keeps the battery topped up forever?",
+  "users": ["Anyone who forgets to charge their phone", "Gadget buyers weighing 'charges from thin air' claims", "Students learning the inverse-square law"],
+  "principle": "A router radiates its signal in all directions. A patch antenna in the phone case catches the tiny slice that passes through its effective area, and a rectifier turns that radio-frequency current into direct current that a power manager can trickle into the battery.\n\nThe catch is geometry. The router's power spreads over a sphere that grows with the square of distance, and a palm-sized antenna at 2.4 GHz has an effective area of about a thousandth of a square metre. At a few metres the antenna collects well under a microwatt. The energy budget below divides a phone battery by that trickle.",
+  "components": [
+    { "name": "Patch antenna", "material": "Copper trace on a thin dielectric in the phone case", "role": "Catches 2.4 GHz Wi-Fi signal passing through its effective area" },
+    { "name": "Rectifier circuit", "material": "Schottky diodes and matching network", "role": "Turns the radio-frequency signal into direct current" },
+    { "name": "Power manager", "material": "Low-power boost converter chip", "role": "Collects microwatts until it can push a charge into the battery" },
+    { "name": "Phone battery", "material": "Lithium-ion cell, about 14 Wh", "role": "Stores the harvest; the thing we want to fill" }
+  ],
+  "steps": [
+    { "title": "The router shouts", "text": "The router radiates its signal in every direction, mostly to talk to devices, not to power them." },
+    { "title": "The antenna catches a sliver", "text": "The case antenna intercepts only the part of the spreading wave that crosses its small effective area." },
+    { "title": "Rectify and store", "text": "The rectifier turns the radio signal into direct current and the power manager banks it in tiny bursts." },
+    { "title": "Do the division", "text": "Divide the battery's energy by the harvested power. The answer is measured in millennia, not hours." }
+  ],
+  "diagrams": [
+    {
+      "id": "link-budget",
+      "kind": "labelled",
+      "title": "Where the power goes",
+      "caption": "The router's signal spreads over ever larger spheres; the phone case catches a tiny patch of one of them. Not to scale.",
+      "alt": "A router on the left radiates three expanding dashed circles labelled 1 m, 2 m and 3 m, with a note that the same power is spread over a sphere four times larger each time the distance doubles. On the right, a phone in a case sits on the 3 m circle. Callouts label the patch antenna in the case, the rectifier circuit, the power manager and the phone battery. A side box gives about 0.1 W from the router and well under a microwatt reaching the battery.",
+      "src": "link-budget.svg"
+    },
+    {
+      "id": "case-exploded",
+      "kind": "exploded",
+      "title": "The case, exploded",
+      "caption": "The four layers of the imagined harvesting case, pulled apart front to back.",
+      "alt": "An exploded oblique view of a phone and case. From back to front: the case back carrying a square copper patch antenna, a thin board holding the rectifier circuit, a small chip for the power manager, and the phone with its battery outlined inside. Arrows show the signal entering the antenna and direct current flowing to the battery.",
+      "src": "case-exploded.svg"
+    }
+  ],
+  "claims": [
+    { "id": "powifi", "text": "Researchers powered battery-free temperature and camera sensors from a Wi-Fi router at 20 and 17 feet, and recharged coin-cell batteries at up to 28 feet, in a system tested in six homes.", "status": "referenced", "confidence": "high", "refs": ["talla-2015"] },
+    { "id": "friis", "text": "In free space, received power falls with the square of distance: Pr/Pt = Gt·Gr·(λ/4πd)², where λ is the wavelength and d the distance.", "status": "referenced", "confidence": "high", "refs": ["wiki-friis"] },
+    { "id": "battery", "text": "Teardowns found a 13.83 Wh battery in the iPhone 16 and a 15.55 Wh battery in the iPhone 16e.", "status": "referenced", "confidence": "high", "refs": ["macrumors-16e"] },
+    { "id": "router-power", "text": "Home Wi-Fi routers at 2.4 GHz radiate on the order of 0.1 W; European rules cap them at about that level, and other regions allow more, but still around a watt.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "rect-eff", "text": "At sub-microwatt input powers, practical rectifiers convert only a modest fraction, perhaps 10 to 40 percent, of the radio power into stored energy.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "powercast", "text": "Commercial radio-frequency power products are aimed at battery-free edge sensors and tags, not at charging phones.", "status": "referenced", "confidence": "medium", "refs": ["powercast"] },
+    { "id": "boost-illegal", "text": "Raising router power enough to charge a phone at a useful rate would break radio power limits and raise exposure questions.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "parts-cheap", "text": "A copper patch antenna, a diode rectifier and a power-management chip are cheap, mature parts.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "hype", "text": "Products sold as charging phones from ambient Wi-Fi would mislead buyers about what they can deliver.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "talla-2015", "title": "Powering the Next Billion Devices with Wi-Fi", "publisher": "arXiv:1505.06815 (Talla, Kellogg, Ransford, Naderiparizi, Gollakota, Smith)", "year": 2015, "url": "https://arxiv.org/abs/1505.06815", "accessed": "2026-12-24" },
+    { "id": "wiki-friis", "title": "Friis transmission equation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Friis_transmission_equation", "accessed": "2026-12-24" },
+    { "id": "macrumors-16e", "title": "iPhone 16e teardown", "publisher": "MacRumors", "year": 2025, "url": "https://www.macrumors.com/2025/02/28/iphone-16e-teardown/", "accessed": "2026-12-24" },
+    { "id": "powercast", "title": "Powercast: wireless power products", "publisher": "Powercast Corporation", "url": "https://www.powercastco.com/", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Harvesting radio power is real physics; Wi-Fi has already powered small sensors.", "claimIds": ["powifi", "friis"] },
+    "materials": { "state": "open", "reason": "Antennas, rectifiers and power chips exist off the shelf.", "claimIds": ["parts-cheap", "powifi"] },
+    "energy": { "state": "closed", "reason": "Inverse-square spreading leaves well under a microwatt for a phone that needs about 50,000 joules.", "claimIds": ["friis", "battery", "router-power", "rect-eff"] },
+    "safety": { "state": "open", "reason": "Catching leftover signal adds no exposure; only boosting the router to make it work would.", "claimIds": ["boost-illegal"] },
+    "cost": { "state": "open", "reason": "The parts are cheap; RF harvesting products already sell for sensors.", "claimIds": ["parts-cheap", "powercast"] },
+    "ethics": { "state": "open", "reason": "Harmless as a sensor trick; the risk is marketing that oversells it for phones.", "claimIds": ["hype"] }
+  },
+  "derivedClass": "speculative",
+  "complexity": "low",
+  "limitations": [
+    "Received power falls with the square of distance; walls and bodies cut it further.",
+    "Routers transmit in bursts and spend part of their time silent.",
+    "Higher-gain antennas help only if pointed at the router, and they are larger than a phone."
+  ],
+  "trl": [
+    { "component": "RF power for battery-free sensors", "level": 9, "note": "Sold commercially for edge sensors and tags.", "claimIds": ["powercast"] },
+    { "component": "Wi-Fi-powered sensors in homes", "level": 5, "note": "Demonstrated by researchers in six real homes.", "claimIds": ["powifi"] },
+    { "component": "Phone charging from ambient Wi-Fi", "level": 1, "note": "Fails the energy budget by many orders of magnitude.", "claimIds": ["friis", "battery"] }
+  ],
+  "energyBudget": {
+    "title": "Charging budget",
+    "question": "How long would ambient Wi-Fi take to fill a phone battery?",
+    "inputs": [
+      { "key": "P", "label": "Router radiated power", "unit": "W", "value": 0.1, "min": 0.01, "max": 1, "step": 0.01, "claimId": "router-power" },
+      { "key": "d", "label": "Distance to the router", "unit": "m", "value": 3, "min": 0.5, "max": 15, "step": 0.5, "assumption": "Phone on a table across the room." },
+      { "key": "lam", "label": "Wavelength at 2.4 GHz", "unit": "m", "value": 0.125, "assumption": "Speed of light divided by 2.4 GHz." },
+      { "key": "G", "label": "Antenna gain", "unit": "×", "value": 1, "min": 1, "max": 6, "step": 0.5, "assumption": "A simple antenna in a case, not aimed: about isotropic." },
+      { "key": "eff", "label": "Rectifier efficiency", "unit": "fraction", "value": 0.3, "min": 0.05, "max": 0.8, "step": 0.05, "claimId": "rect-eff" },
+      { "key": "duty", "label": "Share of time the router transmits", "unit": "fraction", "value": 0.5, "min": 0.05, "max": 1, "step": 0.05, "assumption": "Guess for a busy home network." },
+      { "key": "E", "label": "Phone battery energy", "unit": "J", "value": 49788, "claimId": "battery" }
+    ],
+    "outputs": [
+      { "key": "A", "label": "Antenna effective area", "unit": "m²", "expr": "lam ^ 2 / (4 * 3.1416) * G", "digits": 3 },
+      { "key": "S", "label": "Power density at the phone", "unit": "W/m²", "expr": "P / (4 * 3.1416 * d ^ 2)", "digits": 3 },
+      { "key": "uW", "label": "Power reaching the battery", "unit": "µW", "expr": "S * A * eff * duty * 1000000", "digits": 2 },
+      { "key": "years", "label": "Time for one full charge", "unit": "years", "expr": "E / (uW / 1000000) / 31557600", "digits": 2 }
+    ],
+    "conclusion": "About a sixth of a microwatt reaches the battery, so one charge takes thousands of years. Even a 1 W router at half a metre with a perfect antenna takes weeks. Wi-Fi can wake a sensor; it cannot feed a phone."
+  },
+  "art": { "palette": { "bg": "#f4f0ff", "ink": "#241a3d", "accent": "#7b3fe4", "accent2": "#ff8a3d" }, "motif": "waves", "layout": "comic", "pattern": "pattern.svg", "hero": "hero.svg" },
+  "relatives": [
+    { "title": "PoWiFi: Powering the Next Billion Devices with Wi-Fi", "url": "https://arxiv.org/abs/1505.06815", "note": "The honest version: Wi-Fi powering tiny sensors and coin cells.", "kind": "paper" },
+    { "title": "Powercast RF wireless power", "url": "https://www.powercastco.com/", "note": "Commercial radio power for battery-free sensors and tags.", "kind": "product" }
+  ],
+  "smallestExperiment": "Put a cheap RF power meter or a rectenna kit 1, 2 and 4 m from your router and log the microwatts. Check that each doubling of distance cuts the power about fourfold, then divide your phone's battery by your best reading.",
+  "concepts": ["RF energy harvesting", "Wi-Fi power transfer", "rectenna"],
+  "wikipedia": ["Friis_transmission_equation", "Rectenna", "Wireless_power_transfer"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
