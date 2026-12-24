@@ -23,7 +23,7 @@ const room = roomById(card.collections[0] ?? '');
         <Verdict cls={card.derivedClass} />
         {card.status === 'editorial-demo' && <span class="demo-badge">Editorial demo</span>}
       </div>
-      <h3 id={`t-${card.id}`}><a href={href(`cards/${card.id}/`)}>{card.title}</a></h3>
+      <h3 id={`t-${card.id}`}><a href={href(`cards/${card.id}/`)} style={`view-transition-name: card-${card.id}`}>{card.title}</a></h3>
       <p class="tagline">{card.tagline}</p>
       <div class="tile-meta">
         <GateRail gates={card.gates} compact label={`${card.title} gates`} />

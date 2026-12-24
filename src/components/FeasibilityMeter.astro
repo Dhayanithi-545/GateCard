@@ -1,0 +1,24 @@
+---
+import { CLASS_LABELS, type FeasibilityClass } from '../lib/types';
+interface Props { cls: FeasibilityClass }
+const { cls } = Astro.props;
+// Order on the dial, left to right: from "breaks physics" to "known science".
+const order: FeasibilityClass[] = ['violates-known-constraints', 'speculative', 'engineering-extrapolation', 'established-science'];
+const idx = order.indexOf(cls);
+const angle = -67.5 + idx * 45;
+const seg = (i: number) => {
+  const a0 = (-90 + i * 45) * (Math.PI / 180);
+  const a1 = (-90 + (i + 1) * 45) * (Math.PI / 180);
+  const r = 80, cx = 100, cy = 100;
+  const p = (a: number, rr: number) => `${(cx + rr * Math.sin(a)).toFixed(2)} ${(cy - rr * Math.cos(a)).toFixed(2)}`;
+  return `M ${p(a0, r)} A ${r} ${r} 0 0 1 ${p(a1, r)} L ${p(a1, 52)} A 52 52 0 0 0 ${p(a0, 52)} Z`;
+};
+const fills = ['var(--c-closed)', 'var(--c-unassessed)', 'var(--c-ajar)', 'var(--c-open)'];
+---
+<figure class="meter" style={`--needle:${angle}deg`}>
+  <svg viewBox="0 0 200 112" role="img" aria-label={`Feasibility meter: ${CLASS_LABELS[cls]}`}>
+    {order.map((_, i) => <path d={seg(i)} fill={fills[i]} opacity={i === idx ? 1 : 0.28} />)}
+    <g class="meter-needle"><path d="M100 100 L100 30" stroke="currentColor" stroke-width="4" stroke-linecap="round" /><circle cx="100" cy="100" r="8" fill="currentColor" /></g>
+  </svg>
+  <figcaption><span class="xsmall">Breaks physics</span><strong>{CLASS_LABELS[cls]}</strong><span class="xsmall">Known science</span></figcaption>
+</figure>

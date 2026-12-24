@@ -9,6 +9,10 @@ import CollectButton from '../../../islands/CollectButton';
 import ShareMenu from '../../../islands/ShareMenu';
 import LiveResearch from '../../../islands/LiveResearch';
 import Comments from '../../../islands/Comments';
+import CompareSlider from '../../../islands/CompareSlider';
+import AiCardTools from '../../../islands/AiCardTools';
+import FeasibilityMeter from '../../../components/FeasibilityMeter.astro';
+import GateLocks from '../../../components/GateLocks.astro';
 import { diagramSvg, getCards } from '../../../lib/cards';
 import { explainClass } from '../../../lib/derive';
 import { renderMarkdown } from '../../../lib/sanitize';
@@ -35,6 +39,21 @@ const primarySvg = diagramSvg(card.id, card.diagrams[0]?.src);
 const correctionUrl = SUBMIT_ENABLED ? `https://github.com/${SUBMIT_REPO}/issues/new?${new URLSearchParams({ template: 'claim-correction.yml', title: `[Correction] ${card.title}`, card: `${card.title} (${card.id}, version ${card.version})` })}` : null;
 const reportUrl = SUBMIT_ENABLED ? `https://github.com/${SUBMIT_REPO}/issues/new?${new URLSearchParams({ template: 'report.yml', title: `[Report] ${card.title}`, target: `${pageUrl}` })}` : null;
 const refd = card.claims.filter((c) => c.status === 'referenced').length;
+const layout = card.art?.layout ?? 'blueprint';
+const pal = card.art?.palette;
+const heroSvg = card.art?.hero ? diagramSvg(card.id, card.art.hero) : null;
+const patternUrl = card.art?.pattern ? href(`diagrams/${card.id}/${card.art.pattern.replace(/\.svg$/, '')}.svg`) : null;
+const artStyle = [
+  pal && `--art-bg:${pal.bg};--art-ink:${pal.ink};--art-accent:${pal.accent};--art-accent2:${pal.accent2 ?? pal.accent}`,
+  patternUrl && `--art-pattern:url('${patternUrl}')`,
+].filter(Boolean).join(';');
+const specimenNo = String(all.findIndex((c) => c.id === card.id) + 1).padStart(3, '0');
+const firstSentence = (md: string) => {
+  const t = md.replace(/[*_#>\[\]]/g, '').split(/\n\n/)[0];
+  const m = t.match(/^.*?[.!?](\s|$)/);
+  return (m ? m[0] : t).trim().slice(0, 240);
+};
+
 
 const sections = [
   ['problem', 'The problem'],
@@ -52,59 +71,79 @@ const sections = [
 const num = (id: string) => String(sections.findIndex((s) => s[0] === id) + 1).padStart(2, '0');
 ---
 <Base title={card.title} description={`${card.tagline} Verdict: derived from six feasibility gates, with ${card.references.length} sources.`} section="catalogue">
-  <article>
-    <header class="card-hero">
+  <article class="art-article" data-layout={layout} style={artStyle}>
+    <header class="art-hero" data-layout={layout} style={artStyle}>
+      <div class="art-pattern" aria-hidden="true"></div>
       <div class="wrap">
         <ol class="breadcrumb">
           <li><a href={href('halls/')}>Halls</a></li>
           {rooms[0] && <li><a href={href(`halls/${rooms[0].id}/`)}>{rooms[0].title}</a></li>}
           <li aria-current="page">{card.title}</li>
         </ol>
-        <div class="card-hero-grid">
-          <div>
+        <div class="art-grid">
+          <div class="art-copy">
+            {layout === 'blueprint' ? (
+              <dl class="title-block">
+                <div><dt>Drawing</dt><dd>{card.id.toUpperCase()}</dd></div>
+                <div><dt>Revision</dt><dd>v{card.version}, {card.updated}</dd></div>
+                <div><dt>Scale</dt><dd>Not to scale</dd></div>
+                <div><dt>Status</dt><dd>{card.status === 'editorial-demo' ? 'Editorial demo' : 'Community'}</dd></div>
+              </dl>
+            ) : null}
             <div class="badge-row">
               <Verdict cls={card.derivedClass} />
               {card.status === 'editorial-demo' && <span class="demo-badge" data-demo-badge>Editorial demo</span>}
               <span class="tag">Complexity: {card.complexity}</span>
             </div>
-            <h1>{card.title}</h1>
-            <p class="tagline">{card.tagline}</p>
-            <GateRail gates={card.gates} animate label="The six gates, at a glance" />
-            <p class="small muted" style="margin-top:var(--sp-4)">{explainClass(card.gates)} <a href={href('method/#rule')}>How the rule works</a>.</p>
-            <div class="btn-row no-print" style="margin-top:var(--sp-5)">
+            <h1 style={`view-transition-name: card-${card.id}`}>{card.title}</h1>
+            {layout === 'comic' ? <p class="bubble">{card.tagline}</p> : <p class="tagline">{card.tagline}</p>}
+            <div class="art-dials">
+              <FeasibilityMeter cls={card.derivedClass} />
+              <div class="art-rail">
+                <GateRail gates={card.gates} animate label="The six gates, at a glance" />
+                <p class="small rule-note">{explainClass(card.gates)} <a href={href('method/#rule')}>How the rule works</a>.</p>
+              </div>
+            </div>
+            <div class="btn-row no-print">
               <CollectButton client:idle itemRef={`editorial:${card.id}`} title={card.title} />
               <a class="btn" href={href(`studio/edit/?remix=${card.id}`)}>Remix this card</a>
             </div>
-            <div style="margin-top:var(--sp-3)" class="no-print">
-              <ShareMenu client:idle card={card} url={pageUrl} />
-            </div>
+            <div class="no-print" style="margin-top:var(--sp-3)"><ShareMenu client:idle card={card} url={pageUrl} /></div>
           </div>
-          <div class="gc" data-tile>
-            <div class="gc-inner">
-              <div class="gc-face tile-front">
-                <div class="gc-strip"><span>GateCard {card.status === 'editorial-demo' ? 'editorial demo' : ''}</span><span>v{card.version}</span></div>
-                <div class="plate" style="min-height:12rem">
-                  {primarySvg ? <div class="plate-svg" set:html={primarySvg} /> : <div class="plate-missing">Diagram in preparation</div>}
-                </div>
-                <h3>{card.title}</h3>
-                <p class="small muted" style="margin:0">{card.diagrams[0]?.caption}</p>
-                <div class="btn-row" style="margin-top:auto"><button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip: see the evidence</button></div>
-              </div>
-              <div class="gc-face gc-back tile-back">
-                <div class="gc-strip"><span>Evidence</span><span>{refd} of {card.claims.length} claims referenced</span></div>
-                <ul class="small" style="margin:0;padding-left:1.1rem">
-                  {GATE_KEYS.map((k) => <li><strong>{GATE_LABELS[k]}, {STATE_LABELS[card.gates[k].state].toLowerCase()}:</strong> {card.gates[k].reason}</li>)}
-                </ul>
-                <div class="btn-row" style="margin-top:auto">
-                  <a class="btn small" href="#ledger">Read the ledger</a>
-                  <button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip back</button>
-                </div>
-              </div>
-            </div>
+          <div class="art-figure">
+            {heroSvg ? <div class="hero-art" set:html={heroSvg} /> : primarySvg ? <div class="hero-art plate-svg" set:html={primarySvg} /> : null}
+            {layout === 'specimen' && <div class="specimen-tag" aria-hidden="true"><span>No. {specimenNo}</span><span>{rooms[0]?.title}</span></div>}
           </div>
         </div>
       </div>
     </header>
+
+    <section class="glance wrap" aria-label="At a glance">
+      <div class="gc" data-tile>
+        <div class="gc-inner">
+          <div class="gc-face tile-front">
+            <div class="gc-strip"><span>GateCard {card.status === 'editorial-demo' ? 'editorial demo' : ''}</span><span>v{card.version}</span></div>
+            <div class="plate" style="min-height:12rem">
+              {primarySvg ? <div class="plate-svg" set:html={primarySvg} /> : <div class="plate-missing">Diagram in preparation</div>}
+            </div>
+            <h3>{card.title}</h3>
+            <p class="small muted" style="margin:0">{card.diagrams[0]?.caption}</p>
+            <div class="btn-row" style="margin-top:auto"><button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip: see the evidence</button></div>
+          </div>
+          <div class="gc-face gc-back tile-back">
+            <div class="gc-strip"><span>Evidence</span><span>{refd} of {card.claims.length} claims referenced</span></div>
+            <ul class="small" style="margin:0;padding-left:1.1rem">
+              {GATE_KEYS.map((k) => <li><strong>{GATE_LABELS[k]}, {STATE_LABELS[card.gates[k].state].toLowerCase()}:</strong> {card.gates[k].reason}</li>)}
+            </ul>
+            <div class="btn-row" style="margin-top:auto">
+              <a class="btn small" href="#ledger">Read the ledger</a>
+              <button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip back</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      {heroSvg && <div class="no-print"><CompareSlider client:visible svg={heroSvg} title={card.title} before={firstSentence(card.problem)} after={card.tagline} /></div>}
+    </section>
 
     <div class="wrap card-layout">
       <nav class="toc" aria-label="On this card">
@@ -129,7 +168,8 @@ const num = (id: string) => String(sections.findIndex((s) => s[0] === id) + 1).p
             </div>
           ))}
           <h3 style="margin-top:var(--sp-6)">Step by step</h3>
-          <ol class="steps">{card.steps.map((s) => <li><div><h3>{s.title}</h3><p>{s.text}</p></div></li>)}</ol>
+          <ol class={`steps steps--${layout}`} style={`--n:${card.steps.length}`} data-reveal>{card.steps.map((s, i) => <li style={`--i:${i}`}><div><h3>{s.title}</h3><p>{s.text}</p></div></li>)}</ol>
+          <div class="no-print" style="margin-top:var(--sp-6)"><AiCardTools client:visible title={card.title} problem={card.problem} principle={card.principle} gatesSummary={GATE_KEYS.map((k) => `${GATE_LABELS[k]}: ${card.gates[k].state}. ${card.gates[k].reason}`).join(" | ")} /></div>
         </section>
 
         <section class="card-section" id="parts" aria-labelledby="h-parts">
@@ -149,23 +189,7 @@ const num = (id: string) => String(sections.findIndex((s) => s[0] === id) + 1).p
         <section class="card-section" id="gates" aria-labelledby="h-gates">
           <h2 id="h-gates"><span class="n">{num('gates')}</span>The six gates</h2>
           <p class="prose">Each gate is <strong>open</strong>, <strong>ajar</strong>, <strong>closed</strong> or <strong>unassessed</strong>, and cites claims from the evidence ledger. The verdict, <Verdict cls={card.derivedClass} />, is derived from the gates by a fixed rule: {CLASS_MEANINGS[card.derivedClass]}</p>
-          <ul class="gate-details">
-            {GATE_KEYS.map((k) => (
-              <li class="gate-detail" data-state={card.gates[k].state}>
-                <div>
-                  <h3>{GATE_LABELS[k]}</h3>
-                  <span class="chip conf">{STATE_LABELS[card.gates[k].state]}</span>
-                </div>
-                <div>
-                  <p class="q">{GATE_QUESTIONS[k]}</p>
-                  <p>{card.gates[k].reason}</p>
-                  {card.gates[k].claimIds.length > 0 && (
-                    <p class="xsmall muted" style="margin:0">Evidence: {card.gates[k].claimIds.map((id, i) => (<>{i > 0 && ', '}<a href={`#claim-${id}`}>{id}</a>{claimById.get(id)?.status === 'unverified-hypothesis' ? ' (hypothesis)' : ''}</>))}</p>
-                  )}
-                </div>
-              </li>
-            ))}
-          </ul>
+          <GateLocks card={card} />
           <div style="margin-top:var(--sp-6)" class="no-print">
             <GateSandbox client:visible gates={card.gates} title={card.title} />
           </div>

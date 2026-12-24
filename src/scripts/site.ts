@@ -85,3 +85,24 @@ document.querySelectorAll<HTMLElement>('[data-tile]').forEach((tile) => {
   }));
   tile.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && tile.classList.contains('is-flipped')) { set(false); front?.querySelector<HTMLElement>('[data-flip]')?.focus(); } });
 });
+
+// Exploded hero: scrolling pulls the illustration's layers apart (if it has data-layer hooks)
+// and tilts the drawing slightly. Off under reduced motion.
+const explodedHero = document.querySelector<HTMLElement>('[data-layout="exploded"] .hero-art');
+if (explodedHero && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const layers = Array.from(explodedHero.querySelectorAll<SVGElement>('[data-layer]'));
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const r = explodedHero.getBoundingClientRect();
+    const t = Math.min(1, Math.max(0, (window.innerHeight * 0.6 - r.top) / (r.height + window.innerHeight * 0.4)));
+    explodedHero.style.setProperty('--scroll', t.toFixed(3));
+    for (const l of layers) {
+      const dx = Number(l.getAttribute('data-explode-dx') ?? 0) * t;
+      const dy = Number(l.getAttribute('data-explode-dy') ?? 0) * t;
+      l.style.transform = `translate(${dx}px, ${dy}px)`;
+    }
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+}
