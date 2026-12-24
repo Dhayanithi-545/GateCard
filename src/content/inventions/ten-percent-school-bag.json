@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "ten-percent-school-bag",
+  "title": "The Ten-Percent School Bag",
+  "tagline": "A school bag that weighs itself against the child wearing it, glows amber past the limit, and quietly asks why Tuesday's maths book is in on Wednesday.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["ideas-worth-prototyping", "everyday-life-redesigned"],
+  "tags": ["school bag", "children", "load cell", "posture", "India", "education policy"],
+  "problem": "Indian school children often carry heavy bags: every textbook and notebook 'just in case', a water bottle, a tiffin. In 2020 the Ministry of Education's School Bag Policy recommended that a bag should weigh no more than 10% of the child's body weight across classes I to X. Nobody, however, weighs the bag at 7 a.m. while a child hunts for socks.\n\nThe same policy advised against wheeled trolley bags, because they can hurt children on stairs. So the answer is not wheels. It is a bag that knows its own weight, carries it well, and helps the child pack less.",
+  "users": ["School children, especially in the primary and middle classes", "Parents packing bags in a morning rush", "Schools trying to follow the bag-weight policy"],
+  "principle": "Two small strain-gauge load cells sit where the shoulder straps meet the bag. Together they measure the bag's weight every time it is lifted. A parent sets the child's body weight once on a small dial inside the flap (and updates it at birthdays). A light bar on the strap glows green under 10% of body weight, amber near it, and red over it.\n\nA padded hip belt and chest strap move part of the load from the shoulders to the hips and hold it close to the back, as hikers' packs do. Optionally, stickers with tiny NFC tags go inside each textbook cover; a reader in the bag checks them against the day's timetable, set by a parent, and blinks to point out books that are not needed today.\n\nEverything runs on a coin cell for a school year. No location tracking, no app required: it is a scale, a light and a belt.",
+  "components": [
+    { "name": "Strap load cells", "material": "Two strain-gauge load cells at the strap anchors", "role": "Weigh the bag whenever it is lifted" },
+    { "name": "Body-weight dial", "material": "Rotary dial inside the flap, 15 to 60 kg", "role": "Sets the child's weight so the bag knows its 10% limit" },
+    { "name": "Strap light bar", "material": "Three LEDs (green, amber, red) under a soft window on the shoulder strap", "role": "Shows the load against the limit at a glance" },
+    { "name": "Hip belt and chest strap", "material": "Padded webbing with buckles", "role": "Move load to the hips and keep it close to the spine" },
+    { "name": "Book tag reader", "material": "NFC reader and stickers inside textbook covers", "role": "Spots books not on today's timetable (optional)" },
+    { "name": "Coin cell", "material": "CR2032 lithium coin cell", "role": "Powers the electronics for a school year" }
+  ],
+  "steps": [
+    { "title": "Set once", "text": "A parent sets the child's body weight on the dial and, optionally, the weekly timetable." },
+    { "title": "Pack", "text": "As books go in, lifting the bag shows green, amber or red." },
+    { "title": "Prune", "text": "If it glows red, the book reader blinks for any tagged book not needed today." },
+    { "title": "Wear it well", "text": "Buckle the hip belt and chest strap so the load rides close and low." }
+  ],
+  "diagrams": [
+    {
+      "id": "bag-exploded",
+      "kind": "exploded",
+      "title": "The bag, pulled apart",
+      "caption": "Load cells at the strap anchors, a light bar on the strap, a dial in the flap, the belts and the optional tag reader.",
+      "alt": "An exploded view of a child's backpack. The front panel is pulled forward to reveal a small electronics pod with a coin cell and an NFC reader. The shoulder straps are lifted away, showing two small load cells at their top anchors and a three-light bar on one strap. The top flap opens to show a weight dial marked 15 to 60 kilograms. Below, a padded hip belt and a chest strap are drawn separated from the bag. Labels name each part.",
+      "src": "bag-exploded.svg"
+    },
+    {
+      "id": "bag-steps",
+      "kind": "steps",
+      "title": "Morning, in four moves",
+      "caption": "Set, pack, prune, wear.",
+      "alt": "Four numbered panels. 1: a parent's hand turns a dial to 25 kilograms. 2: books drop into the bag and the strap light shows red. 3: two books with blinking tags are lifted out and the light turns green. 4: a child walks to school upright with hip and chest straps buckled.",
+      "src": "bag-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "policy-10", "text": "India's Education Ministry School Bag Policy (December 2020) caps school bag weight at 10 per cent of the student's body weight across classes I to X.", "status": "referenced", "confidence": "high", "refs": ["tribune-2020"] },
+    { "id": "no-wheels", "text": "The policy recommends against wheeled carriers or trolley school bags because they may hurt children while climbing stairs.", "status": "referenced", "confidence": "high", "refs": ["tribune-2020"] },
+    { "id": "load-cell", "text": "A load cell converts a force such as tension or compression into a signal; strain-gauge load cells are the kind most often found in industrial settings.", "status": "referenced", "confidence": "high", "refs": ["wiki-load-cell"] },
+    { "id": "hip-belt", "text": "A hip belt and chest strap shift part of a backpack's load from the shoulders to the hips and keep it closer to the body; how much this helps a young child has not been checked against a study here.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "cheap-parts", "text": "Strain-gauge sensors like those in cheap luggage scales, three LEDs and a coin cell would add only a small amount to the cost of a school bag.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "coin-life", "text": "Waking only when lifted, the electronics can run for a school year on one coin cell.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "tribune-2020", "title": "Easing the burden: School bag can't weigh more than 10 per cent of the child's weight", "publisher": "The Tribune (India)", "year": 2020, "url": "https://www.tribuneindia.com/news/schools/easing-the-burden-school-bag-cant-weigh-more-that-10-per-cent-of-the-childs-weight-181992", "accessed": "2026-12-24" },
+    { "id": "wiki-load-cell", "title": "Load cell", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Load_cell", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Weighing a bag with strain gauges is everyday engineering.", "claimIds": ["load-cell"] },
+    "materials": { "state": "open", "reason": "Load cells, LEDs, NFC stickers and webbing are commodity parts.", "claimIds": ["load-cell", "cheap-parts"] },
+    "energy": { "state": "open", "reason": "Electronics that wake only when lifted live for months on a coin cell.", "claimIds": ["coin-life"] },
+    "safety": { "state": "open", "reason": "No wheels, as the policy advises; low-voltage parts sealed in fabric.", "claimIds": ["no-wheels"] },
+    "cost": { "state": "open", "reason": "The added parts cost little next to the bag itself.", "claimIds": ["cheap-parts"] },
+    "ethics": { "state": "open", "reason": "Helps follow a child-health policy without tracking the child.", "claimIds": ["policy-10"] }
+  },
+  "derivedClass": "established-science",
+  "complexity": "low",
+  "limitations": [
+    "The bag can only report the weight; schools still decide how many books children must bring.",
+    "Body weight must be updated as children grow.",
+    "Book tags only help if parents enter the timetable."
+  ],
+  "trl": [
+    { "component": "Strain-gauge load cell", "level": 9, "note": "Industrial and consumer scales.", "claimIds": ["load-cell"] },
+    { "component": "Backpack hip belt and chest strap", "level": 9, "note": "Standard on hiking packs.", "claimIds": ["hip-belt"] },
+    { "component": "Self-weighing school bag with limit light", "level": 3, "note": "Editorial concept; parts proven, integration untested.", "claimIds": ["cheap-parts", "coin-life"] }
+  ],
+  "energyBudget": {
+    "title": "Weight budget for a Tuesday",
+    "question": "How far over the 10% limit is a typical overpacked bag, and how many books must come out?",
+    "inputs": [
+      { "key": "child_kg", "label": "Child's body weight", "unit": "kg", "value": 25, "min": 15, "max": 60, "step": 1, "assumption": "A primary-school child; set your own." },
+      { "key": "limit", "label": "Policy limit", "unit": "share of body weight", "value": 0.1, "claimId": "policy-10" },
+      { "key": "bag_kg", "label": "Empty bag", "unit": "kg", "value": 0.8, "min": 0.3, "max": 1.5, "step": 0.1, "assumption": "A sturdy padded backpack." },
+      { "key": "extras_kg", "label": "Water bottle and tiffin", "unit": "kg", "value": 1.2, "min": 0, "max": 2.5, "step": 0.1, "assumption": "A full 750 ml bottle and a steel tiffin." },
+      { "key": "books", "label": "Books and notebooks packed", "unit": "", "value": 8, "min": 0, "max": 20, "step": 1, "assumption": "Everything, just in case." },
+      { "key": "book_kg", "label": "Average mass per book", "unit": "kg", "value": 0.35, "min": 0.1, "max": 0.8, "step": 0.05, "assumption": "A mix of textbooks and notebooks." }
+    ],
+    "outputs": [
+      { "key": "allowed", "label": "Allowed bag weight", "unit": "kg", "expr": "child_kg * limit" },
+      { "key": "packed", "label": "Packed bag weight", "unit": "kg", "expr": "bag_kg + extras_kg + books * book_kg" },
+      { "key": "over", "label": "Over the limit by", "unit": "kg", "expr": "packed - allowed" },
+      { "key": "remove", "label": "Books to take out", "unit": "books", "expr": "over / book_kg", "digits": 2 }
+    ],
+    "conclusion": "For a 25 kg child, the limit is 2.5 kg, and the bottle, tiffin and bag alone use 2 kg of it. Eight books make the bag almost double the limit: about seven of the eight would have to stay home. The light makes that visible; the timetable decides it."
+  },
+  "art": {
+    "palette": { "bg": "#fdf3e7", "ink": "#22263a", "accent": "#f08a24", "accent2": "#3c8fd6" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "books",
+    "layout": "exploded"
+  },
+  "relatives": [
+    { "title": "School Bag Policy 2020 (news report)", "url": "https://www.tribuneindia.com/news/schools/easing-the-burden-school-bag-cant-weigh-more-that-10-per-cent-of-the-childs-weight-181992", "note": "The 10% rule and the advice against trolley bags.", "kind": "history" },
+    { "title": "Load cell", "url": "https://en.wikipedia.org/wiki/Load_cell", "note": "The sensor inside every bathroom and luggage scale.", "kind": "product" }
+  ],
+  "smallestExperiment": "For one school week, weigh a child's bag every morning with a luggage scale and write down the child's weight, the bag weight and the books inside. Then repeat with a printed timetable taped inside the flap and see how much the average bag drops.",
+  "concepts": ["school bag weight children", "backpack load carriage children"],
+  "wikipedia": ["Load_cell", "Backpack"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
