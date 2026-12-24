@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" class="gcd" role="img" aria-labelledby="self-breeze-fan-fan-steps-t self-breeze-fan-fan-steps-d" data-card="self-breeze-fan">
+<title id="self-breeze-fan-fan-steps-t">Self-Breeze Fan: four steps down to zero</title>
+<desc id="self-breeze-fan-fan-steps-d">Bar chart of four steps, each shorter than the last: 1 electricity in (full height), 2 useful air power (30 percent), 3 captured by turbine (about 9 percent), 4 electricity returned (about 6 percent). A dashed line at full height reads what the fan needs to keep going.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="444"/>
+<text class="hd" x="30" y="44">FOUR STEPS DOWN TO ZERO</text>
+<path class="hv" d="M80 380H740"/>
+<path class="dsh acc" d="M80 100H740"/><text class="sm" x="460" y="92">what the fan needs to keep going: 100%</text>
+<g id="self-breeze-fan-b1" class="step" data-step="1"><rect class="hv fa" x="120" y="100" width="90" height="280"/><circle class="hv fbg" cx="165" cy="404" r="14"/><text class="bn" x="165" y="404">1</text><text class="lb" x="120" y="90">100%</text><text class="sm" x="110" y="436">electricity in</text></g><g id="self-breeze-fan-b2" class="step" data-step="2"><rect class="hv fa" x="270" y="296" width="90" height="84"/><circle class="hv fbg" cx="315" cy="404" r="14"/><text class="bn" x="315" y="404">2</text><text class="lb" x="270" y="286">30%</text><text class="sm" x="260" y="436">air power</text></g><g id="self-breeze-fan-b3" class="step" data-step="3"><rect class="hv fa" x="420" y="355" width="90" height="25"/><circle class="hv fbg" cx="465" cy="404" r="14"/><text class="bn" x="465" y="404">3</text><text class="lb" x="420" y="345">≈ 9%</text><text class="sm" x="410" y="436">turbine catch</text></g><g id="self-breeze-fan-b4" class="step" data-step="4"><rect class="hv fa" x="570" y="363" width="90" height="17"/><circle class="hv fbg" cx="615" cy="404" r="14"/><text class="bn" x="615" y="404">4</text><text class="lb" x="570" y="353">≈ 6%</text><text class="sm" x="560" y="436">returned</text></g>
+</svg>

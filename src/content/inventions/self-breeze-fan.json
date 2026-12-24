@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "self-breeze-fan",
+  "title": "The Self-Breeze Fan",
+  "tagline": "A ceiling fan with a little windmill in its own downdraft, charging the fan forever. Unplug it and watch the dream spin down.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["useful-impossibilities", "everyday-life-redesigned"],
+  "tags": ["perpetual motion", "ceiling fan", "Betz limit", "energy conservation", "India"],
+  "problem": "Ceiling fans run for many hours a day across much of India, and the electricity bill and power cuts both hurt. The fan pushes a strong column of air straight down. Every summer someone looks up and asks: why not hang a small wind turbine in that breeze and feed the power back to the fan?\n\nThe idea keeps going viral as a video. It deserves an honest answer rather than a laugh.",
+  "users": ["Anyone who has seen a 'free energy fan' video", "Students learning conservation of energy", "Households looking for real ways to cut fan electricity"],
+  "principle": "As proposed: a ceiling fan blows air downwards. A small turbine below it catches the breeze and drives a generator. The generator's output is wired back to the fan motor, with a battery to smooth it, so that once started the fan powers itself.\n\nWhy it fails: energy is conserved. The fan turns electrical energy into the kinetic energy of moving air, but only part of it, because motors and blades lose energy as heat and turbulence. The turbine can capture at most 16/27 (about 59%) of the kinetic energy flowing through its disc, the Betz limit, and real turbines capture less. The generator loses more. Each step multiplies by a number less than one, so the power returned is always a small fraction of the power taken. The loop does not sustain itself; it slows down and stops. Worse, the turbine steals the breeze the fan was hung to give you.\n\nThe kind ending: the real savings are in the fan itself. Efficient brushless DC fan motors use much less power for the same airflow, and a fan pointed at you does more than any loop could.",
+  "components": [
+    { "name": "Fan motor", "material": "Induction or brushless DC ceiling-fan motor", "role": "Turns electricity into blade rotation" },
+    { "name": "Fan blades", "material": "Aluminium or plastic blades", "role": "Push air downwards" },
+    { "name": "Breeze turbine", "material": "Small horizontal rotor hung below the fan", "role": "Catches part of the downdraft" },
+    { "name": "Generator", "material": "Small permanent-magnet generator", "role": "Turns the turbine's rotation back into electricity" },
+    { "name": "Feedback loop", "material": "Cable, charge controller and buffer battery", "role": "Feeds the generator's output back to the fan motor" }
+  ],
+  "steps": [
+    { "title": "Electricity in", "text": "The fan motor draws power and spins the blades. Some energy becomes heat in the motor." },
+    { "title": "Air moves", "text": "The blades push air down. Some energy becomes swirl and turbulence, not useful breeze." },
+    { "title": "Turbine catches a share", "text": "The turbine captures at most 59% of the air's kinetic energy through its disc, by the Betz limit; in practice less." },
+    { "title": "Back to the motor", "text": "The generator returns a small fraction of the original power. The fan slows and stops." }
+  ],
+  "diagrams": [
+    {
+      "id": "fan-exploded",
+      "kind": "exploded",
+      "title": "The loop, pulled apart",
+      "caption": "Each stage loses energy; the arrows narrow at every step. Proportions are illustrative.",
+      "alt": "An exploded vertical view of the proposed loop. At the top, the fan motor; below it, the fan blades; below them, a small breeze turbine; below that, a generator box; and a cable looping back to the motor through a battery. A widening and narrowing band, like a Sankey arrow, starts wide at the motor and narrows at each stage as heat and swirl peel off, ending as a thin arrow back to the motor. Labels name each part.",
+      "src": "fan-exploded.svg"
+    },
+    {
+      "id": "fan-steps",
+      "kind": "steps",
+      "title": "Four steps down to zero",
+      "caption": "The power left after each stage, with illustrative efficiencies from the energy budget.",
+      "alt": "A bar chart of four steps, each bar shorter than the last: 1 electricity into the motor, full height; 2 useful air power, much shorter; 3 power captured by the turbine, shorter again; 4 electricity returned, a small stub. A dashed line at full height is labelled what the fan needs to keep going.",
+      "src": "fan-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "betz", "text": "No wind turbine of any mechanism can capture more than 16/27 (59.3%) of the kinetic energy in the wind passing through it (the Betz limit).", "status": "referenced", "confidence": "high", "refs": ["wiki-betz"] },
+    { "id": "first-kind", "text": "A perpetual motion machine of the first kind would produce work without any energy input, and so would violate the law of conservation of energy.", "status": "referenced", "confidence": "high", "refs": ["wiki-perpetual"] },
+    { "id": "losses", "text": "Fan motors, blades and small generators each convert only part of their input into useful output; the illustrative efficiencies in the energy budget are assumptions, and real values vary by product.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "breeze-theft", "text": "A turbine placed in the fan's downdraft takes kinetic energy out of the air, so less breeze reaches the people below.", "status": "referenced", "confidence": "high", "refs": ["wiki-betz"] },
+    { "id": "bldc", "text": "Brushless DC ceiling fans are sold as using substantially less power than conventional induction-motor fans for similar airflow; exact savings vary by model.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-betz", "title": "Betz's law", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Betz%27s_law", "accessed": "2026-12-24" },
+    { "id": "wiki-perpetual", "title": "Perpetual motion", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Perpetual_motion", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "closed", "reason": "A self-powering loop is a perpetual motion machine of the first kind; energy conservation forbids it.", "claimIds": ["first-kind", "betz"] },
+    "materials": { "state": "open", "reason": "Fans, small turbines and generators all exist; the materials are not the problem.", "claimIds": ["losses"] },
+    "energy": { "state": "closed", "reason": "Each stage multiplies by less than one; at most a small fraction of the power comes back.", "claimIds": ["betz", "losses"] },
+    "safety": { "state": "ajar", "reason": "A second spinning rotor hung at head height needs a guard.", "claimIds": ["breeze-theft"] },
+    "cost": { "state": "unassessed", "reason": "Pointless to cost a device that cannot work as described.", "claimIds": [] },
+    "ethics": { "state": "ajar", "reason": "Kits sold as 'free energy' fans would mislead buyers; better fan motors are the honest saving.", "claimIds": ["first-kind", "bldc"] }
+  },
+  "derivedClass": "violates-known-constraints",
+  "complexity": "low",
+  "limitations": [
+    "As described, it conflicts with conservation of energy.",
+    "Even as a partial energy recovery device, it would cost more breeze than the electricity it saves."
+  ],
+  "trl": [
+    { "component": "Ceiling fan", "level": 9, "note": "Mass-market product.", "claimIds": ["losses"] },
+    { "component": "Small wind turbine", "level": 9, "note": "Mass-market product, in real wind.", "claimIds": ["betz"] },
+    { "component": "Self-powering fan loop", "level": 1, "note": "Refuted by conservation of energy.", "claimIds": ["first-kind"] }
+  ],
+  "energyBudget": {
+    "title": "Where the watts go",
+    "question": "How much of the fan's power could the turbine possibly send back?",
+    "inputs": [
+      { "key": "p_in", "label": "Fan electrical input", "unit": "W", "value": 75, "min": 20, "max": 100, "step": 5, "assumption": "A conventional ceiling fan at full speed; check the label of yours." },
+      { "key": "eta_fan", "label": "Share of input that becomes air kinetic power", "unit": "", "value": 0.3, "min": 0.05, "max": 0.8, "step": 0.05, "claimId": "losses" },
+      { "key": "area_share", "label": "Share of the airflow passing through the turbine", "unit": "", "value": 0.5, "min": 0.1, "max": 1, "step": 0.05, "assumption": "A turbine half the fan's swept area." },
+      { "key": "betz", "label": "Betz limit (maximum)", "unit": "", "value": 0.593, "claimId": "betz" },
+      { "key": "eta_gen", "label": "Generator and electronics efficiency", "unit": "", "value": 0.7, "min": 0.3, "max": 0.95, "step": 0.05, "claimId": "losses" }
+    ],
+    "outputs": [
+      { "key": "p_air", "label": "Air kinetic power", "unit": "W", "expr": "p_in * eta_fan" },
+      { "key": "p_back", "label": "Best-case power returned", "unit": "W", "expr": "p_air * area_share * betz * eta_gen" },
+      { "key": "share", "label": "Fraction of input returned", "unit": "%", "expr": "100 * p_back / p_in", "digits": 2 }
+    ],
+    "conclusion": "Even with a perfect Betz turbine, only about 6% comes back. Set every slider to its most generous and the answer is still well under 100%: the fan stops."
+  },
+  "art": {
+    "palette": { "bg": "#eef4fb", "ink": "#132238", "accent": "#3a6fd8", "accent2": "#e2553f" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "fan",
+    "layout": "exploded"
+  },
+  "relatives": [
+    { "title": "Betz's law", "url": "https://en.wikipedia.org/wiki/Betz%27s_law", "note": "The ceiling on what any turbine can take from moving air.", "kind": "history" },
+    { "title": "Perpetual motion", "url": "https://en.wikipedia.org/wiki/Perpetual_motion", "note": "Centuries of machines that promised to run themselves.", "kind": "history" },
+    { "title": "Ceiling fan", "url": "https://en.wikipedia.org/wiki/Ceiling_fan", "note": "The real place to save energy: the motor and blades.", "kind": "product" }
+  ],
+  "smallestExperiment": "Put a desk fan on a plug-in power meter. Hold a small toy wind turbine with an LED or a USB meter in its breeze, and compare the watts in with the milliwatts out. Then feel how much breeze is left behind the turbine.",
+  "concepts": ["Betz limit", "perpetual motion machine"],
+  "wikipedia": ["Betz's_law", "Perpetual_motion", "Ceiling_fan"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

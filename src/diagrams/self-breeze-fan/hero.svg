@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="self-breeze-fan-hero-t self-breeze-fan-hero-d" data-card="self-breeze-fan">
+<title id="self-breeze-fan-hero-t">Self-Breeze Fan: the windmill that wanted to feed its own fan</title>
+<desc id="self-breeze-fan-hero-d">A ceiling fan spins under a ceiling, and right below it a small eager windmill on a stand spins too, with a cable looping back up to the fan. The plug lies unplugged on the floor with a dotted outline. The fan's blades droop sleepily with a little zzz, the windmill sweats with effort, and a person on a charpai below fans themself with a newspaper because the breeze has gone.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M40 40H760"/><path class="hv" d="M400 40V90"/>
+<g id="self-breeze-fan-hero-fan"><circle class="hv fa" cx="400" cy="100" r="18"/><path class="hv" d="M382 104Q300 130 210 120M418 104Q500 130 590 120"/><path class="ln" d="M390 84l4-6M408 84l-4-6"/><path class="ln" d="M392 106q8 6 16 0"/><text class="lb" x="470" y="80">z z z</text></g>
+<g id="self-breeze-fan-hero-mill"><path class="hv" d="M400 330V240"/><circle class="hv fbg" cx="400" cy="230" r="12"/><path class="hv" d="M400 218l-14-50l28 0zM410 236l46 26l-14 22zM390 236l-46 26l14 22z"/><circle class="fs" cx="396" cy="228" r="1.6"/><circle class="fs" cx="404" cy="228" r="1.6"/><path class="ln wat" d="M420 214q4 8 0 12"/><path class="hv" d="M370 330h60"/></g>
+<path class="ln acc dsh" d="M430 330Q620 330 640 200Q650 120 420 100"/>
+<path class="th mut" d="M300 150q-6 20 0 40M340 150q-6 20 0 40M460 150q6 20 0 40M500 150q6 20 0 40"/>
+<g id="self-breeze-fan-hero-plug"><path class="dsh" d="M600 440h60v-24h-60z"/><path class="ln" d="M610 416v-10M630 416v-10"/><path class="ln" d="M660 428q40 0 60-30"/></g>
+<g id="self-breeze-fan-hero-person"><path class="hv" d="M80 420h240M100 420v30M300 420v30"/><circle class="hv" cx="140" cy="380" r="16"/><path class="hv" d="M156 392l80 20"/><path class="ln" d="M120 360l-20-40l30 10z"/><path class="th" d="M104 330l18 10M112 322l10 16"/><path class="th wat" d="M150 372q4 6 0 10"/></g>
+<text class="xl" x="40" y="480">UNPLUGGED, IT JUST... STOPS.</text>
+</svg>

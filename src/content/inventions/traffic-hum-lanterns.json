@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "traffic-hum-lanterns",
+  "title": "The Traffic-Hum Lantern Wall",
+  "tagline": "A roadside wall that drinks the honking and glows with it at night. The sound is real; the watts, sadly, are microscopic.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["useful-impossibilities", "everyday-life-redesigned"],
+  "tags": ["noise", "energy harvesting", "acoustics", "street lighting", "India"],
+  "problem": "Indian city roads are loud: horns, engines and tyres, from morning to midnight. Noise is a nuisance and a health problem, and it feels like wasted energy. Meanwhile, pavements and underpasses next to those same roads are often dark.\n\nWhat if the noise itself lit the street? Line the road with a wall of resonators that soak up traffic sound and turn it into light, so the louder the traffic, the brighter the lanterns.",
+  "users": ["Pedestrians on dark, noisy roads", "Residents living beside highways and flyovers", "City planners curious about energy harvesting"],
+  "principle": "As proposed: a roadside wall of acoustic energy harvesters, such as Helmholtz resonators (bottle-shaped cavities that ring at one pitch) with piezoelectric membranes, catches traffic noise. The membranes flex, generate tiny currents, charge capacitors and run LED lanterns along the pavement.\n\nWhy it fails, on arithmetic: sound carries astonishingly little power. Sound level in decibels is 10·log10(I/I0), with I0 = 10⁻¹² watts per square metre. Even a loud 75 dB road delivers only about 0.00003 W on every square metre of wall. A 100 m² wall receives about 3 milliwatts of sound in total; even a generous 10% conversion yields about 0.3 mW, while a single LED street light needs tens of watts. You would need on the order of a hundred thousand such walls per lamp.\n\nThe kind ending: acoustic harvesting is a real research field, but for powering tiny sensors, not lamps. The wall's honest sibling is a sound-absorbing barrier with a solar-powered light that glows brighter when the street is noisier, showing the noise instead of being powered by it.",
+  "components": [
+    { "name": "Resonator panels", "material": "Moulded Helmholtz resonator cavities tuned to traffic frequencies", "role": "Concentrate sound pressure at a membrane" },
+    { "name": "Piezo membranes", "material": "Piezoelectric film or ceramic discs", "role": "Turn membrane vibration into tiny currents" },
+    { "name": "Harvesting electronics", "material": "Rectifier and power-management chip with a storage capacitor", "role": "Collect the microwatts into usable bursts" },
+    { "name": "Lanterns", "material": "LED lanterns on the wall top", "role": "Light the pavement, as proposed" },
+    { "name": "Honest backup: solar panel", "material": "Small photovoltaic panel and battery", "role": "What would actually have to power the lanterns" }
+  ],
+  "steps": [
+    { "title": "Traffic roars", "text": "Horns and engines produce a sound level of perhaps 70 to 80 dB at the roadside." },
+    { "title": "Resonators ring", "text": "Each cavity rings at its tuned pitch, flexing a piezo membrane." },
+    { "title": "Microwatts trickle", "text": "The electronics gather a few microwatts per panel into a capacitor." },
+    { "title": "The lantern waits", "text": "A street light needs tens of watts. At this rate it would glow for a blink once in a very long while." }
+  ],
+  "diagrams": [
+    {
+      "id": "wall-poster",
+      "kind": "labelled",
+      "title": "The wall, and the numbers on it",
+      "caption": "A section of the wall with its parts labelled, and the power at each stage for a 100 m² wall at 75 dB.",
+      "alt": "A poster-style drawing of a roadside wall beside a busy road with cars and a honking auto-rickshaw. The wall is studded with round resonator openings; a cutaway of one shows the bottle-shaped cavity and a piezo membrane at the back wired to a small electronics box and a lantern on top. A small solar panel sits on the wall top marked as the honest backup. A column of numbers on the right steps down from about 3 milliwatts of sound reaching the wall, to about 0.3 milliwatts of electricity, against a street light needing about 30 watts.",
+      "src": "wall-poster.svg"
+    },
+    {
+      "id": "wall-steps",
+      "kind": "steps",
+      "title": "From honk to (almost) nothing",
+      "caption": "Four steps, drawn on a logarithmic scale because the numbers span six orders of magnitude.",
+      "alt": "A logarithmic ladder from 100 watts down to 0.0001 watts. Step 1 marks the sound reaching a 100 square metre wall at about 3 milliwatts. Step 2 marks resonators concentrating it. Step 3 marks electricity at about 0.3 milliwatts. Step 4 marks the street light at about 30 watts, high above, with a gap of about five orders of magnitude labelled one hundred thousand walls per lamp.",
+      "src": "wall-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "db-def", "text": "Sound intensity level is 10·log10(I/I0) decibels, with the international reference intensity I0 = 10⁻¹² W/m², roughly the quietest sound an undamaged ear can hear.", "status": "referenced", "confidence": "high", "refs": ["wiki-intensity"] },
+    { "id": "aeh-low", "text": "Acoustic energy harvesting can scavenge sound for small-scale power applications, but incident sound power density is low; Helmholtz resonators, quarter-wavelength resonators and metamaterials are the main approaches.", "status": "referenced", "confidence": "high", "refs": ["yuan-2019"] },
+    { "id": "india-limits", "text": "India's Noise Pollution (Regulation and Control) Rules, 2000 set daytime ambient limits of 75 dB(A) for industrial, 65 for commercial and 55 for residential areas.", "status": "referenced", "confidence": "high", "refs": ["noise-rules"] },
+    { "id": "roadside-db", "text": "Busy Indian roadsides often reach around 70 to 80 dB; this card uses 75 dB as a loud but plausible figure without a specific measurement behind it.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "conv-eff", "text": "A 10% conversion from incident sound to stored electricity would be generous for a broadband outdoor harvester.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "lamp-power", "text": "An LED street light draws on the order of tens of watts.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-intensity", "title": "Sound intensity", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Sound_intensity", "accessed": "2026-12-24" },
+    { "id": "yuan-2019", "title": "Recent Developments of Acoustic Energy Harvesting: A Review", "publisher": "Micromachines (MDPI)", "year": 2019, "url": "https://doi.org/10.3390/mi10010048", "accessed": "2026-12-24" },
+    { "id": "noise-rules", "title": "Noise Pollution (Regulation and Control) Rules, 2000", "publisher": "India Environment Portal", "year": 2000, "url": "https://indiaenvironmentportal.org.in/reports-and-documents/noise-pollution-regulation-and-control-rules-2000", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Turning sound into electricity is allowed and has been demonstrated at small scale.", "claimIds": ["aeh-low"] },
+    "materials": { "state": "open", "reason": "Resonators, piezo films and harvesting chips all exist.", "claimIds": ["aeh-low"] },
+    "energy": { "state": "closed", "reason": "A loud road gives about 0.00003 W per square metre; a lamp needs tens of watts.", "claimIds": ["db-def", "roadside-db", "lamp-power"] },
+    "safety": { "state": "open", "reason": "A passive wall with low-voltage electronics is no hazard.", "claimIds": ["aeh-low"] },
+    "cost": { "state": "closed", "reason": "Kilometres of harvesters for a few milliwatts would cost far more than a solar lantern.", "claimIds": ["conv-eff", "lamp-power"] },
+    "ethics": { "state": "ajar", "reason": "A wall that 'feeds on' honking might seem to reward it; noise limits exist for health reasons.", "claimIds": ["india-limits"] }
+  },
+  "derivedClass": "speculative",
+  "complexity": "medium",
+  "limitations": [
+    "The physics allows it; the energy density forbids it as a light source.",
+    "Traffic noise is broadband, while resonators harvest best at one tuned pitch.",
+    "Absorbing more sound helps residents, but turns almost none of it into electricity."
+  ],
+  "trl": [
+    { "component": "Acoustic energy harvesters", "level": 4, "note": "Laboratory devices for small-scale power.", "claimIds": ["aeh-low"] },
+    { "component": "Noise-powered street lantern", "level": 1, "note": "Fails the energy arithmetic.", "claimIds": ["db-def"] }
+  ],
+  "energyBudget": {
+    "title": "Sound power on the wall",
+    "question": "How much electricity can a roadside wall harvest from traffic noise, compared with one street light?",
+    "inputs": [
+      { "key": "level_db", "label": "Sound level at the wall", "unit": "dB", "value": 75, "min": 55, "max": 100, "step": 1, "claimId": "roadside-db" },
+      { "key": "i0", "label": "Reference intensity I0", "unit": "W/m²", "value": 1e-12, "claimId": "db-def" },
+      { "key": "area", "label": "Wall area", "unit": "m²", "value": 100, "min": 10, "max": 10000, "step": 10, "assumption": "A 50 m long, 2 m tall wall." },
+      { "key": "eff", "label": "Sound-to-electricity conversion", "unit": "", "value": 0.1, "min": 0.01, "max": 0.5, "step": 0.01, "claimId": "conv-eff" },
+      { "key": "lamp_w", "label": "One LED street light", "unit": "W", "value": 30, "min": 5, "max": 100, "step": 5, "claimId": "lamp-power" }
+    ],
+    "outputs": [
+      { "key": "intensity", "label": "Sound intensity at the wall", "unit": "W/m²", "expr": "i0 * 10 ^ (level_db / 10)" },
+      { "key": "p_sound", "label": "Sound power on the whole wall", "unit": "W", "expr": "intensity * area" },
+      { "key": "p_elec", "label": "Electricity harvested", "unit": "W", "expr": "p_sound * eff" },
+      { "key": "walls", "label": "Walls needed per street light", "unit": "", "expr": "lamp_w / p_elec", "digits": 2 }
+    ],
+    "conclusion": "About 0.3 milliwatts from a 100 m² wall: you would need roughly a hundred thousand walls per street light. Even at a deafening 100 dB it is still hundreds of walls."
+  },
+  "art": {
+    "palette": { "bg": "#14141c", "ink": "#f4efe2", "accent": "#ffcf3f", "accent2": "#ff5e8a" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "horn",
+    "layout": "poster"
+  },
+  "relatives": [
+    { "title": "Recent Developments of Acoustic Energy Harvesting: A Review", "url": "https://doi.org/10.3390/mi10010048", "note": "What sound harvesting is actually good for: very small power.", "kind": "paper" },
+    { "title": "Noise barrier", "url": "https://en.wikipedia.org/wiki/Noise_barrier", "note": "Roadside walls that absorb or reflect traffic noise: the useful half of this idea.", "kind": "product" }
+  ],
+  "smallestExperiment": "Stand at a busy junction with a phone sound-level app and note the dB reading. Convert it to watts per square metre with I = 10⁻¹² × 10^(dB/10), multiply by the area of a nearby wall, and compare with the wattage printed on the street light above you.",
+  "concepts": ["acoustic energy harvesting", "traffic noise level"],
+  "wikipedia": ["Sound_intensity", "Energy_harvesting", "Noise_barrier"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

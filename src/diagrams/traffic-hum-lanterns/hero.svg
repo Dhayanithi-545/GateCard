@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="traffic-hum-lanterns-hero-t traffic-hum-lanterns-hero-d" data-card="traffic-hum-lanterns">
+<title id="traffic-hum-lanterns-hero-t">Traffic-Hum Lantern Wall: all that noise, one tiny glow</title>
+<desc id="traffic-hum-lanterns-hero-d">A night street. An auto-rickshaw, a bus and a car honk with huge jagged BEEP and PAAAAP speech bubbles. Beside the road, a long wall studded with round resonator mouths opens wide like it is gulping the noise. On top of the wall, a row of lanterns sits dark except one, which gives the faintest, smallest flicker, with a tiny label reading 0.3 mW.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M30 420H770"/><path class="dsh" d="M30 450H770"/>
+<g id="traffic-hum-lanterns-hero-auto"><path class="hv fa" d="M60 410v-50q0-30 40-30h40v80z"/><path class="hv" d="M140 330h30v80h-110"/><circle class="hv" cx="80" cy="414" r="12"/><circle class="hv" cx="160" cy="414" r="12"/></g>
+<g id="traffic-hum-lanterns-hero-bus"><rect class="hv" x="220" y="320" width="200" height="90" rx="8"/><path class="ln" d="M240 340h30v26h-30zM290 340h30v26h-30zM340 340h30v26h-30z"/><circle class="hv" cx="260" cy="414" r="12"/><circle class="hv" cx="380" cy="414" r="12"/></g>
+<path class="hv fbg" d="M60 280l20-50l20 30l30-40l10 40l40-20l-20 40z"/><text class="lb" x="78" y="270">BEEP!</text>
+<path class="hv fbg" d="M240 270l10-60l30 30l40-50l10 50l50-10l-30 50z"/><text class="xl" x="262" y="262">PAAAP!</text>
+<g id="traffic-hum-lanterns-hero-wall"><rect class="hv" x="480" y="200" width="280" height="210"/><ellipse class="ln" cx="510" cy="240" rx="18" ry="12"/><ellipse class="ln" cx="510" cy="295" rx="18" ry="16"/><ellipse class="ln" cx="510" cy="350" rx="18" ry="20"/><ellipse class="ln" cx="565" cy="240" rx="18" ry="16"/><ellipse class="ln" cx="565" cy="295" rx="18" ry="20"/><ellipse class="ln" cx="565" cy="350" rx="18" ry="12"/><ellipse class="ln" cx="620" cy="240" rx="18" ry="20"/><ellipse class="ln" cx="620" cy="295" rx="18" ry="12"/><ellipse class="ln" cx="620" cy="350" rx="18" ry="16"/><ellipse class="ln" cx="675" cy="240" rx="18" ry="12"/><ellipse class="ln" cx="675" cy="295" rx="18" ry="16"/><ellipse class="ln" cx="675" cy="350" rx="18" ry="20"/><ellipse class="ln" cx="730" cy="240" rx="18" ry="16"/><ellipse class="ln" cx="730" cy="295" rx="18" ry="20"/><ellipse class="ln" cx="730" cy="350" rx="18" ry="12"/></g>
+<path class="ln" d="M500 200v-20h20v20M506 180v-10h8v10"/><path class="ln" d="M560 200v-20h20v20M566 180v-10h8v10"/><path class="ln" d="M620 200v-20h20v20M626 180v-10h8v10"/><path class="ln" d="M680 200v-20h20v20M686 180v-10h8v10"/><path class="ln" d="M740 200v-20h20v20M746 180v-10h8v10"/>
+<circle class="facc" cx="630" cy="188" r="3"/><path class="th acc" d="M630 176v-6M640 182l4-4M620 182l-4-4"/>
+<text class="sm" x="600" y="150">0.3 mW</text><path class="th" d="M620 154l8 22"/>
+<path class="ln acc" d="M440 260q16 14 0 28M456 250q24 24 0 48"/>
+<text class="xl" x="40" y="60">THE LOUDER THE ROAD,</text><text class="xl" x="40" y="90">THE DIMMER THE DREAM</text>
+</svg>

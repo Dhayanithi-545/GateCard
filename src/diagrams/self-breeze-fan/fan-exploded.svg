@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="self-breeze-fan-fan-exploded-t self-breeze-fan-fan-exploded-d" data-card="self-breeze-fan">
+<title id="self-breeze-fan-fan-exploded-t">Self-Breeze Fan: the loop, exploded</title>
+<desc id="self-breeze-fan-fan-exploded-d">Exploded vertical stack: fan motor at top, fan blades, breeze turbine, generator box, and a cable looping back to the motor through a battery. A band like a Sankey arrow starts wide at the motor and narrows at each stage as heat and swirl peel off, returning as a thin arrow. Labels name each part.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M8 468H792"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="300" y="487">SELF-BREEZE FAN · EXPLODED LOOP</text><text class="sm mt" x="620" y="487">PROPORTIONS ILLUSTRATIVE</text>
+<text class="hd" x="30" y="44">EXPLODED LOOP</text>
+<path class="ctr" d="M240 60V450"/>
+<g class="layer" data-layer="1" data-explode-dx="0" data-explode-dy="-30"><g id="self-breeze-fan-motor" class="part" data-part="Fan motor"><rect class="hv fa" x="200" y="70" width="80" height="34" rx="8"/><text class="lb" x="300" y="92">FAN MOTOR</text></g></g>
+<g class="layer" data-layer="2" data-explode-dx="0" data-explode-dy="-10"><g id="self-breeze-fan-blades" class="part" data-part="Fan blades"><path class="hv" d="M100 150h280"/><circle class="fs" cx="240" cy="150" r="5"/><text class="lb" x="300" y="140">FAN BLADES</text></g></g>
+<g class="layer" data-layer="3" data-explode-dx="0" data-explode-dy="10"><g id="self-breeze-fan-turbine" class="part" data-part="Breeze turbine"><path class="hv" d="M170 250h140"/><circle class="fs" cx="240" cy="250" r="4"/><path class="ln" d="M240 254v26"/><text class="lb" x="300" y="246">BREEZE TURBINE</text></g></g>
+<g class="layer" data-layer="4" data-explode-dx="0" data-explode-dy="30"><g id="self-breeze-fan-gen" class="part" data-part="Generator"><rect class="hv" x="210" y="290" width="60" height="40" rx="4"/><path class="th" d="M220 300h40M220 310h40M220 320h40"/><text class="lb" x="300" y="314">GENERATOR</text></g></g>
+<g id="self-breeze-fan-loop" class="part" data-part="Feedback loop"><path class="ln acc" d="M210 320H80V87H200"/><rect class="ln fa" x="62" y="190" width="36" height="20"/><path class="ln acc" d="M188 80l12 7l-12 7"/><text class="lb" x="40" y="180">FEEDBACK</text><text class="lb" x="40" y="228">LOOP</text></g>
+<path class="fa" d="M480 70h200v40h-200z"/><text class="lb" x="690" y="95">100%</text>
+<path class="fa" d="M500 150h60v40h-60z"/><text class="lb" x="570" y="175">AIR · 30%</text><path class="ln sun" d="M560 110q40 10 60 40M600 110q40 0 70 20"/><text class="sm th2" x="630" y="160">heat, swirl</text>
+<path class="fa" d="M510 250h18v40h-18z"/><text class="lb" x="540" y="275">TURBINE · ≤ 9%</text>
+<path class="fa" d="M514 340h12v40h-12z"/><text class="lb" x="540" y="365">BACK · ~6%</text>
+<path class="th" d="M580 110L530 150M530 190L519 250M519 290L520 340"/>
+<text class="sm mt" x="480" y="420">illustrative shares from the energy budget</text>
+</svg>
