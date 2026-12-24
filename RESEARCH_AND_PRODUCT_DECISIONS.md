@@ -267,3 +267,16 @@ Accounts and login; server database; instant public publishing; likes, votes, co
 10. **Submission path:** with `SUBMIT_REPO` set, "Propose on GitHub" opens the issue form with title and fields prefilled. With it empty, the button is absent and Export works.
 11. **Licence:** every card page shows CC BY-SA 4.0, the author(s), and for remixes the parent title, version and link.
 12. **Deploy:** a push to `main` deploys to GitHub Pages via `withastro/action@v6` with no secrets or paid services.
+
+---
+
+## 14. Changes after the research (owner updates, 2026-12-24)
+
+These supersede the matching parts above. Each was requested by the owner during the build.
+
+1. **Real multi-user backend (optional).** Supabase (Postgres, Auth, Storage) sits behind a data-provider interface (`src/lib/providers/`). It uses email magic links and GitHub OAuth. Every table and the bucket are prefixed `gc_` / `gc-media`, because the project is shared with other apps. RLS is on every table, and only moderators (`gc_admins`) can publish. When the env vars are missing or the tables do not exist, the app falls back to IndexedDB plus GitHub Issue Forms. This replaces "no accounts" (section 12) and the D1 recommendation. Comments are built on Supabase instead of giscus, so giscus is dropped.
+2. **Live external data.** OpenAlex and the Wikipedia REST API are queried in the browser on each card's "Live research and relatives" panel. Both send `Access-Control-Allow-Origin: *` (checked 2026-12-24). OpenAlex meters usage per IP, about $0.10 a day without a key, at about $0.001 per search. Requests start only when the panel scrolls into view, results are cached for the session, and the panel is labelled as unreviewed external data. **Acceptance criterion 4 changes:** a fresh page load still makes zero third-party requests (the e2e test checks every page without scrolling). Third-party requests happen only once the visitor reaches that panel, or when cloud or AI features are configured.
+3. **React islands** for the studio, diagrams, calculators, the sandbox and collections. Museum pages stay server-rendered and readable without JavaScript.
+4. **Per-card art direction** (`art`: palette, pattern, hero illustration, one of six layouts), validated as hex colours by the build.
+5. **Optional AI** through a Supabase Edge Function (`gatecard-ai`, see `docs/AI_GATEWAY.md`). This reverses the "no AI" rejection in section 6 for optional helpers only. The core still works with no key. AI output is always labelled, never becomes evidence, and can enter the ledger only as an unverified hypothesis.
+6. **Derivation rule refinement.** The section 6 rule read "any Ajar → plausible". The implemented order puts "any non-physics gate closed, or any gate unassessed → Speculative" *before* "any ajar → Engineering extrapolation". This way a card whose materials do not exist is never called engineering extrapolation. The four labels follow the brief: Established science, Engineering extrapolation, Speculative, Violates known constraints.

@@ -160,7 +160,7 @@ export default function DiagramExplorer({ svg, diagram, components, steps, image
             <ul className="part-list" aria-label="Components">
               {components.map((c) => (
                 <li key={c.name}>
-                  <button type="button" aria-pressed={!!active && norm(active) === norm(c.name)} onClick={() => pick(c.name)} onMouseEnter={() => setActive(c.name)}>
+                  <button type="button" aria-pressed={!!active && norm(active) === norm(c.name)} onClick={() => setActive(c.name)} onMouseEnter={() => setActive(c.name)}>
                     {c.name}
                   </button>
                 </li>

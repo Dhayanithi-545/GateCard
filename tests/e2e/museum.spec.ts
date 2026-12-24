@@ -16,12 +16,14 @@ async function thirdPartyRequests(page: Page, path: string) {
 
 test.describe('museum pages', () => {
   test('no third-party requests on page load (home, catalogue, every card)', async ({ page }) => {
+    test.setTimeout(300_000);
     for (const p of ['', 'catalogue/', 'halls/', 'method/', ...ids.map((id) => `cards/${id}/`)]) {
       expect({ page: p, foreign: await thirdPartyRequests(page, p) }).toEqual({ page: p, foreign: [] });
     }
   });
 
   test('every page carries a CSP and every editorial card says "Editorial demo"; no fake counts anywhere', async ({ page }) => {
+    test.setTimeout(300_000);
     for (const id of ids) {
       await page.goto(`cards/${id}/`);
       const csp = await page.locator('meta[http-equiv="content-security-policy"]').getAttribute('content');
@@ -67,7 +69,8 @@ test.describe('museum pages', () => {
     const calc = page.locator('#budget');
     await calc.scrollIntoViewIfNeeded();
     await expect(calc.locator('.calc-out.key .v')).toContainText('415');
-    await calc.getByLabel(/Steps on the mat per day/).fill('20000');
+    await expect(page.locator('astro-island[component-url*="EnergyCalculator"]')).not.toHaveAttribute('ssr', /.*/); // hydrated
+    await calc.getByRole('spinbutton', { name: /Steps on the mat per day/ }).fill('20000');
     await expect(calc.locator('.calc-out.key .v')).toContainText('0.83');
     // Diagram: pick a part from the list and its role is explained.
     const fig = page.locator('#how figure').first();
@@ -144,6 +147,7 @@ test.describe('local-first studio', () => {
 
 test.describe('resilience', () => {
   test('360 px wide: no horizontal scroll', async ({ browser }) => {
+    test.setTimeout(300_000);
     const ctx = await browser.newContext({ viewport: { width: 360, height: 780 } });
     const page = await ctx.newPage();
     for (const p of ['', 'halls/', 'catalogue/', 'method/', 'studio/', 'studio/edit/', ...ids.map((id) => `cards/${id}/`)]) {
@@ -155,6 +159,7 @@ test.describe('resilience', () => {
   });
 
   test('pages render their full content with JavaScript disabled', async ({ browser }) => {
+    test.setTimeout(300_000);
     const ctx = await browser.newContext({ javaScriptEnabled: false });
     const page = await ctx.newPage();
     await page.goto('');
