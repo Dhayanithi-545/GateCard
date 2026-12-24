@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "listening-mosquito-screen",
+  "title": "The Listening Mosquito Screen",
+  "tagline": "A window net with an ear: it hears each mosquito's wingbeat hum, names the species, and warns the street when dengue carriers arrive.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["near-future-tools", "ideas-worth-prototyping"],
+  "tags": ["mosquito", "dengue", "acoustics", "public health", "India", "citizen science"],
+  "problem": "Every monsoon, dengue and chikungunya rise in Indian towns. Health departments need to know where disease-carrying mosquitoes are breeding, but trapping and identifying mosquitoes under a microscope is slow, skilled work, so the map is always weeks late.\n\nMeanwhile, millions of homes already have a mosquito screen on the window: a surface every mosquito trying to get in has to land on or hover near. And every species hums at its own pitch.",
+  "users": ["Households in dengue-prone towns", "Municipal vector-control teams", "Resident welfare associations and schools", "Public-health researchers"],
+  "principle": "A mosquito's wingbeat produces a tone, and different species beat at characteristic frequencies. Researchers have shown that even low-cost mobile phones can record species-specific mosquito wingbeat sounds well enough to identify species, while also logging the time and place.\n\nThe Listening Screen is a clip-on strip for an ordinary window net, with a few small microphones, a low-power processor and a solar cell. When a mosquito hovers near the net, the strip records a second of its hum, measures the frequencies and estimates the likely species on the device. It keeps only a count per species and hour, never raw audio. Counts from many homes, shared anonymously, make a live neighbourhood map: 'Aedes activity rising on these three streets this week.'\n\nIt cannot kill a single mosquito. Its gift is information, early and street by street, so that breeding sites can be cleared before an outbreak.",
+  "components": [
+    { "name": "Microphone strip", "material": "Three MEMS microphones in a weatherproof clip-on rail", "role": "Picks up wingbeat sounds near the net" },
+    { "name": "Classifier chip", "material": "Low-power microcontroller with signal-processing firmware", "role": "Measures wingbeat frequency and estimates the species on the device" },
+    { "name": "Solar cell and battery", "material": "Small photovoltaic strip and rechargeable cell", "role": "Powers the strip without wiring" },
+    { "name": "Status light", "material": "Single LED", "role": "Shows the household a daily colour: calm, active or Aedes alert" },
+    { "name": "Anonymous uplink", "material": "Low-power radio or a phone app over Bluetooth", "role": "Shares hourly species counts, not audio, with the neighbourhood map" }
+  ],
+  "steps": [
+    { "title": "Clip on", "text": "Clip the strip along the top edge of an existing window net facing the room's light." },
+    { "title": "Hear", "text": "A mosquito hovers near the mesh; the strip records about a second of its wingbeat." },
+    { "title": "Name", "text": "On the device, the frequency pattern is matched to the likely species; the audio is discarded." },
+    { "title": "Map", "text": "Hourly counts flow to a shared map. When Aedes counts rise on a street, residents and vector-control teams hunt for breeding water." }
+  ],
+  "diagrams": [
+    {
+      "id": "screen-specimen",
+      "kind": "labelled",
+      "title": "Specimen: the strip on the net",
+      "caption": "A window net with the listening strip, and the wingbeat 'fingerprint' it measures. Frequencies are illustrative, not species data.",
+      "alt": "A specimen-plate drawing of a window frame with a mesh screen. Along the top edge, a slim strip holds three microphones, a small chip, a solar cell and a status light. A mosquito hovers near the mesh with small sound arcs. To the right, a specimen label shows a sketch of a frequency spectrum with one sharp peak and its harmonics, labelled wingbeat fingerprint, illustrative. Labels name each part.",
+      "src": "screen-specimen.svg"
+    },
+    {
+      "id": "screen-steps",
+      "kind": "steps",
+      "title": "From hum to map",
+      "caption": "Clip, hear, name, map.",
+      "alt": "Four numbered steps across the page: 1 a hand clips the strip to a window net; 2 a mosquito hums near it with sound arcs; 3 a chip shows a spectrum and a species tag reading Aedes?; 4 a small street map with three houses highlighted and a rising bar chart.",
+      "src": "screen-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "phones", "text": "Commercially available, even low-cost, mobile phones can sensitively acquire species-specific mosquito wingbeat sounds while recording time and location, enabling rapid, non-invasive species identification; minimally trained users mapped local mosquitoes in field demonstrations.", "status": "referenced", "confidence": "high", "refs": ["mukundarajan-2017"] },
+    { "id": "aedes", "text": "Aedes aegypti spreads dengue, chikungunya, yellow fever and Zika, and most commonly feeds at dusk and dawn, indoors, in shade or in cloudy weather.", "status": "referenced", "confidence": "high", "refs": ["wiki-aedes"] },
+    { "id": "screen-capture", "text": "Enough mosquitoes approach a household window screen, close enough to the microphones, to give useful counts; this has not been tested.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "noise-robust", "text": "On-device classification can cope with fans, traffic and voices in a real Indian home well enough to keep false species alerts rare.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "power", "text": "A duty-cycled acoustic detector averaging a few milliwatts can run indefinitely from a palm-sized solar cell on a window.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "privacy", "text": "A microphone at the window raises privacy concerns; sending only species counts, never audio, and making firmware inspectable is a design commitment users would need to trust.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "mukundarajan-2017", "title": "Using mobile phones as acoustic sensors for high-throughput mosquito surveillance", "publisher": "eLife", "year": 2017, "url": "https://doi.org/10.7554/eLife.27854", "accessed": "2026-12-24" },
+    { "id": "wiki-aedes", "title": "Aedes aegypti", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Aedes_aegypti", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Species-specific wingbeat sounds can be recorded with cheap microphones.", "claimIds": ["phones"] },
+    "materials": { "state": "open", "reason": "MEMS microphones, microcontrollers and solar strips are commodity parts.", "claimIds": ["phones"] },
+    "energy": { "state": "open", "reason": "Milliwatt listening is well within a small window solar cell.", "claimIds": ["power"] },
+    "safety": { "state": "ajar", "reason": "Harmless hardware, but false 'all clear' readings could breed complacency.", "claimIds": ["noise-robust", "screen-capture"] },
+    "cost": { "state": "ajar", "reason": "Whether counts at windows are dense enough to be worth the hardware is unproven.", "claimIds": ["screen-capture"] },
+    "ethics": { "state": "ajar", "reason": "Window microphones must provably send counts only, never audio.", "claimIds": ["privacy", "aedes"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Species that sound alike may be confused; it gives estimates, not lab identifications.",
+    "Only counts mosquitoes that come close to that window.",
+    "A map is only useful if someone acts on it by clearing breeding sites."
+  ],
+  "trl": [
+    { "component": "Acoustic mosquito species identification with phones", "level": 6, "note": "Field demonstrations with personal phones.", "claimIds": ["phones"] },
+    { "component": "Window-mounted listening strip", "level": 2, "note": "Editorial concept.", "claimIds": ["screen-capture"] },
+    { "component": "Neighbourhood species map from many homes", "level": 2, "note": "Editorial concept.", "claimIds": ["privacy"] }
+  ],
+  "energyBudget": {
+    "title": "Power on a windowsill",
+    "question": "Can a palm-sized solar cell keep the strip listening day and night?",
+    "inputs": [
+      { "key": "p_avg_mw", "label": "Average power, listening and classifying", "unit": "mW", "value": 5, "min": 1, "max": 50, "step": 1, "claimId": "power" },
+      { "key": "pv_w", "label": "Solar cell peak power", "unit": "W", "value": 0.5, "min": 0.1, "max": 2, "step": 0.1, "assumption": "A strip of cell about the size of a palm." },
+      { "key": "sun_h", "label": "Equivalent full-sun hours at a window", "unit": "h", "value": 1.5, "min": 0.5, "max": 5, "step": 0.5, "assumption": "Windows get much less sun than open roofs." }
+    ],
+    "outputs": [
+      { "key": "need_wh", "label": "Energy needed per day", "unit": "Wh", "expr": "p_avg_mw * 24 / 1000" },
+      { "key": "get_wh", "label": "Energy harvested per day", "unit": "Wh", "expr": "pv_w * sun_h" },
+      { "key": "margin", "label": "Harvest ÷ need", "unit": "×", "expr": "get_wh / need_wh", "digits": 2 }
+    ],
+    "conclusion": "Even a dim window gives several times the energy a careful 5 mW listener needs. The hard problems are classification in a noisy home and trust, not power."
+  },
+  "art": {
+    "palette": { "bg": "#f1f4ea", "ink": "#1c2a1a", "accent": "#5a9e3c", "accent2": "#d6455c" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "mosquito",
+    "layout": "specimen"
+  },
+  "relatives": [
+    { "title": "Mukundarajan et al. (2017)", "url": "https://doi.org/10.7554/eLife.27854", "note": "The proof that a cheap phone can tell mosquito species by sound.", "kind": "paper" },
+    { "title": "Aedes aegypti", "url": "https://en.wikipedia.org/wiki/Aedes_aegypti", "note": "The dengue mosquito this strip would most want to hear.", "kind": "history" }
+  ],
+  "smallestExperiment": "Tape a phone to a window net at dusk for a week with a free audio recorder running (in an empty room, with the household's consent). Count how many mosquito hums you can hear and see on a spectrogram per evening. If there are too few, the idea fails before any hardware is built.",
+  "concepts": ["mosquito wingbeat acoustic identification", "dengue vector surveillance"],
+  "wikipedia": ["Aedes_aegypti", "Mosquito"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

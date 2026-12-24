@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" class="gcd" role="img" aria-labelledby="listening-mosquito-screen-screen-steps-t listening-mosquito-screen-screen-steps-d" data-card="listening-mosquito-screen">
+<title id="listening-mosquito-screen-screen-steps-t">Listening Mosquito Screen: from hum to map</title>
+<desc id="listening-mosquito-screen-screen-steps-d">Four numbered steps: 1 a hand clips the strip to a window net; 2 a mosquito hums near it with sound arcs; 3 a chip shows a spectrum and a tag reading Aedes?; 4 a small street map with three houses highlighted and a rising bar chart.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="384"/>
+<text class="hd" x="30" y="44">FROM HUM TO MAP</text>
+<path class="dsh" d="M60 330H740"/>
+<g id="listening-mosquito-screen-s1" class="step" data-step="1"><circle class="hv fa" cx="110" cy="330" r="14"/><text class="bn" x="110" y="330">1</text><rect class="ln" x="60" y="120" width="100" height="120"/><path class="th mut" d="M80 120v120M100 120v120M120 120v120M140 120v120M60 160h100M60 200h100"/><rect class="hv fa" x="60" y="108" width="100" height="12" rx="4"/><path class="ln" d="M170 96q-10 10-14 20"/><text class="lb" x="80" y="370">CLIP ON</text></g>
+<g id="listening-mosquito-screen-s2" class="step" data-step="2"><circle class="hv fa" cx="290" cy="330" r="14"/><text class="bn" x="290" y="330">2</text><path class="ln" d="M270 180l20 8M274 183l-8 12M282 185l4 12M278 184l-10-12M282 185l12-12"/><circle class="fs" cx="292" cy="189" r="3"/><path class="ln acc" d="M304 170q8 10 0 20M314 160q16 20 0 40"/><text class="lb" x="270" y="370">HEAR</text></g>
+<g id="listening-mosquito-screen-s3" class="step" data-step="3"><circle class="hv fa" cx="470" cy="330" r="14"/><text class="bn" x="470" y="330">3</text><rect class="ln" x="410" y="140" width="120" height="90"/><path class="ln acc" d="M420 220L440 218L448 160L456 218L480 216L486 190L492 216L520 218"/><rect class="ln fa" x="440" y="244" width="60" height="20" rx="4"/><text class="sm" x="446" y="259">AEDES?</text><text class="lb" x="450" y="370">NAME</text></g>
+<g id="listening-mosquito-screen-s4" class="step" data-step="4"><circle class="hv fa" cx="650" cy="330" r="14"/><text class="bn" x="650" y="330">4</text><path class="th" d="M590 150h120M590 200h120M620 120v120M680 120v120"/><rect class="fsun" x="600" y="160" width="12" height="12"/><rect class="fsun" x="630" y="160" width="12" height="12"/><rect class="fsun" x="690" y="210" width="12" height="12"/><path class="ln" d="M600 280v-20M620 280v-30M640 280v-44"/><text class="lb" x="640" y="370">MAP</text></g>
+</svg>

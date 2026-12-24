@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "paddy-glow-path",
+  "title": "The Paddy Glow Path",
+  "tagline": "Little lamps along the bunds of a rice field, powered by the living roots and microbes in the mud beneath them.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["near-future-tools", "ideas-worth-prototyping"],
+  "tags": ["plant microbial fuel cell", "rice paddy", "rural lighting", "bioelectricity", "sensors"],
+  "problem": "Farmers walk narrow, slippery bunds between flooded rice fields before dawn and after dark, often with snakes about and no light but a phone torch. Running wires into a paddy is impractical, solar lamps get stolen or shaded, and batteries die.\n\nUnder every waterlogged rice field, though, something is quietly running all night: roots leaking sugars, and bacteria eating them.",
+  "users": ["Rice farmers who work fields before dawn and after dusk", "Agricultural researchers who need powered sensors in flooded fields", "Schools teaching biology and electricity together"],
+  "principle": "In a plant microbial fuel cell, plants release organic compounds from their roots into waterlogged soil. Bacteria living around an anode buried among the roots break those compounds down and hand electrons to the electrode. The electrons flow through a wire to a cathode nearer the oxygen-rich surface water, and that small current can do work. The plant is not harmed and keeps growing.\n\nThe Paddy Glow Path buries a graphite-felt anode under a patch of each field's edge and floats a cathode just under the water surface. Each square metre of living paddy charges a supercapacitor through a tiny voltage booster; at night it releases the energy as a slow pulse in a low-power LED marker along the bund, or powers a water-level sensor.\n\nThe numbers are humble but real: researchers report long-term outputs around 0.2 watts per square metre of planted area, with a maximum of about 1.1. That will never light a house. It can, though, keep a few path markers blinking all night, forever, from mud.",
+  "components": [
+    { "name": "Root-zone anode", "material": "Graphite felt buried among the rice roots", "role": "Collects electrons from bacteria feeding on root exudates" },
+    { "name": "Surface cathode", "material": "Carbon cloth with a catalyst, floating just under the water", "role": "Completes the circuit with oxygen from the water surface" },
+    { "name": "Voltage booster", "material": "Ultra-low-voltage boost converter chip", "role": "Raises the cell's fraction of a volt to charge storage" },
+    { "name": "Supercapacitor", "material": "Small supercapacitor in a sealed pod", "role": "Stores the trickle of energy for night use" },
+    { "name": "Bund marker", "material": "Low-power LED in a weatherproof post", "role": "Blinks to mark the path at night" }
+  ],
+  "steps": [
+    { "title": "Plant and bury", "text": "At transplanting, bury a strip of graphite felt among the seedlings at the field edge and float the cathode above it." },
+    { "title": "Roots feed microbes", "text": "As rice grows, its roots leak sugars; soil bacteria eat them and pass electrons to the anode." },
+    { "title": "Trickle and store", "text": "A booster chip lifts the voltage and fills a supercapacitor all day." },
+    { "title": "Blink all night", "text": "After dusk the marker blinks gently, drawing from the stored charge." }
+  ],
+  "diagrams": [
+    {
+      "id": "paddy-poster",
+      "kind": "labelled",
+      "title": "Under the paddy",
+      "caption": "A section through the field edge: roots, microbes, electrodes and the marker on the bund. Not to scale.",
+      "alt": "A poster-style cross-section of a rice field next to a raised earthen bund. Rice plants stand in shallow water; their roots spread in dark mud, with tiny dots for bacteria around a felt anode strip. A wire runs up to a carbon cloth cathode floating just under the water surface, and on to a small pod on the bund holding a booster chip and supercapacitor, feeding an LED marker post that glows. Labels name each part, and a note reads about 0.2 watts per square metre, long term.",
+      "src": "paddy-poster.svg"
+    },
+    {
+      "id": "paddy-steps",
+      "kind": "steps",
+      "title": "From roots to a blink",
+      "caption": "Four steps from transplanting to a night-long blink.",
+      "alt": "Four numbered panels. 1: hands bury a strip in the mud among seedlings. 2: a close-up of a root leaking sugar dots eaten by bacteria that pass small electron arrows to the anode. 3: a small pod fills like a battery icon during the day under a sun. 4: night, a crescent moon and a row of markers blinking along the bund.",
+      "src": "paddy-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "strik", "text": "A 2008 plant microbial fuel cell with reed mannagrass produced a maximum of 67 mW per square metre of anode surface; plants produce rhizodeposits, mostly carbohydrates, which bacteria convert into electricity in situ, non-destructively.", "status": "referenced", "confidence": "high", "refs": ["strik-2008"] },
+    { "id": "plantpower", "text": "The EU PlantPower project (2009 to 2012) reported long-term outputs of about 0.2 W/m² and a maximum of 1.1 W/m², against a theoretical maximum of 3.2 W/m².", "status": "referenced", "confidence": "high", "refs": ["cordis-plantpower"] },
+    { "id": "rice-suit", "text": "Waterlogged rice paddies suit plant microbial fuel cells because the root zone is anaerobic and the flooded surface water supplies oxygen to a floating cathode; field performance in Indian paddies has not been checked against a source here.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "led-budget", "text": "A blinking low-power LED marker can average well under 50 milliwatts, so a square metre or so of paddy could keep one blinking through the night.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "season", "text": "Output will fall when the field is drained before harvest and between crops, so markers would need storage or another source for those weeks.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "strik-2008", "title": "Green electricity production with living plants and bacteria in a fuel cell", "publisher": "International Journal of Energy Research", "year": 2008, "url": "https://doi.org/10.1002/er.1397", "accessed": "2026-12-24" },
+    { "id": "cordis-plantpower", "title": "PlantPower: Living plants in microbial fuel cells (project reporting)", "publisher": "CORDIS, European Commission", "url": "https://cordis.europa.eu/project/id/226532/reporting", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Plant microbial fuel cells have produced electricity from living plants.", "claimIds": ["strik", "plantpower"] },
+    "materials": { "state": "ajar", "reason": "Electrodes must survive seasons of mud, ploughing and flooding; durability in paddies is unproven.", "claimIds": ["rice-suit"] },
+    "energy": { "state": "ajar", "reason": "About 0.2 W/m² long-term: enough for a blinking marker, not for real lighting.", "claimIds": ["plantpower", "led-budget"] },
+    "safety": { "state": "open", "reason": "Fractions of a volt in mud are harmless to people, plants and animals.", "claimIds": ["strik"] },
+    "cost": { "state": "ajar", "reason": "Graphite felt and boost chips per marker may cost more than a small solar marker.", "claimIds": ["led-budget"] },
+    "ethics": { "state": "open", "reason": "Plants keep growing; power is harvested without burning anything.", "claimIds": ["strik"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Power stops when the field is drained.",
+    "Ploughing and transplanting could damage buried electrodes each season.",
+    "A small solar marker might simply be cheaper wherever it is not shaded or stolen."
+  ],
+  "trl": [
+    { "component": "Plant microbial fuel cell", "level": 5, "note": "Long-term outputs reported by a multi-year EU research project.", "claimIds": ["plantpower"] },
+    { "component": "Paddy-edge marker light", "level": 2, "note": "Editorial concept.", "claimIds": ["rice-suit", "led-budget"] }
+  ],
+  "energyBudget": {
+    "title": "Mud to marker",
+    "question": "How much paddy does one blinking marker need?",
+    "inputs": [
+      { "key": "pd", "label": "Long-term power density", "unit": "W/m²", "value": 0.2, "min": 0.05, "max": 1.1, "step": 0.05, "claimId": "plantpower" },
+      { "key": "area", "label": "Planted area wired per marker", "unit": "m²", "value": 1, "min": 0.25, "max": 10, "step": 0.25, "assumption": "A strip along the field edge." },
+      { "key": "conv", "label": "Booster and storage efficiency", "unit": "", "value": 0.5, "min": 0.2, "max": 0.9, "step": 0.05, "assumption": "Ultra-low-voltage boosting is lossy." },
+      { "key": "led_mw", "label": "Marker average draw", "unit": "mW", "value": 20, "min": 1, "max": 200, "step": 1, "claimId": "led-budget" },
+      { "key": "night_h", "label": "Hours of darkness", "unit": "h", "value": 12, "min": 8, "max": 14, "step": 1, "assumption": "Tropical night." }
+    ],
+    "outputs": [
+      { "key": "wh_day", "label": "Energy stored per day", "unit": "Wh", "expr": "pd * area * 24 * conv" },
+      { "key": "wh_need", "label": "Energy the marker needs per night", "unit": "Wh", "expr": "led_mw * night_h / 1000" },
+      { "key": "margin", "label": "Stored ÷ needed", "unit": "×", "expr": "wh_day / wh_need", "digits": 2 }
+    ],
+    "conclusion": "One square metre at 0.2 W/m² banks about 2.4 Wh a day, ten times what a 20 mW blinking marker uses in a night. Mud cannot light a home, but it can mark a path."
+  },
+  "art": {
+    "palette": { "bg": "#eef3e2", "ink": "#1e2b14", "accent": "#7cae3a", "accent2": "#f3c64a" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "rice",
+    "layout": "poster"
+  },
+  "relatives": [
+    { "title": "Strik et al. (2008)", "url": "https://doi.org/10.1002/er.1397", "note": "The first plant microbial fuel cell paper with living reed grass.", "kind": "paper" },
+    { "title": "PlantPower (EU FP7)", "url": "https://cordis.europa.eu/project/id/226532/reporting", "note": "Four years of pushing plant power from milliwatts towards a watt per square metre.", "kind": "project" }
+  ],
+  "smallestExperiment": "Fill a bucket with paddy mud and a few rice seedlings, bury a strip of graphite felt among the roots and float carbon cloth on the water, connected through a 1 kΩ resistor. Log the voltage every hour for a month, and compute the power per square metre of bucket surface.",
+  "concepts": ["plant microbial fuel cell rice paddy", "plant microbial fuel cell"],
+  "wikipedia": ["Microbial_fuel_cell", "Paddy_field"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
