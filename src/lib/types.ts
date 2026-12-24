@@ -144,6 +144,21 @@ export interface Lineage {
   parent?: { id: string; version: number; title: string; authors: string[] };
 }
 
+export const ART_LAYOUTS = ['blueprint', 'specimen', 'poster', 'comic', 'timeline', 'exploded'] as const;
+export type ArtLayout = (typeof ART_LAYOUTS)[number];
+
+/** Optional per-invention art direction. Colours are #rgb or #rrggbb hex. */
+export interface Art {
+  palette: { bg: string; ink: string; accent: string; accent2?: string };
+  /** Background pattern SVG file name in src/diagrams/<card id>/. */
+  pattern?: string;
+  /** Playful hero illustration SVG file name in src/diagrams/<card id>/. */
+  hero?: string;
+  /** One word, e.g. "fog" or "gears". */
+  motif?: string;
+  layout: ArtLayout;
+}
+
 export interface Card {
   schemaVersion: 1;
   id: string;
@@ -168,6 +183,7 @@ export interface Card {
   limitations: string[];
   trl: TrlEntry[];
   energyBudget?: EnergyBudget;
+  art?: Art;
   relatives: Relative[];
   smallestExperiment: string;
   /** Search terms for the live OpenAlex panel. */

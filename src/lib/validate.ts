@@ -1,7 +1,7 @@
 import { deriveClass } from './derive';
 import { identifiers, FormulaError } from './energy';
 import {
-  CARD_STATUSES, CLAIM_STATUSES, COMPLEXITIES, CONFIDENCES, DIAGRAM_KINDS, FEASIBILITY_CLASSES,
+  ART_LAYOUTS, CARD_STATUSES, CLAIM_STATUSES, COMPLEXITIES, CONFIDENCES, DIAGRAM_KINDS, FEASIBILITY_CLASSES,
   GATE_KEYS, GATE_STATES, type Card,
 } from './types';
 
@@ -214,6 +214,24 @@ export function validateCard(input: unknown, mode: Mode = 'strict'): ValidationR
         }
         names.add(out.key);
       });
+    }
+  }
+
+  // Optional art direction
+  if (c.art !== undefined) {
+    const a = c.art as unknown;
+    const HEX = /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/;
+    const SVG_FILE = /^[a-z0-9-]+\.svg$/;
+    if (!isObj(a)) errors.push('art must be an object');
+    else {
+      if (!ART_LAYOUTS.includes(a.layout as never)) errors.push(`art.layout must be one of ${ART_LAYOUTS.join(', ')}`);
+      if (!isObj(a.palette)) errors.push('art.palette needs bg, ink and accent');
+      else {
+        for (const k of ['bg', 'ink', 'accent'] as const) if (!isStr(a.palette[k]) || !HEX.test(a.palette[k] as string)) errors.push(`art.palette.${k} must be a hex colour`);
+        if (a.palette.accent2 !== undefined && (!isStr(a.palette.accent2) || !HEX.test(a.palette.accent2))) errors.push('art.palette.accent2 must be a hex colour');
+      }
+      for (const k of ['pattern', 'hero'] as const) if (a[k] !== undefined && (!isStr(a[k]) || !SVG_FILE.test(a[k] as string))) errors.push(`art.${k} must be a plain .svg file name`);
+      if (a.motif !== undefined && (!isStr(a.motif) || a.motif.length > 30)) errors.push('art.motif must be a short word');
     }
   }
 
