@@ -31,6 +31,14 @@
       "caption": "Exploded view: plate, rack and flywheel generator, electronics, battery.",
       "alt": "An exploded diagram of a doormat. From top to bottom: a rubber top plate with a footprint, springs at the corners, a toothed rack that drives a small flywheel generator, a circuit board labelled rectifier and charge controller, and a slim battery with a USB port at the edge. A side note shows one step yields about 1 to 5 joules while a phone battery holds about 50,000 joules.",
       "src": "mat-exploded.svg"
+    },
+    {
+      "id": "mat-steps",
+      "kind": "steps",
+      "title": "From footstep to phone",
+      "caption": "Four steps, ending in the division that decides the idea.",
+      "alt": "Four numbered panels. 1, step down: a shoe presses a sprung plate down a few millimetres. 2, spin: a toothed rack turns a gear, a flywheel and a small generator, and a lightning mark shows a short electrical pulse. 3, store: a controller passes the pulse to a battery whose level rises by about 0.01 percent. 4, divide: 50,000 joules divided by 5 joules per step equals 10,000 steps, drawn as rows of tally marks.",
+      "src": "mat-steps.svg"
     }
   ],
   "claims": [

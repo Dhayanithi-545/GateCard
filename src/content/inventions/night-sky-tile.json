@@ -31,6 +31,14 @@
       "caption": "Exploded tile: coating, body, air gap. Sunlight reflects; infrared escapes through the atmospheric window.",
       "alt": "An exploded diagram of a roof tile with three layers pulled apart: an ultra-white barium sulfate coating on top, the clay tile body in the middle, and an air gap above the roof deck. Yellow arrows show sunlight arriving and about 98 percent bouncing away. Red wavy arrows show infrared heat leaving upward through a highlighted band labelled 'atmospheric window 8 to 13 micrometres' toward cold space. A small thermometer shows the tile below air temperature.",
       "src": "tile-layers.svg"
+    },
+    {
+      "id": "tile-steps",
+      "kind": "steps",
+      "title": "Four steps to a cooler room",
+      "caption": "How the tile stays cool in sunshine, one effect per panel.",
+      "alt": "Four numbered panels. 1, sun bounces: a sun arrow strikes the white-coated tile and about 98 percent bounces back up. 2, heat leaves: wavy infrared arrows rise from the tile through a dashed band labelled 8 to 13 micrometres. 3, below air: two thermometers labelled air and tile show the tile colder, with a note of at least 4.5 degrees Celsius. 4, cooler room: a small house with an arrow showing less heat reaching the room, labelled cooler.",
+      "src": "tile-steps.svg"
     }
   ],
   "claims": [

@@ -80,6 +80,14 @@
       "caption": "Not to scale. The ribbon runs from an equatorial sea platform past geostationary orbit to a counterweight.",
       "alt": "A vertical, not-to-scale diagram. At the bottom, an ocean platform at the equator anchors a thin ribbon. A climber with rollers grips the ribbon and receives a laser power beam from the ground. Higher up, a dashed ring marks geostationary orbit at 35,786 km. Beyond it, a counterweight holds the ribbon taut. A side panel compares specific strength: steel and other metals are far below the required value, individual carbon nanotubes come near it, and real nanotube fibres fall short.",
       "src": "ribbon-exploded.svg"
+    },
+    {
+      "id": "climb-steps",
+      "kind": "steps",
+      "title": "The climb, step by step",
+      "caption": "The four stages from sea anchor to counterweight. Not to scale.",
+      "alt": "Four numbered panels. 1, anchor: a platform floating on waves holds the foot of a vertical ribbon. 2, climb: a climber box grips the ribbon with an upward arrow, fed by a dashed laser beam from a ground station. 3, reach GEO: a dashed orbit ring crosses the ribbon with a small released payload on it, labelled GEO. 4, stay taut: a lumpy counterweight at the top of the ribbon with an arrow pulling outward and another arrow pulling down at the base, showing tension.",
+      "src": "climb-steps.svg"
     }
   ],
   "claims": [
