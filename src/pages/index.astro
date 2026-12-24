@@ -1,6 +1,93 @@
 ---
-import { getCollection } from 'astro:content';
-const cards = await getCollection('inventions');
+import Base from '../layouts/Base.astro';
+import ExhibitTile from '../components/ExhibitTile.astro';
+import HeroStage from '../islands/HeroStage';
+import { diagramSvg, getCards, cardsByRoom } from '../lib/cards';
+import { href } from '../lib/config';
+import { ROOMS } from '../data/collections';
+import { CLASS_LABELS } from '../lib/types';
+
+const cards = await getCards();
+const pick = (id: string) => cards.find((c) => c.id === id);
+const featuredIds = ['fog-shelter', 'overbalanced-wheel', 'space-elevator', 'pedal-washer'];
+const featured = [...featuredIds.map(pick).filter((c) => !!c), ...cards.filter((c) => !featuredIds.includes(c.id))].slice(0, 4);
+const stage = featured.map((c) => ({ id: c!.id, title: c!.title, tagline: c!.tagline, gates: c!.gates, derivedClass: c!.derivedClass, svg: diagramSvg(c!.id, c!.diagrams[0]?.src), href: href(`cards/${c!.id}/`) }));
+const latest = [...cards].sort((a, b) => b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title)).slice(0, 6);
 ---
-<html lang="en"><head><meta charset="utf-8"><title>GateCard</title></head>
-<body><h1>GateCard</h1><ul>{cards.map((c) => <li>{c.data.title}</li>)}</ul></body></html>
+<Base section="home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Every invention has six gates.</h1>
+        <p class="lede">A museum of things that don't exist yet, judged in the open.</p>
+        <div class="btn-row">
+          <a class="btn" href={href('halls/')}>Enter the halls</a>
+          <a class="btn ghost" href={href('studio/edit/')}>Draft your own</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <HeroStage client:load cards={stage} />
+      </div>
+    </div>
+  </section>
+
+  <section class="section rule" aria-labelledby="halls-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="halls-h">Six halls</h2>
+        <p>From impossible machines to ideas waiting for a workbench.</p>
+      </div>
+      <ul class="halls">
+        {ROOMS.map((r, i) => (
+          <li class="hall" data-reveal>
+            <span class="numeral" aria-hidden="true">{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}</span>
+            <h3><a href={href(`halls/${r.id}/`)}>{r.title}</a></h3>
+            <p>{r.blurb}</p>
+            <span class="count">{cardsByRoom(cards, r.id).length} exhibits</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section rule" aria-labelledby="rule-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rule-h">The verdict is never hand-picked</h2>
+        <p>Curators judge each gate with evidence. One fixed rule turns the gates into the label.</p>
+      </div>
+      <ol class="rules">
+        <li data-reveal><span class="verdict" data-class="violates-known-constraints">{CLASS_LABELS['violates-known-constraints']}</span><p>The Physics gate is closed.</p></li>
+        <li data-reveal><span class="verdict" data-class="established-science">{CLASS_LABELS['established-science']}</span><p>All six gates are open.</p></li>
+        <li data-reveal><span class="verdict" data-class="speculative">{CLASS_LABELS.speculative}</span><p>Any other gate is closed, or any gate is still unassessed.</p></li>
+        <li data-reveal><span class="verdict" data-class="engineering-extrapolation">{CLASS_LABELS['engineering-extrapolation']}</span><p>Nothing is closed, but at least one gate is only ajar.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section rule" aria-labelledby="new-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="new-h">On display</h2>
+        <p><a href={href('catalogue/')}>Search all {cards.length} exhibits</a></p>
+      </div>
+      <ul class="tiles">{latest.map((c) => <ExhibitTile card={c} />)}</ul>
+    </div>
+  </section>
+
+  <section class="section rule" aria-labelledby="pledge-h">
+    <div class="wrap pledge">
+      <div>
+        <h2 id="pledge-h">What you will not find here</h2>
+        <p class="muted">GateCard shows no likes, follower counts or invented activity. The cards you see today were written by the editorial desk and are labelled as demos.</p>
+        <a class="btn ghost" href={href('method/')}>Read the method</a>
+      </div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Every factual claim has a source, or is labelled an unverified hypothesis with a confidence.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Diagrams are technical drawings, never photorealistic renders passed off as real products.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Remixes keep their lineage: the parent, its version and its authors stay attached.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span>Your drafts live in your browser until you choose to propose them to the curators.</span></li>
+      </ul>
+    </div>
+  </section>
+</Base>

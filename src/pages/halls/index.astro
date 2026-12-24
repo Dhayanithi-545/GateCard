@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCards, cardsByRoom } from '../../lib/cards';
+import { href } from '../../lib/config';
+import { ROOMS } from '../../data/collections';
+const cards = await getCards();
+---
+<Base title="The six halls" description="Six themed halls of speculative inventions, from useful impossibilities to ideas worth prototyping." section="halls">
+  <section class="section">
+    <div class="wrap">
+      <h1>The six halls</h1>
+      <p class="lede muted measure" style="font-size:var(--fs-lg)">Each hall gathers exhibits around one question. An exhibit can hang in more than one.</p>
+      <ul class="halls" style="margin-top:var(--sp-6)">
+        {ROOMS.map((r, i) => (
+          <li class="hall">
+            <span class="numeral" aria-hidden="true">{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}</span>
+            <h2 style="font-size:1.45rem;margin:0"><a href={href(`halls/${r.id}/`)} style="color:inherit;text-decoration:none">{r.title}</a></h2>
+            <p>{r.note}</p>
+            <span class="count">{cardsByRoom(cards, r.id).length} exhibits</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>
+<style>
+  .hall h2 a::after { content: ""; position: absolute; inset: 0; }
+</style>

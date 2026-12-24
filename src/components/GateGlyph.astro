@@ -1,0 +1,11 @@
+---
+// The GateCard mark: six gate posts, one leaf swung open.
+const { size = 24 } = Astro.props as { size?: number };
+---
+<svg viewBox="0 0 32 32" width={size} height={size} aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M4 27V7M10 27V7M16 27V7M22 27V7M28 27V7" />
+    <path d="M2 27h28" />
+    <path d="M22 9l6-3v19l-6 2z" fill="currentColor" stroke-linejoin="round" />
+  </g>
+</svg>

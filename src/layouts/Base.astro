@@ -1,0 +1,111 @@
+---
+import '@fontsource/gloock/400.css';
+import '@fontsource-variable/hanken-grotesk/index.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '../styles/global.css';
+import GateGlyph from '../components/GateGlyph.astro';
+import { href, SITE_NAME, SITE_TAGLINE, SUPABASE_CONFIGURED } from '../lib/config';
+
+interface Props {
+  title?: string;
+  description?: string;
+  section?: 'home' | 'halls' | 'catalogue' | 'studio' | 'method' | 'contribute' | 'community' | 'none';
+  ogImage?: string;
+  noindex?: boolean;
+}
+const { title, description = 'A museum of inventions that do not exist yet. Every exhibit shows the six gates it must pass to become real, with evidence for every claim.', section = 'none', ogImage, noindex = false } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME}: ${SITE_TAGLINE}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const og = new URL(ogImage ?? href('og-default.png'), Astro.site);
+const nav: { id: Props['section']; label: string; path: string }[] = [
+  { id: 'halls', label: 'Halls', path: 'halls/' },
+  { id: 'catalogue', label: 'Catalogue', path: 'catalogue/' },
+  ...(SUPABASE_CONFIGURED ? [{ id: 'community' as const, label: 'Community', path: 'community/' }] : []),
+  { id: 'studio', label: 'Studio', path: 'studio/' },
+  { id: 'method', label: 'Method', path: 'method/' },
+  { id: 'contribute', label: 'Contribute', path: 'contribute/' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#eef2f5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161a22" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="GateCard: all exhibits" href={href('rss.xml')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title ?? SITE_NAME} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="head" />
+  </head>
+  <body data-base={href('')} data-cloud={SUPABASE_CONFIGURED ? 'on' : 'off'}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href={href('')} aria-label="GateCard home"><GateGlyph size={26} /><span>GateCard</span></a>
+        <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-menu-toggle>
+          <span class="sr-only">Menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" /></svg>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main" data-collapsed="true">
+          {nav.map((n) => <a href={href(n.path)} aria-current={section === n.id ? 'page' : undefined}>{n.label}</a>)}
+          <a class="tray-link" href={href('studio/#collections')} aria-current={undefined}>
+            Collected <span class="tray-count" data-tray-count hidden>0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="wordmark" href={href('')}><GateGlyph size={22} /><span>GateCard</span></a>
+          <p class="small" style="margin-top:var(--sp-3)">{SITE_TAGLINE}. Speculative inventions with honest feasibility: every claim is referenced or labelled an unverified hypothesis.</p>
+          <p class="xsmall">Cards: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener noreferrer">CC BY-SA 4.0</a>. Code: MIT. Technology readiness levels after <a href="https://esto.nasa.gov/trl" rel="noopener noreferrer">NASA ESTO</a>.</p>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <ul>
+            <li><a href={href('halls/')}>The six halls</a></li>
+            <li><a href={href('catalogue/')}>Search the catalogue</a></li>
+            <li><a href={href('method/')}>How verdicts work</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Make</h2>
+          <ul>
+            <li><a href={href('studio/')}>Your studio</a></li>
+            <li><a href={href('studio/edit/')}>Draft a GateCard</a></li>
+            <li><a href={href('contribute/')}>Propose to the curators</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href={href('feeds/')}>RSS feeds</a></li>
+            <li><a href={href('policy/')}>Content policy</a></li>
+            <li><a href="https://github.com/Dhayanithi-545/GateCard" rel="noopener noreferrer">Source on GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <div class="toast-host" aria-live="polite" data-toasts></div>
+    <script>
+      import '../scripts/site';
+    </script>
+  </body>
+</html>

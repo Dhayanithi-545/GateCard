@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ExhibitTile from '../../../components/ExhibitTile.astro';
+import { getCards, cardsByRoom } from '../../../lib/cards';
+import { href } from '../../../lib/config';
+import { ROOMS, type Room } from '../../../data/collections';
+
+export async function getStaticPaths() {
+  const cards = await getCards();
+  return ROOMS.map((room, i) => ({ params: { id: room.id }, props: { room, index: i, cards: cardsByRoom(cards, room.id) } }));
+}
+const { room, index, cards } = Astro.props as { room: Room; index: number; cards: Awaited<ReturnType<typeof getCards>> };
+const prev = ROOMS[(index + ROOMS.length - 1) % ROOMS.length];
+const next = ROOMS[(index + 1) % ROOMS.length];
+---
+<Base title={room.title} description={room.blurb} section="halls">
+  <section class="section" style="padding-bottom:var(--sp-6)">
+    <div class="wrap">
+      <ol class="breadcrumb"><li><a href={href('halls/')}>Halls</a></li><li aria-current="page">{room.title}</li></ol>
+      <h1>{room.title}</h1>
+      <p class="measure" style="font-size:var(--fs-lg);color:var(--c-ink-2)">{room.note}</p>
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="wrap">
+      {cards.length ? <ul class="tiles">{cards.map((c) => <ExhibitTile card={c} />)}</ul> : <p class="notice info">No exhibits hang here yet.</p>}
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="wrap">
+      <div class="panel" style="display:grid;gap:var(--sp-3)">
+        <h2 style="margin:0">Open brief</h2>
+        <p style="margin:0">{room.brief}</p>
+        <div class="btn-row"><a class="btn" href={href('studio/edit/')}>Start a draft</a><a class="btn ghost" href={href(`halls/${room.id}/rss.xml`)}>Follow this hall (RSS)</a></div>
+      </div>
+      <nav class="btn-row" style="justify-content:space-between;margin-top:var(--sp-6)" aria-label="Other halls">
+        <a href={href(`halls/${prev.id}/`)}>Previous hall: {prev.title}</a>
+        <a href={href(`halls/${next.id}/`)}>Next hall: {next.title}</a>
+      </nav>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,16 @@
+---
+import { GATE_KEYS, GATE_LABELS, STATE_LABELS, type Gates } from '../lib/types';
+interface Props { gates: Gates; compact?: boolean; animate?: boolean; label?: string }
+const { gates, compact = false, animate = false, label = 'Feasibility gates' } = Astro.props;
+const short: Record<string, string> = { cost: 'Cost', ethics: 'Ethics' };
+---
+<ul class:list={['gate-rail', { compact }]} data-animate={animate ? '' : undefined} aria-label={label} role="list">
+  {GATE_KEYS.map((k, i) => (
+    <li class="gate" data-state={gates[k].state} style={`--i:${i}`}>
+      <span class="gate-frame" aria-hidden="true"><span class="gate-leaf"></span></span>
+      <span class="gate-name">{compact ? (short[k] ?? GATE_LABELS[k]) : (short[k] ?? GATE_LABELS[k])}</span>
+      <span class="gate-state">{STATE_LABELS[gates[k].state]}</span>
+      <span class="sr-only">{GATE_LABELS[k]}: {STATE_LABELS[gates[k].state]}</span>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,266 @@
+---
+import Base from '../../../layouts/Base.astro';
+import GateRail from '../../../components/GateRail.astro';
+import Verdict from '../../../components/Verdict.astro';
+import DiagramExplorer from '../../../islands/DiagramExplorer';
+import GateSandbox from '../../../islands/GateSandbox';
+import EnergyCalculator from '../../../islands/EnergyCalculator';
+import CollectButton from '../../../islands/CollectButton';
+import ShareMenu from '../../../islands/ShareMenu';
+import LiveResearch from '../../../islands/LiveResearch';
+import Comments from '../../../islands/Comments';
+import { diagramSvg, getCards } from '../../../lib/cards';
+import { explainClass } from '../../../lib/derive';
+import { renderMarkdown } from '../../../lib/sanitize';
+import { href, SUBMIT_ENABLED, SUBMIT_REPO, SUPABASE_CONFIGURED } from '../../../lib/config';
+import { roomById } from '../../../data/collections';
+import { TRL_DEFS } from '../../../data/trl';
+import {
+  CLASS_MEANINGS, COMPLEXITY_LABELS, GATE_KEYS, GATE_LABELS, GATE_QUESTIONS, STATE_LABELS, type Card,
+} from '../../../lib/types';
+
+export async function getStaticPaths() {
+  const cards = await getCards();
+  return cards.map((card) => ({ params: { id: card.id }, props: { card, all: cards } }));
+}
+
+const { card, all } = Astro.props as { card: Card; all: Card[] };
+const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
+const claimById = new Map(card.claims.map((c) => [c.id, c]));
+const refIndex = new Map(card.references.map((r, i) => [r.id, i + 1]));
+const parent = card.lineage.parent ? all.find((c) => c.id === card.lineage.parent!.id) : undefined;
+const children = all.filter((c) => c.lineage.parent?.id === card.id);
+const rooms = card.collections.map((id) => roomById(id)).filter(Boolean);
+const primarySvg = diagramSvg(card.id, card.diagrams[0]?.src);
+const correctionUrl = SUBMIT_ENABLED ? `https://github.com/${SUBMIT_REPO}/issues/new?${new URLSearchParams({ template: 'claim-correction.yml', title: `[Correction] ${card.title}`, card: `${card.title} (${card.id}, version ${card.version})` })}` : null;
+const reportUrl = SUBMIT_ENABLED ? `https://github.com/${SUBMIT_REPO}/issues/new?${new URLSearchParams({ template: 'report.yml', title: `[Report] ${card.title}`, target: `${pageUrl}` })}` : null;
+const refd = card.claims.filter((c) => c.status === 'referenced').length;
+
+const sections = [
+  ['problem', 'The problem'],
+  ['how', 'How it would work'],
+  ['parts', 'Components and materials'],
+  ['gates', 'The six gates'],
+  ['ledger', 'Evidence ledger'],
+  ...(card.energyBudget ? [['budget', 'Energy budget']] : []),
+  ['prototype', 'Path to prototype'],
+  ['limits', 'Limitations'],
+  ['relatives', 'Real-world relatives'],
+  ['references', 'References'],
+  ['record', 'Licence and history'],
+] as [string, string][];
+const num = (id: string) => String(sections.findIndex((s) => s[0] === id) + 1).padStart(2, '0');
+---
+<Base title={card.title} description={`${card.tagline} Verdict: derived from six feasibility gates, with ${card.references.length} sources.`} section="catalogue">
+  <article>
+    <header class="card-hero">
+      <div class="wrap">
+        <ol class="breadcrumb">
+          <li><a href={href('halls/')}>Halls</a></li>
+          {rooms[0] && <li><a href={href(`halls/${rooms[0].id}/`)}>{rooms[0].title}</a></li>}
+          <li aria-current="page">{card.title}</li>
+        </ol>
+        <div class="card-hero-grid">
+          <div>
+            <div class="badge-row">
+              <Verdict cls={card.derivedClass} />
+              {card.status === 'editorial-demo' && <span class="demo-badge" data-demo-badge>Editorial demo</span>}
+              <span class="tag">Complexity: {card.complexity}</span>
+            </div>
+            <h1>{card.title}</h1>
+            <p class="tagline">{card.tagline}</p>
+            <GateRail gates={card.gates} animate label="The six gates, at a glance" />
+            <p class="small muted" style="margin-top:var(--sp-4)">{explainClass(card.gates)} <a href={href('method/#rule')}>How the rule works</a>.</p>
+            <div class="btn-row no-print" style="margin-top:var(--sp-5)">
+              <CollectButton client:idle itemRef={`editorial:${card.id}`} title={card.title} />
+              <a class="btn" href={href(`studio/edit/?remix=${card.id}`)}>Remix this card</a>
+            </div>
+            <div style="margin-top:var(--sp-3)" class="no-print">
+              <ShareMenu client:idle card={card} url={pageUrl} />
+            </div>
+          </div>
+          <div class="gc" data-tile>
+            <div class="gc-inner">
+              <div class="gc-face tile-front">
+                <div class="gc-strip"><span>GateCard {card.status === 'editorial-demo' ? 'editorial demo' : ''}</span><span>v{card.version}</span></div>
+                <div class="plate" style="min-height:12rem">
+                  {primarySvg ? <div class="plate-svg" set:html={primarySvg} /> : <div class="plate-missing">Diagram in preparation</div>}
+                </div>
+                <h3>{card.title}</h3>
+                <p class="small muted" style="margin:0">{card.diagrams[0]?.caption}</p>
+                <div class="btn-row" style="margin-top:auto"><button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip: see the evidence</button></div>
+              </div>
+              <div class="gc-face gc-back tile-back">
+                <div class="gc-strip"><span>Evidence</span><span>{refd} of {card.claims.length} claims referenced</span></div>
+                <ul class="small" style="margin:0;padding-left:1.1rem">
+                  {GATE_KEYS.map((k) => <li><strong>{GATE_LABELS[k]}, {STATE_LABELS[card.gates[k].state].toLowerCase()}:</strong> {card.gates[k].reason}</li>)}
+                </ul>
+                <div class="btn-row" style="margin-top:auto">
+                  <a class="btn small" href="#ledger">Read the ledger</a>
+                  <button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip back</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap card-layout">
+      <nav class="toc" aria-label="On this card">
+        <ol>{sections.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ol>
+      </nav>
+      <div>
+        <section class="card-section" id="problem" aria-labelledby="h-problem">
+          <h2 id="h-problem"><span class="n">{num('problem')}</span>The problem</h2>
+          <div class="prose" set:html={renderMarkdown(card.problem)} />
+          <h3 class="label" style="font-family:var(--font-body)">Who would use it</h3>
+          <ul class="prose">{card.users.map((u) => <li>{u}</li>)}</ul>
+        </section>
+
+        <section class="card-section" id="how" aria-labelledby="h-how">
+          <h2 id="h-how"><span class="n">{num('how')}</span>How it would work</h2>
+          <div class="prose" set:html={renderMarkdown(card.principle)} />
+          {card.diagrams.map((d) => (
+            <div style="margin-top:var(--sp-5)">
+              <DiagramExplorer client:visible svg={diagramSvg(card.id, d.src)} diagram={d} components={card.components} steps={card.steps} />
+              <p class="figcaption"><strong>{d.title}.</strong> {d.caption}</p>
+              <details class="alt-text"><summary>Text description of this diagram</summary><p>{d.alt}</p></details>
+            </div>
+          ))}
+          <h3 style="margin-top:var(--sp-6)">Step by step</h3>
+          <ol class="steps">{card.steps.map((s) => <li><div><h3>{s.title}</h3><p>{s.text}</p></div></li>)}</ol>
+        </section>
+
+        <section class="card-section" id="parts" aria-labelledby="h-parts">
+          <h2 id="h-parts"><span class="n">{num('parts')}</span>Components and materials</h2>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">Component</th><th scope="col">Material</th><th scope="col">Role</th></tr></thead>
+              <tbody>{card.components.map((c) => <tr><td><strong>{c.name}</strong></td><td>{c.material}</td><td>{c.role}</td></tr>)}</tbody>
+            </table>
+          </div>
+          <dl class="def-list" style="margin-top:var(--sp-5)">
+            <dt>Complexity</dt><dd>{COMPLEXITY_LABELS[card.complexity]}</dd>
+            <dt>Tags</dt><dd><ul class="tags">{card.tags.map((t) => <li><a class="tag" href={href(`catalogue/?q=${encodeURIComponent(t)}`)}>{t}</a></li>)}</ul></dd>
+          </dl>
+        </section>
+
+        <section class="card-section" id="gates" aria-labelledby="h-gates">
+          <h2 id="h-gates"><span class="n">{num('gates')}</span>The six gates</h2>
+          <p class="prose">Each gate is <strong>open</strong>, <strong>ajar</strong>, <strong>closed</strong> or <strong>unassessed</strong>, and cites claims from the evidence ledger. The verdict, <Verdict cls={card.derivedClass} />, is derived from the gates by a fixed rule: {CLASS_MEANINGS[card.derivedClass]}</p>
+          <ul class="gate-details">
+            {GATE_KEYS.map((k) => (
+              <li class="gate-detail" data-state={card.gates[k].state}>
+                <div>
+                  <h3>{GATE_LABELS[k]}</h3>
+                  <span class="chip conf">{STATE_LABELS[card.gates[k].state]}</span>
+                </div>
+                <div>
+                  <p class="q">{GATE_QUESTIONS[k]}</p>
+                  <p>{card.gates[k].reason}</p>
+                  {card.gates[k].claimIds.length > 0 && (
+                    <p class="xsmall muted" style="margin:0">Evidence: {card.gates[k].claimIds.map((id, i) => (<>{i > 0 && ', '}<a href={`#claim-${id}`}>{id}</a>{claimById.get(id)?.status === 'unverified-hypothesis' ? ' (hypothesis)' : ''}</>))}</p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+          <div style="margin-top:var(--sp-6)" class="no-print">
+            <GateSandbox client:visible gates={card.gates} title={card.title} />
+          </div>
+        </section>
+
+        <section class="card-section" id="ledger" aria-labelledby="h-ledger">
+          <h2 id="h-ledger"><span class="n">{num('ledger')}</span>Evidence ledger</h2>
+          <p class="prose small muted">Every factual claim on this card is either backed by a reference or labelled an unverified hypothesis with a confidence. {refd} of {card.claims.length} claims are referenced.</p>
+          <ol class="ledger">
+            {card.claims.map((c) => (
+              <li class="claim" id={`claim-${c.id}`}>
+                <span class="claim-id">{c.id}</span>
+                <div>
+                  <p>{c.text}</p>
+                  <div class="claim-meta">
+                    {c.status === 'referenced' ? <span class="chip ref">Referenced</span> : <span class="chip hyp">Unverified hypothesis</span>}
+                    <span class="chip conf">Confidence: {c.confidence}</span>
+                    {c.refs.map((r) => <a href={`#ref-${r}`}>[{refIndex.get(r)}]</a>)}
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {card.energyBudget && (
+          <section class="card-section" id="budget" aria-labelledby="h-budget">
+            <h2 id="h-budget"><span class="n">{num('budget')}</span>{card.energyBudget.title}</h2>
+            <p class="prose small muted">Drag the sliders. Inputs tied to a claim come from the ledger; anything else is a stated assumption.</p>
+            <EnergyCalculator client:visible budget={card.energyBudget} claims={card.claims} />
+          </section>
+        )}
+
+        <section class="card-section" id="prototype" aria-labelledby="h-prototype">
+          <h2 id="h-prototype"><span class="n">{num('prototype')}</span>Path to prototype</h2>
+          <p class="prose small muted">Technology readiness levels (TRL) per component, using the NASA definitions (<a href="https://esto.nasa.gov/trl" rel="noopener noreferrer">NASA ESTO</a>).</p>
+          <div class="trl">
+            {card.trl.map((t) => (
+              <div class="trl-row">
+                <div class="trl-head"><strong>{t.component}</strong><span class="mono">TRL {t.level}</span></div>
+                <div class="trl-bar" role="img" aria-label={`TRL ${t.level} of 9`}>{Array.from({ length: 9 }, (_, i) => <span class={i < t.level ? 'on' : ''} />)}</div>
+                <p class="trl-def">TRL {t.level}: {TRL_DEFS[t.level - 1]}. {t.note}{t.claimIds.length === 0 ? '' : ' '}{t.claimIds.map((id, i) => (<>{i === 0 ? '(' : ', '}<a href={`#claim-${id}`}>{id}</a>{i === t.claimIds.length - 1 ? ')' : ''}</>))}</p>
+              </div>
+            ))}
+          </div>
+          <div class="panel" style="margin-top:var(--sp-5)">
+            <h3 style="margin-bottom:var(--sp-2)">The smallest useful experiment</h3>
+            <p style="margin:0">{card.smallestExperiment}</p>
+          </div>
+        </section>
+
+        <section class="card-section" id="limits" aria-labelledby="h-limits">
+          <h2 id="h-limits"><span class="n">{num('limits')}</span>Limitations</h2>
+          <ul class="prose">{card.limitations.map((l) => <li>{l}</li>)}</ul>
+        </section>
+
+        <section class="card-section" id="relatives" aria-labelledby="h-relatives">
+          <h2 id="h-relatives"><span class="n">{num('relatives')}</span>Real-world relatives</h2>
+          <ul class="live-list">
+            {card.relatives.map((r) => (
+              <li><span class="tag">{r.kind}</span> {r.url ? <a href={r.url} rel="noopener noreferrer">{r.title}</a> : <strong>{r.title}</strong>}<div class="meta">{r.note}</div></li>
+            ))}
+          </ul>
+          <h3 style="margin-top:var(--sp-6)">Live research and relatives</h3>
+          <div class="no-print"><LiveResearch client:visible concepts={card.concepts} wikipedia={card.wikipedia} /></div>
+        </section>
+
+        <section class="card-section" id="references" aria-labelledby="h-references">
+          <h2 id="h-references"><span class="n">{num('references')}</span>References</h2>
+          <ol class="refs">
+            {card.references.map((r) => (
+              <li id={`ref-${r.id}`}>
+                <a href={r.url} rel="noopener noreferrer">{r.title}</a>. {r.publisher}{r.year ? `, ${r.year}` : ''}. <span class="muted">Checked {r.accessed}.</span>{r.note && <span class="muted"> {r.note}</span>}
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="card-section" id="record" aria-labelledby="h-record">
+          <h2 id="h-record"><span class="n">{num('record')}</span>Licence and history</h2>
+          <dl class="def-list">
+            <dt>Authors</dt><dd>{card.authors.map((a) => <a href={href(`creators/${a.handle}/rss.xml`)}>{a.name}</a>)}{card.status === 'editorial-demo' && <span class="muted"> (an editorial demo written by the GateCard desk, not a community submission)</span>}</dd>
+            <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener noreferrer">CC BY-SA 4.0</a>. Remix it, with attribution and the same licence.</dd>
+            {parent && <><dt>Remix of</dt><dd><a href={href(`cards/${parent.id}/`)}>{card.lineage.parent!.title}</a>, version {card.lineage.parent!.version}</dd></>}
+            {children.length > 0 && <><dt>Remixes</dt><dd>{children.map((c) => <a href={href(`cards/${c.id}/`)}>{c.title}</a>)}</dd></>}
+            <dt>Versions</dt><dd><ul style="margin:0;padding-left:1.1rem">{card.versions.map((v) => <li>v{v.version}, {v.date}: {v.summary}</li>)}</ul></dd>
+            <dt>Follow</dt><dd>{rooms.map((r, i) => <>{i > 0 && ', '}<a href={href(`halls/${r!.id}/rss.xml`)}>{r!.title} feed</a></>)}</dd>
+          </dl>
+          <div class="btn-row no-print" style="margin-top:var(--sp-5)">
+            {correctionUrl && <a class="btn ghost small" href={correctionUrl} rel="noopener noreferrer">Suggest a correction</a>}
+            {reportUrl && <a class="btn ghost small" href={reportUrl} rel="noopener noreferrer">Report a problem</a>}
+          </div>
+          {SUPABASE_CONFIGURED && <div class="no-print" style="margin-top:var(--sp-6)"><Comments client:visible itemRef={`editorial:${card.id}`} /></div>}
+        </section>
+      </div>
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,48 @@
+---
+import GateRail from './GateRail.astro';
+import Verdict from './Verdict.astro';
+import { href } from '../lib/config';
+import { diagramSvg } from '../lib/cards';
+import { roomById } from '../data/collections';
+import type { Card } from '../lib/types';
+interface Props { card: Card }
+const { card } = Astro.props;
+const svg = diagramSvg(card.id, card.diagrams[0]?.src);
+const refd = card.claims.filter((c) => c.status === 'referenced').length;
+const hyp = card.claims.length - refd;
+const closed = (Object.entries(card.gates) as [string, { state: string; reason: string }][]).filter(([, g]) => g.state === 'closed' || g.state === 'ajar').slice(0, 3);
+const room = roomById(card.collections[0] ?? '');
+---
+<li class="tile" data-tile data-card-id={card.id}>
+  <div class="tile-inner">
+    <article class="tile-face tile-front" aria-labelledby={`t-${card.id}`}>
+      <div class="tile-plate" aria-hidden="true">
+        {svg ? <Fragment set:html={svg} /> : <span class="plate-fallback">{card.title.slice(0, 1)}</span>}
+      </div>
+      <div class="badge-row" style="margin:0">
+        <Verdict cls={card.derivedClass} />
+        {card.status === 'editorial-demo' && <span class="demo-badge">Editorial demo</span>}
+      </div>
+      <h3 id={`t-${card.id}`}><a href={href(`cards/${card.id}/`)}>{card.title}</a></h3>
+      <p class="tagline">{card.tagline}</p>
+      <div class="tile-meta">
+        <GateRail gates={card.gates} compact label={`${card.title} gates`} />
+      </div>
+      <div class="tile-actions">
+        <span class="xsmall muted">{room?.title}</span>
+        <button class="btn ghost small" type="button" data-flip aria-pressed="false">See the evidence</button>
+      </div>
+    </article>
+    <div class="tile-face tile-back" aria-label={`${card.title}: evidence summary`}>
+      <h3>{card.title}</h3>
+      <p class="ledger-mini">{refd} referenced {refd === 1 ? 'claim' : 'claims'}, {hyp} labelled {hyp === 1 ? 'hypothesis' : 'hypotheses'}, {card.references.length} sources.</p>
+      <ul>
+        {closed.map(([k, g]) => <li><strong>{k[0].toUpperCase() + k.slice(1)}:</strong> {g.reason}</li>)}
+      </ul>
+      <div class="tile-actions" style="margin-top:auto">
+        <a class="btn small" href={href(`cards/${card.id}/`)}>Open the GateCard</a>
+        <button class="btn ghost small" type="button" data-flip aria-pressed="false">Flip back</button>
+      </div>
+    </div>
+  </div>
+</li>

@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import ExhibitTile from '../../components/ExhibitTile.astro';
+import { getCards } from '../../lib/cards';
+import { href } from '../../lib/config';
+import { ROOMS } from '../../data/collections';
+import { CLASS_LABELS, FEASIBILITY_CLASSES, GATE_KEYS, GATE_LABELS } from '../../lib/types';
+const cards = await getCards();
+---
+<Base title="Catalogue" description="Search every exhibit by name, idea, material or gate." section="catalogue">
+  <section class="section" style="padding-bottom:var(--sp-5)">
+    <div class="wrap">
+      <h1>Catalogue</h1>
+      <form class="catalogue-bar" role="search" method="get" data-search-form>
+        <div class="field">
+          <label for="q">Search exhibits</label>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" /><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+            <input class="search-input" id="q" name="q" type="search" placeholder="Try fog, nanotube or perpetual" autocomplete="off" spellcheck="false" />
+          </div>
+        </div>
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="filters" role="group" aria-label="Filter by hall" data-filter-group="room">
+        {ROOMS.map((r) => <button type="button" class="filter-chip" aria-pressed="false" data-value={r.id}>{r.title}</button>)}
+      </div>
+      <div class="filters" role="group" aria-label="Filter by verdict" data-filter-group="cls">
+        {FEASIBILITY_CLASSES.map((c) => <button type="button" class="filter-chip" aria-pressed="false" data-value={c}>{CLASS_LABELS[c]}</button>)}
+      </div>
+      <div class="filters" role="group" aria-label="Only exhibits with these gates closed" data-filter-group="closed">
+        {GATE_KEYS.map((k) => <button type="button" class="filter-chip" aria-pressed="false" data-value={k}>{GATE_LABELS[k]} closed</button>)}
+      </div>
+      <p class="result-note" aria-live="polite" data-result-note>{cards.length} exhibits.</p>
+      <ul class="tiles" data-results>
+        {cards.map((c) => <ExhibitTile card={c} />)}
+      </ul>
+      <p class="notice info" hidden data-empty>No exhibit matches. Try fewer words, or <a href={href('studio/edit/')}>draft it yourself</a>.</p>
+    </div>
+  </section>
+</Base>
+<script>
+  import { makeIndex, search, type SearchDoc } from '../../lib/search';
+
+  const form = document.querySelector<HTMLFormElement>('[data-search-form]')!;
+  const input = document.getElementById('q') as HTMLInputElement;
+  const list = document.querySelector<HTMLUListElement>('[data-results]')!;
+  const note = document.querySelector<HTMLElement>('[data-result-note]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const tiles = Array.from(list.querySelectorAll<HTMLElement>('[data-card-id]'));
+  const original = tiles.slice();
+  const filters: Record<string, Set<string>> = { room: new Set(), cls: new Set(), closed: new Set() };
+  let docs: SearchDoc[] = [];
+  let index: ReturnType<typeof makeIndex> | null = null;
+
+  async function ensureIndex() {
+    if (index) return index;
+    const base = document.body.dataset.base ?? '/';
+    docs = await (await fetch(`${base}search-index.json`)).json();
+    index = makeIndex(docs);
+    return index;
+  }
+
+  async function apply() {
+    const q = input.value.trim();
+    const ms = await ensureIndex();
+    const byId = new Map(docs.map((d) => [d.id, d]));
+    let order: string[] = q ? search(ms, q) : original.map((t) => t.dataset.cardId!);
+    order = order.filter((id) => {
+      const d = byId.get(id);
+      if (!d) return false;
+      if (filters.room.size && !d.rooms.some((r) => filters.room.has(r))) return false;
+      if (filters.cls.size && !filters.cls.has(d.cls)) return false;
+      if (filters.closed.size && ![...filters.closed].every((g) => d.gates[g] === 'closed')) return false;
+      return true;
+    });
+    const show = new Set(order);
+    for (const t of tiles) t.hidden = !show.has(t.dataset.cardId!);
+    const map = new Map(tiles.map((t) => [t.dataset.cardId!, t]));
+    for (const id of order) { const t = map.get(id); if (t) list.appendChild(t); }
+    for (const t of original) if (!show.has(t.dataset.cardId!)) list.appendChild(t);
+    note.textContent = q ? `${order.length} ${order.length === 1 ? 'exhibit matches' : 'exhibits match'} "${q}".` : `${order.length} exhibits.`;
+    empty.hidden = order.length > 0;
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+  }
+
+  let timer = 0;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(apply, 120); });
+  input.addEventListener('focus', () => { ensureIndex(); }, { once: true });
+  form.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
+  document.querySelectorAll<HTMLElement>('[data-filter-group]').forEach((g) => {
+    const key = g.dataset.filterGroup!;
+    g.addEventListener('click', (e) => {
+      const b = (e.target as Element).closest<HTMLButtonElement>('button[data-value]');
+      if (!b) return;
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on));
+      if (on) filters[key].add(b.dataset.value!); else filters[key].delete(b.dataset.value!);
+      apply();
+    });
+  });
+  const initial = new URL(location.href).searchParams.get('q');
+  if (initial) { input.value = initial; apply(); }
+</script>

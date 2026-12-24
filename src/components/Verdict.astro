@@ -1,0 +1,6 @@
+---
+import { CLASS_LABELS, type FeasibilityClass } from '../lib/types';
+interface Props { cls: FeasibilityClass }
+const { cls } = Astro.props;
+---
+<span class="verdict" data-class={cls} title="Derived from the six gates by a fixed rule">{CLASS_LABELS[cls]}</span>
