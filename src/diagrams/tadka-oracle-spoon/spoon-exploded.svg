@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="tadka-oracle-spoon-spoon-exploded-t tadka-oracle-spoon-spoon-exploded-d" data-card="tadka-oracle-spoon">
+<title id="tadka-oracle-spoon-spoon-exploded-t">Tadka Oracle Spoon: exploded view</title>
+<desc id="tadka-oracle-spoon-spoon-exploded-d">Exploded view of a long ladle. The inner bowl skin lifts away from the outer skin to show a thermocouple bead and its wire channel. The handle cover lifts to show an amplifier and coin cell, a piezo buzzer, an RGB LED window and a three-position fat selector. Labels name each part.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M8 468H792"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="300" y="487">TADKA ORACLE SPOON · EXPLODED</text><text class="sm mt" x="680" y="487">NOT TO SCALE</text>
+<text class="hd" x="30" y="44">EXPLODED VIEW</text>
+<g class="layer" data-layer="1" data-explode-dx="0" data-explode-dy="-40"><g id="tadka-oracle-spoon-bowl" class="part" data-part="Ladle bowl"><path class="hv" d="M60 200q0 60 90 60q90 0 90-60z"/><path class="hv" d="M60 290q0 60 90 60q90 0 90-60zM240 290H330"/><text class="lb" x="60" y="380">LADLE BOWL</text><text class="sm mt" x="60" y="396">inner skin lifted off</text></g></g>
+<g class="layer" data-layer="2" data-explode-dx="0" data-explode-dy="0"><g id="tadka-oracle-spoon-tc" class="part" data-part="Thermocouple tip"><circle class="fsun" cx="150" cy="338" r="5"/><path class="ln sun" d="M155 338Q240 330 330 300H560"/><path class="th" d="M150 344L170 420H190"/><text class="lb" x="194" y="424">THERMOCOUPLE TIP</text><text class="sm mt" x="194" y="440">type K, between the skins</text></g></g>
+<path class="hv" d="M330 290L760 290M330 312H760M760 290V312"/>
+<g class="layer" data-layer="3" data-explode-dx="0" data-explode-dy="-60"><g id="tadka-oracle-spoon-handle" class="part" data-part="Cool handle electronics"><rect class="ln fm" x="560" y="170" width="70" height="30" rx="4"/><circle class="ln" cx="664" cy="185" r="15"/><text class="lb" x="540" y="140">COOL HANDLE ELECTRONICS</text><text class="sm mt" x="540" y="156">amplifier + coin cell</text></g></g>
+<g class="layer" data-layer="4" data-explode-dx="0" data-explode-dy="-30"><g id="tadka-oracle-spoon-buzz" class="part" data-part="Hum buzzer"><circle class="ln fa" cx="460" cy="240" r="14"/><circle class="th" cx="460" cy="240" r="6"/><text class="lb" x="400" y="210">HUM BUZZER</text></g>
+<g id="tadka-oracle-spoon-led" class="part" data-part="Mood light"><rect class="ln fa" x="700" y="236" width="30" height="18" rx="9"/><path class="th sun" d="M715 228v-8M730 230l6-6M700 230l-6-6"/><text class="lb" x="660" y="270">MOOD LIGHT</text></g>
+<g id="tadka-oracle-spoon-sel" class="part" data-part="Fat selector"><rect class="ln" x="380" y="340" width="90" height="20" rx="4"/><rect class="fs" x="384" y="343" width="26" height="14" rx="3"/><path class="th" d="M425 320V338"/><text class="lb" x="380" y="390">FAT SELECTOR</text><text class="sm mt" x="380" y="406">mustard · ghee · unrefined</text></g></g>
+<path class="dsh" d="M595 200V286M664 200V286M460 254V286"/>
+</svg>

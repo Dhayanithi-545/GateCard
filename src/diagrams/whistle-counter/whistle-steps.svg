@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" class="gcd" role="img" aria-labelledby="whistle-counter-whistle-steps-t whistle-counter-whistle-steps-d" data-card="whistle-counter">
+<title id="whistle-counter-whistle-steps-t">Whistle Counter: counting three whistles</title>
+<desc id="whistle-counter-whistle-steps-d">Graph of sound level against time with a dashed threshold. Three short tall spikes, whistles 1 to 3, cross the threshold and each lights a dot. A long low hump labelled mixer stays below and is ignored. Step markers along the bottom: 1 dial, 2 listen, 3 count, 4 call.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="444"/>
+<text class="hd" x="30" y="44">THREE WHISTLES FOR DAL</text>
+<path class="hv" d="M60 340H760M60 340V80"/><text class="sm mt" x="20" y="90">loud</text><text class="sm mt" x="700" y="362">time</text>
+<path class="dsh acc" d="M60 180H760"/><text class="sm" x="64" y="172">count threshold</text>
+<path class="ln" d="M60 320Q120 316 160 318Q190 300 230 304Q260 296 290 318L320 320L332 110L344 320L380 316Q420 300 460 300Q480 260 520 262Q560 262 580 300L600 318L612 100L624 320L670 318L682 120L694 320L760 318"/>
+<text class="lb" x="306" y="98">WHISTLE 1</text><text class="lb" x="586" y="88">WHISTLE 2</text><text class="lb" x="660" y="108">3</text>
+<text class="sm mt" x="470" y="250">mixer: long, under threshold</text>
+<circle class="facc" cx="332" cy="140" r="6"/><circle class="facc" cx="612" cy="130" r="6"/><circle class="facc" cx="682" cy="150" r="6"/>
+<g id="whistle-counter-st1" class="step" data-step="1"><circle class="hv fa" cx="90" cy="396" r="14"/><text class="bn" x="90" y="396">1</text><text class="lb" x="112" y="401">DIAL 3</text></g><g id="whistle-counter-st2" class="step" data-step="2"><circle class="hv fa" cx="250" cy="396" r="14"/><text class="bn" x="250" y="396">2</text><text class="lb" x="272" y="401">LISTEN</text></g><g id="whistle-counter-st3" class="step" data-step="3"><circle class="hv fa" cx="430" cy="396" r="14"/><text class="bn" x="430" y="396">3</text><text class="lb" x="452" y="401">COUNT EACH BURST</text></g><g id="whistle-counter-st4" class="step" data-step="4"><circle class="hv fa" cx="650" cy="396" r="14"/><text class="bn" x="650" y="396">4</text><text class="lb" x="672" y="401">CALL THE COOK</text></g>
+</svg>

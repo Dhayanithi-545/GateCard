@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "tadka-oracle-spoon",
+  "title": "The Tadka Oracle Spoon",
+  "tagline": "A tempering ladle that hums when the oil is ready for mustard seeds and frowns before it smokes.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["everyday-life-redesigned", "ideas-worth-prototyping"],
+  "tags": ["tadka", "cooking", "thermocouple", "smoke point", "India"],
+  "problem": "Tadka, the tempering of spices in hot oil or ghee, is decided in seconds. Too cool and the mustard seeds sulk without popping; too hot and the cumin blackens and the oil smokes, turning bitter. Cooks judge it by sound, shimmer and experience, and beginners burn a lot of jeera learning.\n\nA tadka ladle holds two spoonfuls of fat over a flame. Small mass, big flame: the temperature climbs fast, which is exactly why it is so easy to overshoot.",
+  "users": ["New cooks learning Indian tempering", "Cooks with impaired vision or smell who cannot judge shimmer or smoke", "Home cooks switching between oils with very different smoke points"],
+  "principle": "A thin type K thermocouple is pressed into the underside of the ladle's bowl, under a stainless skin, so it reads the temperature of the fat in contact with the metal. The handle carries a tiny amplifier, a colour LED and a buzzer.\n\nThe cook picks the fat on a three-position switch, for example mustard oil, ghee or unrefined oil. The handle glows amber while heating, turns green and gives a short hum in the cook's chosen tempering window, and turns red with a rapid buzz as the fat nears its published smoke point.\n\nThe idea's real value is speed. A heat budget shows that a little fat on a strong flame can climb a few degrees per second, so a warning a few seconds early is the difference between a perfect tadka and a bitter one.",
+  "components": [
+    { "name": "Ladle bowl", "material": "Stainless steel, double-skinned at the base", "role": "Holds the fat and shields the sensor" },
+    { "name": "Thermocouple tip", "material": "Type K thermocouple bead brazed under the inner skin", "role": "Reads the fat temperature through thin steel" },
+    { "name": "Fat selector", "material": "Three-position slide switch", "role": "Chooses the warning thresholds for the fat in use" },
+    { "name": "Mood light", "material": "RGB LED behind a heat-resistant window in the handle", "role": "Shows amber, green or red at a glance" },
+    { "name": "Hum buzzer", "material": "Sealed piezo buzzer", "role": "Gives a calm hum at ready and an urgent buzz near smoke" },
+    { "name": "Cool handle electronics", "material": "Amplifier chip and coin cell inside an insulated wooden or phenolic handle", "role": "Keeps the electronics far from the flame" }
+  ],
+  "steps": [
+    { "title": "Pick your fat", "text": "Slide the selector to mustard oil, ghee or unrefined oil. Each sets a different red line." },
+    { "title": "Heat", "text": "Over the flame the handle glows amber and the temperature climbs quickly." },
+    { "title": "Green hum", "text": "In the tempering window chosen by the cook, the light turns green with a short hum: add the seeds." },
+    { "title": "Red buzz", "text": "If the fat keeps heating towards its smoke point, the light turns red and buzzes: take it off the flame or pour." }
+  ],
+  "diagrams": [
+    {
+      "id": "spoon-exploded",
+      "kind": "exploded",
+      "title": "The spoon, pulled apart",
+      "caption": "Double-skinned bowl with the sensor between the skins; all electronics live in the cool end of the handle.",
+      "alt": "An exploded view of a long tadka ladle. The inner bowl skin lifts away from the outer skin to reveal a thermocouple bead and wire running down a channel in the handle. Further along, the handle cover lifts to show an amplifier chip, a coin cell, a piezo buzzer, an RGB LED behind a small window and a three-position fat selector switch. Labels name each part.",
+      "src": "spoon-exploded.svg"
+    },
+    {
+      "id": "tadka-poster",
+      "kind": "labelled",
+      "title": "Smoke points and the seconds you have",
+      "caption": "Published smoke points for common Indian cooking fats, with the ladle's colour bands. The tempering window is the cook's choice, not a published figure.",
+      "alt": "A poster-style thermometer chart from 100 to 260 degrees Celsius. Markers show published smoke points: unrefined sunflower oil 107, unrefined peanut oil 160, unrefined coconut oil 177, refined peanut and rice bran oil 232, mustard oil and ghee 250. Coloured bands show amber for heating, green for a cook-chosen tempering window and red near the smoke point. A note says a few spoonfuls of fat on a strong flame can rise a few degrees per second.",
+      "src": "tadka-poster.svg"
+    }
+  ],
+  "claims": [
+    { "id": "smoke-def", "text": "The smoke point is the temperature at which an oil or fat begins to produce a continuous bluish smoke, as substances in it start to react with oxygen and burn.", "status": "referenced", "confidence": "high", "refs": ["wiki-smoke"] },
+    { "id": "smoke-values", "text": "Published smoke points include mustard oil 250 °C, ghee 250 °C, refined peanut and rice bran oil 232 °C, unrefined coconut oil 177 °C, unrefined peanut oil 160 °C and unrefined sunflower oil 107 °C.", "status": "referenced", "confidence": "medium", "refs": ["wiki-smoke"] },
+    { "id": "type-k", "text": "Type K thermocouples are the most common, inexpensive general-purpose type, covering about −200 °C to +1350 °C.", "status": "referenced", "confidence": "high", "refs": ["wiki-thermocouple"] },
+    { "id": "heat-rate", "text": "A few tens of grams of fat absorbing a few hundred watts from a gas flame rises by a few degrees per second, assuming a specific heat near 2 J/g·K.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "seed-window", "text": "The temperature at which mustard seeds pop well and cumin browns without burning is a matter of cooks' practice; no reference has been checked for a precise window.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "lag", "text": "Reading through a thin steel skin introduces a lag of a fraction of a second to a few seconds; it must be measured to set warnings early enough.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-smoke", "title": "Smoke point", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Smoke_point", "accessed": "2026-12-24", "note": "Values from the article's table; smoke points vary with oil quality and test method." },
+    { "id": "wiki-thermocouple", "title": "Thermocouple", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Thermocouple", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Measuring oil temperature with a thermocouple is routine.", "claimIds": ["type-k"] },
+    "materials": { "state": "open", "reason": "Stainless steel, type K wire and heat-resistant handles all exist.", "claimIds": ["type-k"] },
+    "energy": { "state": "open", "reason": "A coin cell runs an amplifier, LED and buzzer for short cooking sessions.", "claimIds": ["type-k"] },
+    "safety": { "state": "ajar", "reason": "Sensor lag must be shorter than the few seconds between ready and smoking.", "claimIds": ["lag", "heat-rate"] },
+    "cost": { "state": "ajar", "reason": "Brazing a sensor into a washable, flame-proof ladle is unpriced work.", "claimIds": ["lag"] },
+    "ethics": { "state": "open", "reason": "Helps beginners and cooks with impaired senses; no data, no app needed.", "claimIds": ["smoke-def"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "low",
+  "limitations": [
+    "Smoke points vary with oil quality, age and test method; the red line needs a safety margin.",
+    "The 'green' tempering window is a cook's preference, not a published constant.",
+    "The electronics must survive washing, and the bowl must survive direct flame."
+  ],
+  "trl": [
+    { "component": "Type K thermocouple", "level": 9, "note": "Inexpensive and ubiquitous.", "claimIds": ["type-k"] },
+    { "component": "Sensor brazed into a ladle", "level": 3, "note": "Editorial concept; lag and durability unmeasured.", "claimIds": ["lag"] },
+    { "component": "Fat-specific warnings", "level": 2, "note": "Thresholds from published smoke points; tempering window untested.", "claimIds": ["smoke-values", "seed-window"] }
+  ],
+  "energyBudget": {
+    "title": "Heat budget: how fast does a tadka run away?",
+    "question": "How many seconds does the cook have between tempering and smoking?",
+    "inputs": [
+      { "key": "mass_g", "label": "Fat in the ladle", "unit": "g", "value": 30, "min": 5, "max": 100, "step": 5, "assumption": "About two tablespoons." },
+      { "key": "cp", "label": "Specific heat of the fat", "unit": "J/g·K", "value": 2, "min": 1.5, "max": 2.5, "step": 0.1, "claimId": "heat-rate" },
+      { "key": "watts", "label": "Heat flowing into fat and ladle", "unit": "W", "value": 300, "min": 50, "max": 1000, "step": 25, "claimId": "heat-rate" },
+      { "key": "ladle_jk", "label": "Heat capacity of the steel ladle", "unit": "J/K", "value": 60, "min": 0, "max": 300, "step": 10, "assumption": "About 120 g of steel at about 0.5 J/g·K." },
+      { "key": "t_ready", "label": "Cook's tempering temperature", "unit": "°C", "value": 180, "min": 120, "max": 230, "step": 5, "claimId": "seed-window" },
+      { "key": "t_smoke", "label": "Smoke point of the fat", "unit": "°C", "value": 250, "min": 100, "max": 260, "step": 1, "claimId": "smoke-values" }
+    ],
+    "outputs": [
+      { "key": "rate", "label": "Heating rate", "unit": "°C/s", "expr": "watts / (mass_g * cp + ladle_jk)", "digits": 2 },
+      { "key": "seconds", "label": "Seconds from ready to smoke", "unit": "s", "expr": "(t_smoke - t_ready) / rate", "digits": 2 }
+    ],
+    "conclusion": "With mustard oil, the cook has roughly half a minute; with unrefined oils the margin can vanish entirely. A warning that arrives a few seconds early is worth having."
+  },
+  "art": {
+    "palette": { "bg": "#fff4d6", "ink": "#3a1f0b", "accent": "#d9822b", "accent2": "#7a9a2e" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "seeds",
+    "layout": "poster"
+  },
+  "relatives": [
+    { "title": "Smoke point", "url": "https://en.wikipedia.org/wiki/Smoke_point", "note": "The table behind the spoon's red lines.", "kind": "history" },
+    { "title": "Thermocouple", "url": "https://en.wikipedia.org/wiki/Thermocouple", "note": "The cheap, rugged sensor that makes it possible.", "kind": "product" }
+  ],
+  "smallestExperiment": "Tape a type K thermocouple probe from a cheap multimeter to the bowl of a steel tadka ladle and log temperature every second while tempering with mustard oil and ghee. Note when the seeds pop and when smoke appears, and measure how fast the temperature climbs.",
+  "concepts": ["smoke point cooking oil", "thermocouple response time"],
+  "wikipedia": ["Smoke_point", "Thermocouple", "Tempering_(spices)"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

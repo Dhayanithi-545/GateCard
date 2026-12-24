@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="tadka-oracle-spoon-tadka-poster-t tadka-oracle-spoon-tadka-poster-d" data-card="tadka-oracle-spoon">
+<title id="tadka-oracle-spoon-tadka-poster-t">Tadka Oracle Spoon: smoke points poster</title>
+<desc id="tadka-oracle-spoon-tadka-poster-d">Thermometer chart from 100 to 260 degrees Celsius with markers for published smoke points: unrefined sunflower 107, unrefined peanut 160, unrefined coconut 177, refined peanut and rice bran 232, mustard oil and ghee 250. Coloured bands show the ladle's amber heating zone, a cook-chosen green window and a red zone near the smoke point. A note: a few spoonfuls of fat on a strong flame can climb a few degrees per second.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<text class="xl" x="40" y="56">THE SECONDS YOU HAVE</text><text class="sm mt" x="40" y="76">Published smoke points (Wikipedia table); bands are the ladle's settings.</text>
+<path class="th" d="M100 330v10"/><text class="sm" x="90" y="360">100</text><path class="th" d="M180 330v10"/><text class="sm" x="170" y="360">120</text><path class="th" d="M260 330v10"/><text class="sm" x="250" y="360">140</text><path class="th" d="M340 330v10"/><text class="sm" x="330" y="360">160</text><path class="th" d="M420 330v10"/><text class="sm" x="410" y="360">180</text><path class="th" d="M500 330v10"/><text class="sm" x="490" y="360">200</text><path class="th" d="M580 330v10"/><text class="sm" x="570" y="360">220</text><path class="th" d="M660 330v10"/><text class="sm" x="650" y="360">240</text><path class="th" d="M740 330v10"/><text class="sm" x="730" y="360">260</text>
+<text class="sm mt" x="660" y="380">°C</text>
+<path class="hv" d="M100 330H740"/>
+<rect class="fh" x="100" y="250" width="440" height="60"/><text class="lb" x="110" y="285">AMBER · HEATING</text>
+<rect class="fa" x="400" y="250" width="160" height="60"/><text class="lb" x="410" y="270">GREEN</text><text class="sm" x="410" y="290">cook's window</text>
+<rect class="fsun" x="600" y="250" width="40" height="60"/><text class="lb" x="590" y="240">RED</text>
+<path class="ln" d="M128 330V120"/><circle class="fs" cx="128" cy="120" r="4"/><text class="sm" x="134" y="124" text-anchor="start">unrefined sunflower 107</text><path class="ln" d="M340 330V150"/><circle class="fs" cx="340" cy="150" r="4"/><text class="sm" x="346" y="154" text-anchor="start">unrefined peanut 160</text><path class="ln" d="M408 330V180"/><circle class="fs" cx="408" cy="180" r="4"/><text class="sm" x="414" y="184" text-anchor="start">unrefined coconut 177</text><path class="ln" d="M628 330V110"/><circle class="fs" cx="628" cy="110" r="4"/><text class="sm" x="622" y="114" text-anchor="end">refined peanut, rice bran 232</text><path class="ln" d="M700 330V140"/><circle class="fs" cx="700" cy="140" r="4"/><text class="sm" x="694" y="144" text-anchor="end">mustard oil, ghee 250</text>
+<text class="lb" x="100" y="420">A FEW SPOONFULS ON A STRONG FLAME CAN CLIMB</text><text class="lb" x="100" y="440">A FEW DEGREES EVERY SECOND (ESTIMATE, SEE ENERGY BUDGET)</text>
+</svg>

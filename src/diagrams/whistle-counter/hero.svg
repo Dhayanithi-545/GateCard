@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="whistle-counter-hero-t whistle-counter-hero-d" data-card="whistle-counter">
+<title id="whistle-counter-hero-t">Whistle Counter: the cooker sings, the counter keeps score</title>
+<desc id="whistle-counter-hero-d">A busy kitchen scene. A pressure cooker on a flame puffs a loud whistle shaped like a cartoon speech burst saying PSSHHT. On the fridge door, a round smiling counter with a ring of dots holds up two lit dots and one waiting, with little sound ripples reaching it. A cook's hand stirs another pot in the foreground, unbothered, while a cup of chai steams on the counter.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M40 380H560"/><path class="ln" d="M40 380V460M560 380V460"/>
+<path class="ln sun" d="M150 372q-10-14 0-24q6 10 10 0q10 12 0 24"/><path class="ln sun" d="M180 372q-8-12 0-20q6 8 8 0q8 10 0 20"/>
+<g id="whistle-counter-hero-cooker"><path class="hv fm" d="M100 340h160v-90q0-14-14-14h-132q-14 0-14 14z"/><path class="hv" d="M90 236h180"/><path class="hv" d="M270 236h80"/><rect class="hv fa" x="168" y="210" width="24" height="26"/><circle class="fs" cx="150" cy="292" r="3"/><circle class="fs" cx="210" cy="292" r="3"/><path class="ln" d="M160 310q20 12 40 0"/></g>
+<path class="ln mut" d="M180 200q-14-16 0-32q14-16 0-34"/><path class="ln mut" d="M196 196q-10-12 0-24q10-12 0-24"/>
+<path class="hv fbg" d="M210 70l30 30l20-26l14 34l34-10l-18 30l36 14l-38 10l20 30l-36-10l-6 32l-22-26l-26 22"/>
+<text class="xl" x="236" y="140">PSSHHT!</text>
+<rect class="hv" x="560" y="40" width="200" height="420" rx="10"/><path class="ln" d="M560 200h200"/><path class="hv" d="M580 120v40M580 240v60"/>
+<g id="whistle-counter-hero-counter"><circle class="hv fbg" cx="680" cy="300" r="58"/><circle class="facc" cx="680.0" cy="254.0" r="5"/><circle class="facc" cx="709.6" cy="264.8" r="5"/><circle class="ln acc" cx="725.3" cy="292.0" r="5"/><circle class="ln acc" cx="719.8" cy="323.0" r="5"/><circle class="ln acc" cx="695.7" cy="343.2" r="5"/><circle class="ln acc" cx="664.3" cy="343.2" r="5"/><circle class="ln acc" cx="640.2" cy="323.0" r="5"/><circle class="ln acc" cx="634.7" cy="292.0" r="5"/><circle class="ln acc" cx="650.4" cy="264.8" r="5"/><circle class="fs" cx="664" cy="292" r="4"/><circle class="fs" cx="696" cy="292" r="4"/><path class="ln" d="M662 314q18 14 36 0"/></g>
+<path class="ln acc" d="M440 260q16 20 0 40M466 248q24 32 0 64M492 236q32 44 0 88"/>
+<text class="lb" x="600" y="390">TWO DOWN,</text><text class="lb" x="600" y="406">ONE TO GO</text>
+<g id="whistle-counter-hero-chai"><path class="hv" d="M400 380v-40h36v40z"/><path class="ln" d="M436 350q14 0 14 10q0 10-14 10"/><path class="ln mut" d="M410 330q-6-8 0-14M424 330q-6-8 0-14"/></g>
+<path class="hv" d="M60 470q30-40 70-50l60-8M140 420l30-60"/>
+<text class="lb" x="40" y="40">THE COOKER IS ALREADY TALKING</text>
+</svg>

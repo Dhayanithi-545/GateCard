@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="tadka-oracle-spoon-hero-t tadka-oracle-spoon-hero-d" data-card="tadka-oracle-spoon">
+<title id="tadka-oracle-spoon-hero-t">Tadka Oracle Spoon: the ladle that knows the moment</title>
+<desc id="tadka-oracle-spoon-hero-d">A poster-style scene. A long tadka ladle held over a blue flame has a little face on its handle light, smiling and humming musical notes. Mustard seeds leap out of the shimmering oil like tiny acrobats with star bursts, and a curry leaf sails past. Big lettering reads HMMM... NOW! and a small thermometer in the corner points to green.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<text class="xxl" x="40" y="80">HMMM... NOW!</text>
+<path class="ln wat" d="M210 440q-30-40 0-70q10 30 20 0q30 40 0 70M250 440q-20-30 0-50q8 20 14 0q20 30 0 50"/>
+<path class="hv" d="M140 450h200"/>
+<g id="tadka-oracle-spoon-hero-ladle"><path class="hv fa" d="M140 330q0 60 90 60q90 0 90-60z"/><path class="ln sun" d="M160 330q20-6 40 0t40 0t40 0t40 0"/><path class="hv" d="M320 330L700 210"/><rect class="hv fbg" x="560" y="214" width="150" height="34" rx="17" transform="rotate(-17 635 231)"/><circle class="hv fa" cx="628" cy="234" r="16"/><circle class="fs" cx="622" cy="230" r="2"/><circle class="fs" cx="634" cy="230" r="2"/><path class="ln" d="M620 238q8 6 16 0"/></g>
+<path class="ln acc" d="M660 160v28a6 6 0 1 1-4-6M690 140v28a6 6 0 1 1-4-6M690 140l20-6v26"/>
+<g><circle class="fs" cx="180" cy="250" r="5"/><path class="th sun" d="M180 240v-6M188 244l5-4M172 244l-5-4"/><path class="th mut" d="M180 258q-6 14 -8 34"/></g><g><circle class="fs" cx="230" cy="200" r="5"/><path class="th sun" d="M230 190v-6M238 194l5-4M222 194l-5-4"/><path class="th mut" d="M230 208q-6 14 0 34"/></g><g><circle class="fs" cx="280" cy="240" r="5"/><path class="th sun" d="M280 230v-6M288 234l5-4M272 234l-5-4"/><path class="th mut" d="M280 248q-6 14 8 34"/></g><g><circle class="fs" cx="320" cy="180" r="5"/><path class="th sun" d="M320 170v-6M328 174l5-4M312 174l-5-4"/><path class="th mut" d="M320 188q-6 14 15 34"/></g><g><circle class="fs" cx="200" cy="150" r="5"/><path class="th sun" d="M200 140v-6M208 144l5-4M192 144l-5-4"/><path class="th mut" d="M200 158q-6 14 -5 34"/></g><g><circle class="fs" cx="260" cy="120" r="5"/><path class="th sun" d="M260 110v-6M268 114l5-4M252 114l-5-4"/><path class="th mut" d="M260 128q-6 14 5 34"/></g>
+<path class="ln acc" d="M380 130q30-30 50-10q-20 30-50 10zM380 130l50-10"/>
+<g id="tadka-oracle-spoon-hero-thermo"><rect class="ln" x="720" y="300" width="24" height="140" rx="12"/><rect class="fa" x="724" y="380" width="16" height="56"/><rect class="fwt" x="724" y="350" width="16" height="30"/><path class="th" d="M744 350h10M744 380h10"/><text class="sm" x="650" y="368">GREEN</text></g>
+<text class="lb" x="40" y="470">ALL THE TIMING, NONE OF THE BITTERNESS</text>
+</svg>

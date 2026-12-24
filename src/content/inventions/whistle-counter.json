@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "whistle-counter",
+  "title": "The Whistle Counter",
+  "tagline": "A fridge-magnet that listens for your pressure cooker, counts every whistle and calls you at exactly the third.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["ideas-worth-prototyping", "everyday-life-redesigned"],
+  "tags": ["pressure cooker", "kitchen", "acoustics", "India", "timer"],
+  "problem": "In many Indian kitchens, recipes are measured in whistles, not minutes: three for dal, five for chickpeas. Whoever is cooking must stay within earshot and keep count while doing five other things. Miss one and the dal turns to paste; lose count and the rice burns.\n\nPhones have timers, but a timer counts minutes. The cooker is already announcing its own state, loudly. Something only needs to listen.",
+  "users": ["Home cooks who juggle the stove with children, work calls or other dishes", "People with hearing loss or memory difficulties who struggle to count whistles", "Hostel and canteen cooks running several cookers at once"],
+  "principle": "A first-generation pressure cooker releases steam through a weighted valve: when the pressure lifts the weight, steam escapes in a loud burst, the 'whistle', and the weight drops again. Each burst is a short, broadband hiss far louder than most kitchen sounds.\n\nA small battery device with a microphone sits on the fridge or the wall near the stove. A low-power detector watches the sound level in the hiss frequency band. A burst that is loud enough, long enough and preceded by quiet counts as one whistle. When the count reaches the number set on the dial, it chimes, flashes and vibrates, and can optionally tell a phone.\n\nIt never touches the cooker. The cooker's own weight valve and backup safety valves stay in charge of the pressure; the counter only keeps score.",
+  "components": [
+    { "name": "Microphone", "material": "MEMS microphone behind a grease-proof mesh", "role": "Picks up kitchen sound" },
+    { "name": "Whistle detector", "material": "Low-power microcontroller running a band-energy detector", "role": "Recognises a steam burst and adds one to the count" },
+    { "name": "Count dial", "material": "Rotary knob with printed numbers 1 to 9", "role": "Sets how many whistles to wait for" },
+    { "name": "Chime and light", "material": "Piezo buzzer, ring of LEDs, small vibration motor", "role": "Tells the cook the count is reached, in sound, light and touch" },
+    { "name": "Magnet body", "material": "Heat-tolerant plastic shell with a ferrite magnet back", "role": "Sticks to the fridge or a steel shelf away from the flame" },
+    { "name": "Battery pack", "material": "Two AA cells", "role": "Powers it for months" }
+  ],
+  "steps": [
+    { "title": "Dial the dish", "text": "Turn the dial to 3 for dal. The LED ring shows three empty dots." },
+    { "title": "Cook as normal", "text": "Put the cooker on. The counter listens; kitchen chatter, the mixer and the TV are quieter or the wrong shape of sound." },
+    { "title": "Count", "text": "Each steam burst lights one dot. Doubtful sounds are not counted, and the cook can tap to correct." },
+    { "title": "Call the cook", "text": "At the last whistle the counter chimes, flashes and buzzes until someone taps it." }
+  ],
+  "diagrams": [
+    {
+      "id": "counter-labelled",
+      "kind": "labelled",
+      "title": "Specimen: the counter and the cooker",
+      "caption": "The counter sits away from the stove and only listens. The cooker's own valves are untouched.",
+      "alt": "A specimen-style drawing. On the left, a pressure cooker on a burner with its weighted valve puffing steam, with a sound-wave burst. On the right, the round counter shown large: a mesh-covered microphone at the top, a ring of nine LED dots, a central dial set to 3, a buzzer grille, a magnet on the back and two AA cells inside. A dashed line marks the gap between stove and counter. Labels name each part.",
+      "src": "counter-labelled.svg"
+    },
+    {
+      "id": "whistle-steps",
+      "kind": "steps",
+      "title": "Three whistles for dal",
+      "caption": "A loudness trace over time: bursts above the threshold are counted; the mixer is not.",
+      "alt": "A timeline graph of sound level against time with a dashed threshold line. Three tall, short spikes labelled whistle 1, 2 and 3 rise above the line and each lights a dot. A long, lower hump labelled mixer stays under the threshold and is ignored. Step markers 1 to 4 sit along the bottom: dial, listen, count, call.",
+      "src": "whistle-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "valve", "text": "First-generation pressure cookers use a weighted ('jiggler') valve: the weight lifts as pressure builds, letting excess steam escape, and many people find the noise loud.", "status": "referenced", "confidence": "high", "refs": ["wiki-pressure"] },
+    { "id": "safety-valves", "text": "Pressure cookers carry backup pressure releases, such as a low-melting alloy plug or a rubber grommet, in case the main valve is blocked.", "status": "referenced", "confidence": "high", "refs": ["wiki-pressure"] },
+    { "id": "phones-sense", "text": "Even low-cost mobile phones can acquire species-specific mosquito wingbeat sounds well enough to identify species, showing that cheap microphones and simple signal processing can tell sound signatures apart.", "status": "referenced", "confidence": "high", "refs": ["mukundarajan-2017"] },
+    { "id": "detect-reliability", "text": "A band-energy detector can separate steam bursts from mixers, pressure-cooker neighbours and television in a real kitchen with few errors; this needs testing in many kitchens.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "low-power", "text": "An always-listening microcontroller detector can average a few milliwatts or less, giving months of life on two AA cells if it only listens during cooking.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "privacy", "text": "A kitchen microphone raises privacy worries; processing on the device and storing no audio is a design choice that buyers would have to trust.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-pressure", "title": "Pressure cooker", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pressure_cooking", "accessed": "2026-12-24" },
+    { "id": "mukundarajan-2017", "title": "Using mobile phones as acoustic sensors for high-throughput mosquito surveillance", "publisher": "eLife", "year": 2017, "url": "https://doi.org/10.7554/eLife.27854", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "A loud steam burst from a weighted valve is easy to hear and to measure.", "claimIds": ["valve"] },
+    "materials": { "state": "open", "reason": "MEMS microphones, microcontrollers and buzzers are commodity parts.", "claimIds": ["phones-sense"] },
+    "energy": { "state": "open", "reason": "Milliwatt listening only while cooking runs for months on two AA cells.", "claimIds": ["low-power"] },
+    "safety": { "state": "open", "reason": "It never touches the cooker; the cooker's own valves keep control of pressure.", "claimIds": ["safety-valves"] },
+    "cost": { "state": "ajar", "reason": "Cheap parts, but false-count rates in noisy kitchens decide whether it is worth buying.", "claimIds": ["detect-reliability"] },
+    "ethics": { "state": "ajar", "reason": "An always-on kitchen microphone must provably keep no audio.", "claimIds": ["privacy"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "low",
+  "limitations": [
+    "Second-generation cookers with spring valves release steam quietly and will not 'whistle'.",
+    "Two cookers going at once, in the same or the next flat, may confuse the count.",
+    "It counts whistles; it does not know whether the dal is actually cooked."
+  ],
+  "trl": [
+    { "component": "Weighted-valve pressure cooker", "level": 9, "note": "Mass-market product for a century.", "claimIds": ["valve"] },
+    { "component": "Low-cost acoustic event detection", "level": 6, "note": "Shown in the field for mosquito sounds on cheap phones.", "claimIds": ["phones-sense"] },
+    { "component": "Whistle counter device", "level": 2, "note": "Editorial concept.", "claimIds": ["detect-reliability"] }
+  ],
+  "energyBudget": {
+    "title": "Battery life",
+    "question": "How long do two AA cells last if the counter listens only while cooking?",
+    "inputs": [
+      { "key": "p_mw", "label": "Average power while listening", "unit": "mW", "value": 5, "min": 0.5, "max": 50, "step": 0.5, "claimId": "low-power" },
+      { "key": "hours", "label": "Listening per day", "unit": "h", "value": 1, "min": 0.25, "max": 24, "step": 0.25, "assumption": "Two cooker sessions a day; set 24 for always-on." },
+      { "key": "batt_wh", "label": "Usable battery energy", "unit": "Wh", "value": 5, "min": 1, "max": 10, "step": 0.5, "assumption": "Two alkaline AA cells, derated." }
+    ],
+    "outputs": [
+      { "key": "wh_day", "label": "Energy used per day", "unit": "Wh", "expr": "p_mw * hours / 1000" },
+      { "key": "days", "label": "Battery life", "unit": "days", "expr": "batt_wh / wh_day", "digits": 2 }
+    ],
+    "conclusion": "Listening an hour a day, the counter runs for years on paper; always-on, it lasts about six weeks. Shelf self-discharge, not the circuit, will set the real limit."
+  },
+  "art": {
+    "palette": { "bg": "#f7efe3", "ink": "#2b1d14", "accent": "#c4532d", "accent2": "#2f6f5e" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "whistle",
+    "layout": "specimen"
+  },
+  "relatives": [
+    { "title": "Pressure cooker", "url": "https://en.wikipedia.org/wiki/Pressure_cooking", "note": "The weighted valve whose burst the counter listens for.", "kind": "history" },
+    { "title": "Mukundarajan et al. (2017)", "url": "https://doi.org/10.7554/eLife.27854", "note": "Cheap phones telling mosquito species apart by sound: the same trick, aimed at insects.", "kind": "paper" },
+    { "title": "Instant Pot", "url": "https://en.wikipedia.org/wiki/Instant_Pot", "note": "Electric pressure cookers solve the problem by timing internally; the counter serves the stovetop cookers most homes already own.", "kind": "product" }
+  ],
+  "smallestExperiment": "Record a week of real kitchen audio on a phone during cooking (with the household's consent), mark every whistle by hand, then test a simple band-energy threshold detector on the recordings and report how many whistles it missed and how many false counts it made.",
+  "concepts": ["acoustic event detection", "pressure cooker valve"],
+  "wikipedia": ["Pressure_cooking", "Sound_event_detection"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
