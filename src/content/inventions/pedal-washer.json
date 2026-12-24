@@ -32,6 +32,14 @@
       "caption": "Side view: pedals drive the drum through a two-speed chain. Labels show each part.",
       "alt": "A side-view technical drawing of a pedal-powered washing machine. A seated rider pedals a crank. A chain runs from the crank sprocket to a two-speed gear on the axle of a round drum mounted at the front of a steel frame. The drum has internal paddles, a sealed lid and a drain valve with a hose at the bottom. A pressed-steel guard covers the chain. Callouts give a typical sustained human output of about 75 watts.",
       "src": "washer-labelled.svg"
+    },
+    {
+      "id": "washer-steps",
+      "kind": "steps",
+      "title": "The wash cycle in four steps",
+      "caption": "Load, wash, rinse and spin, with the gear used in each step.",
+      "alt": "Four numbered panels of the drum. Panel 1, load: an arrow pours water and soap into the drum, which holds clothes and a pool of water. Panel 2, wash: a curved arrow shows slow turning, and a small chain sketch is labelled slow gear. Panel 3, rinse: dirty water drains through a valve at the bottom into a bucket while an arrow adds clean water from above. Panel 4, spin: double curved arrows show fast turning, small arrows show water flying off the drum, and the chain sketch is labelled fast gear.",
+      "src": "washer-steps.svg"
     }
   ],
   "claims": [

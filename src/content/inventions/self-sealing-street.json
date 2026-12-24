@@ -31,6 +31,14 @@
       "caption": "A magnified slab section across four stages: dormant pellets, crack, activation, sealed.",
       "alt": "Four side-by-side magnified panels of a concrete slab. Panel 1: round clay pellets containing dots (spores) sit inside intact concrete. Panel 2: a jagged crack runs down through the slab and splits a pellet; water droplets enter from the top. Panel 3: small rod-shaped bacteria swim in the wet crack near the broken pellet. Panel 4: the crack is filled with a pale limestone deposit and water beads on the surface instead of entering. A note reads 'cracks up to about 0.8 mm sealed in laboratory tests'.",
       "src": "crack-steps.svg"
+    },
+    {
+      "id": "slab-section",
+      "kind": "labelled",
+      "title": "Section through a road slab",
+      "caption": "Where the healing pellets sit and what one contains. Magnified and not to scale.",
+      "alt": "A cross-section of a concrete road slab resting on a hatched sub-base, with a note that water in the sub-base is what makes potholes. Small round clay healing pellets are scattered through the concrete. A hairline crack runs down near the right edge; its top section is already filled with a limestone plug. Guide lines lead from one pellet to a large magnified circle showing the pellet's contents: dots for Bacillus spores and squares for calcium lactate.",
+      "src": "slab-section.svg"
     }
   ],
   "claims": [
