@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="gcd gcd-pattern" role="img" aria-labelledby="sand-battery-tandoor-pattern-t sand-battery-tandoor-pattern-d" data-card="sand-battery-tandoor">
+<title id="sand-battery-tandoor-pattern-t">Sand grains and suns pattern</title>
+<desc id="sand-battery-tandoor-pattern-d">Repeating tile of scattered sand grains, a small sun and a little round roti.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<circle class="ln sun" cx="16" cy="16" r="5"/><path class="th sun" d="M16 6v-3M16 26v3M6 16H3M26 16h3"/>
+<circle class="ln acc" cx="46" cy="44" r="9"/><circle class="fs" cx="43" cy="41" r="1"/><circle class="fs" cx="49" cy="46" r="1"/><circle class="fs" cx="45" cy="48" r="0.8"/>
+<circle class="fs" cx="8" cy="40" r="0.9"/><circle class="fs" cx="14" cy="46" r="0.9"/><circle class="fs" cx="22" cy="52" r="0.9"/><circle class="fs" cx="30" cy="38" r="0.9"/><circle class="fs" cx="36" cy="24" r="0.9"/><circle class="fs" cx="50" cy="10" r="0.9"/><circle class="fs" cx="56" cy="22" r="0.9"/><circle class="fs" cx="26" cy="8" r="0.9"/><circle class="fs" cx="6" cy="58" r="0.9"/><circle class="fs" cx="58" cy="58" r="0.9"/>
+</svg>

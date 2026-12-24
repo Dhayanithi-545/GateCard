@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "ice-stupa-swarm",
+  "title": "The Ice Stupa Swarm",
+  "tagline": "A whole Himalayan valley of artificial glaciers, each fountain timed by weather sensors, freezing winter streams into towers of spring water.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["wild-engineering", "climate-inventions"],
+  "tags": ["ice stupa", "artificial glacier", "Ladakh", "irrigation", "climate adaptation", "automation"],
+  "problem": "In cold desert valleys such as Ladakh, farmers need water in April and May to sow, but the glacier melt that feeds their streams arrives later, in summer. In winter, streams keep flowing, unused, out of the valley. As glaciers shrink, the spring gap grows.\n\nIce stupas, cone-shaped artificial glaciers made by spraying winter stream water into freezing air, already bridge part of that gap. But they waste most of the water sprayed, depend on someone opening and closing valves at the right hours, and are built one village at a time.",
+  "users": ["Farming villages in cold, dry mountain valleys", "Water-user associations and local governments", "Climate-adaptation researchers"],
+  "principle": "Water piped by gravity from a stream higher up the valley reaches a vertical pipe at the stupa site with enough pressure to spray upwards. In freezing night air the spray freezes in layers, building a cone of ice. A cone exposes little surface to the sun for its volume, so it melts slowly into spring, just when fields need water.\n\nThe Swarm is a valley-scale version. Dozens of stupas sit at different heights and aspects, each with a small solar-powered controller that reads temperature, humidity, wind and sunshine and opens its fountain only when the water will freeze rather than run off. Researchers have shown that such automated fountain scheduling can make similar volumes of ice with about a tenth of the water a manually run fountain used. Melt from all of them feeds the same canals, staggered by altitude so that water arrives over weeks rather than all at once.\n\nIt is wild engineering not because any part is exotic, but because it treats a whole valley as one seasonal water battery.",
+  "components": [
+    { "name": "Upstream intake", "material": "Stone and concrete diversion with a silt trap", "role": "Takes winter stream water high up the valley" },
+    { "name": "Gravity pipeline", "material": "Buried HDPE pipe, insulated against freezing", "role": "Delivers water under pressure without pumps" },
+    { "name": "Fountain riser", "material": "Steel pipe with an adjustable spray nozzle", "role": "Sprays water into the cold air to freeze in layers" },
+    { "name": "Weather controller", "material": "Solar-powered logger with temperature, humidity, wind and radiation sensors and a motorised valve", "role": "Runs the fountain only when conditions favour freezing" },
+    { "name": "Ice cone", "material": "Ice, tens of metres around", "role": "Stores water through winter and releases it slowly in spring" },
+    { "name": "Melt canal", "material": "Existing village channels (kuhls)", "role": "Carries spring meltwater to fields" }
+  ],
+  "steps": [
+    { "title": "December: divert", "text": "Winter stream water is diverted into the buried pipeline high in the valley." },
+    { "title": "Cold nights: spray", "text": "Controllers open the fountains only when air is cold and dry enough for the spray to freeze." },
+    { "title": "February: grow", "text": "Layer by layer the cones grow; warm or windy spells pause the fountains automatically." },
+    { "title": "April and May: melt", "text": "Cones at lower sites melt first, higher ones later, feeding the canals through sowing season." }
+  ],
+  "diagrams": [
+    {
+      "id": "swarm-valley",
+      "kind": "labelled",
+      "title": "A valley as a water battery",
+      "caption": "One stupa in section, with its pipeline, controller and canal. Not to scale.",
+      "alt": "A side section of a mountain valley. High on the left, a stream intake feeds a buried pipeline running downhill. At the bottom, a vertical riser sprays water that falls onto a tall ice cone. A small box on a pole with a solar panel and sensor vanes controls the valve. Below the cone, a canal leads to terraced fields. Labels name the upstream intake, gravity pipeline, fountain riser, weather controller, ice cone and melt canal.",
+      "src": "swarm-valley.svg"
+    },
+    {
+      "id": "swarm-year",
+      "kind": "steps",
+      "title": "The stupa year",
+      "caption": "Ice volume through the season, from first spray to last melt. Illustrative curve.",
+      "alt": "A timeline from November to June with an illustrative curve of ice volume rising from December through February and falling through April and May. Numbered markers: 1 divert in December, 2 spray on cold nights, 3 grow by February, 4 melt in April and May, with small icons for a moon, a growing cone and sprouting seedlings.",
+      "src": "swarm-year.svg"
+    }
+  ],
+  "claims": [
+    { "id": "prototype", "text": "In October 2013 in Leh, Ladakh, Sonam Wangchuk built a 6 m prototype ice stupa by freezing about 150,000 litres; water was piped from upstream by gravity, without electricity or machinery, and it did not fully melt until 18 May 2014.", "status": "referenced", "confidence": "high", "refs": ["wiki-icestupa"] },
+    { "id": "spread", "text": "Over a dozen ice stupas have since been built in the region, providing over 25 million litres of water; builds grew from 12 in 2019 to around 25 in 2020.", "status": "referenced", "confidence": "medium", "refs": ["wiki-icestupa"] },
+    { "id": "losses", "text": "A surface energy balance study found that water losses for the artificial ice reservoirs studied were more than three-quarters of total fountain discharge, and that drier, colder, cloud-free locations produce longer-lasting ice reservoirs.", "status": "referenced", "confidence": "high", "refs": ["balasubramanian-2022"] },
+    { "id": "scheduling", "text": "An automated fountain scheduled from real-time weather data produced similar ice volume to a manually run fountain while consuming one-tenth of the water.", "status": "referenced", "confidence": "high", "refs": ["balasubramanian-2023"] },
+    { "id": "valley-coord", "text": "Staggering many stupas by altitude and aspect would spread meltwater over more weeks of the sowing season; this has not been tested as a coordinated network.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "water-rights", "text": "Diverting winter water at valley scale raises questions of who owns it and who benefits, which local institutions would need to settle.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-icestupa", "title": "Ice stupa", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ice_stupa", "accessed": "2026-12-24" },
+    { "id": "balasubramanian-2022", "title": "Influence of Meteorological Conditions on Artificial Ice Reservoir (Icestupa) Evolution", "publisher": "Frontiers in Earth Science", "year": 2022, "url": "https://doi.org/10.3389/feart.2021.771342", "accessed": "2026-12-24" },
+    { "id": "balasubramanian-2023", "title": "Fountain scheduling strategies for improving water-use efficiency of artificial ice reservoirs (Ice stupas)", "publisher": "Cold Regions Science and Technology", "year": 2023, "url": "https://doi.org/10.1016/j.coldregions.2022.103706", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Gravity-fed spray freezing into slow-melting cones is demonstrated in Ladakh.", "claimIds": ["prototype"] },
+    "materials": { "state": "open", "reason": "Pipe, nozzles, valves and weather sensors are ordinary.", "claimIds": ["scheduling"] },
+    "energy": { "state": "open", "reason": "Gravity supplies the pressure and winter air does the freezing; controllers need only small solar panels.", "claimIds": ["prototype", "scheduling"] },
+    "safety": { "state": "ajar", "reason": "Large ice towers can crack and collapse in spring; sites need exclusion zones and monitoring.", "claimIds": ["valley-coord"] },
+    "cost": { "state": "ajar", "reason": "Single stupas are affordable; a coordinated valley network has not been costed.", "claimIds": ["spread", "valley-coord"] },
+    "ethics": { "state": "ajar", "reason": "Valley-scale diversion needs fair, local agreement on water rights.", "claimIds": ["water-rights"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "high",
+  "limitations": [
+    "Works only where winter nights are reliably well below freezing and air is dry.",
+    "Even with automation, some sprayed water is lost to runoff, wind and sublimation.",
+    "Warming winters may shorten the freezing season the whole idea depends on."
+  ],
+  "trl": [
+    { "component": "Gravity-fed ice stupa", "level": 8, "note": "Built and used by communities in Ladakh for a decade.", "claimIds": ["prototype", "spread"] },
+    { "component": "Weather-scheduled fountain", "level": 6, "note": "Field-tested against a manual fountain.", "claimIds": ["scheduling"] },
+    { "component": "Coordinated valley swarm", "level": 2, "note": "Editorial concept.", "claimIds": ["valley-coord"] }
+  ],
+  "energyBudget": {
+    "title": "Water budget for a valley",
+    "question": "How many hectares can a swarm irrigate in spring, and how much water does automation save?",
+    "inputs": [
+      { "key": "n", "label": "Number of stupas", "unit": "", "value": 40, "min": 1, "max": 200, "step": 1, "assumption": "A large valley-scale swarm." },
+      { "key": "ice_m3", "label": "Water stored per stupa", "unit": "m³", "value": 150, "min": 50, "max": 5000, "step": 50, "claimId": "prototype" },
+      { "key": "use", "label": "Share of melt reaching fields when needed", "unit": "", "value": 0.6, "min": 0.2, "max": 1, "step": 0.05, "assumption": "Some melt arrives too early, too late or seeps away." },
+      { "key": "depth_mm", "label": "Spring irrigation depth needed", "unit": "mm", "value": 50, "min": 10, "max": 200, "step": 10, "assumption": "Water for sowing and early growth; varies by crop and soil." },
+      { "key": "loss_manual", "label": "Share of spray lost, manual fountain", "unit": "", "value": 0.75, "claimId": "losses" },
+      { "key": "auto_factor", "label": "Water used by automated fountain vs manual", "unit": "×", "value": 0.1, "claimId": "scheduling" }
+    ],
+    "outputs": [
+      { "key": "ha", "label": "Hectares irrigated in spring", "unit": "ha", "expr": "n * ice_m3 * use / (depth_mm * 10)", "digits": 2 },
+      { "key": "spray_manual", "label": "Water sprayed, manual fountains", "unit": "m³", "expr": "n * ice_m3 / (1 - loss_manual)" },
+      { "key": "spray_auto", "label": "Water sprayed, automated fountains", "unit": "m³", "expr": "spray_manual * auto_factor" }
+    ],
+    "conclusion": "Forty prototype-sized stupas could carry about seven hectares through spring sowing; bigger stupas scale it up. Automation could cut the water sprayed from about 24,000 m³ to about 2,400 m³, leaving more winter flow in the stream."
+  },
+  "art": {
+    "palette": { "bg": "#eaf2f7", "ink": "#102a3c", "accent": "#4aa3c8", "accent2": "#c98b3a" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "ice",
+    "layout": "timeline"
+  },
+  "relatives": [
+    { "title": "Ice stupa", "url": "https://en.wikipedia.org/wiki/Ice_stupa", "note": "The real, village-built artificial glaciers of Ladakh.", "kind": "project" },
+    { "title": "Balasubramanian et al. (2023), fountain scheduling", "url": "https://doi.org/10.1016/j.coldregions.2022.103706", "note": "Automated fountains: similar ice for a tenth of the water.", "kind": "paper" },
+    { "title": "Balasubramanian et al. (2022), meteorology and icestupas", "url": "https://doi.org/10.3389/feart.2021.771342", "note": "Why dry, cold, clear sites make better ice.", "kind": "paper" }
+  ],
+  "smallestExperiment": "On a freezing night, spray a garden hose through a fine nozzle onto a stake for a few hours, with and without a simple thermostat that shuts the tap above −5 °C. Measure the ice mass and the water used in each case.",
+  "concepts": ["ice stupa artificial glacier", "artificial ice reservoir irrigation"],
+  "wikipedia": ["Ice_stupa", "Artificial_glacier"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

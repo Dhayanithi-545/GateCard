@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" class="gcd" role="img" aria-labelledby="ice-stupa-swarm-swarm-year-t ice-stupa-swarm-swarm-year-d" data-card="ice-stupa-swarm">
+<title id="ice-stupa-swarm-swarm-year-t">Ice Stupa Swarm: the stupa year</title>
+<desc id="ice-stupa-swarm-swarm-year-d">Timeline from November to June with an illustrative curve of ice volume rising from December through February and falling through April and May. Numbered markers: 1 divert in December, 2 spray on cold nights, 3 grow by February, 4 melt in April and May, with icons for a moon, a growing cone and seedlings.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="444"/>
+<text class="hd" x="30" y="44">THE STUPA YEAR</text><text class="sm mt" x="30" y="62">ice volume, illustrative</text>
+<path class="hv" d="M60 360H760"/>
+<path class="th" d="M80 352v16"/><text class="lb" x="66" y="388">NOV</text><path class="th" d="M175 352v16"/><text class="lb" x="161" y="388">DEC</text><path class="th" d="M270 352v16"/><text class="lb" x="256" y="388">JAN</text><path class="th" d="M365 352v16"/><text class="lb" x="351" y="388">FEB</text><path class="th" d="M460 352v16"/><text class="lb" x="446" y="388">MAR</text><path class="th" d="M555 352v16"/><text class="lb" x="541" y="388">APR</text><path class="th" d="M650 352v16"/><text class="lb" x="636" y="388">MAY</text><path class="th" d="M745 352v16"/><text class="lb" x="731" y="388">JUN</text>
+<path class="ln acc" d="M80 360Q140 360 175 350Q260 260 365 130Q420 100 460 110Q520 130 555 200Q620 320 680 356L760 360"/>
+<path class="fa" d="M175 360Q260 260 365 130Q420 100 460 110Q520 130 555 200Q620 320 680 360z" fill-opacity=".2"/>
+<g id="ice-stupa-swarm-s1" class="step" data-step="1"><circle class="hv fa" cx="175" cy="300" r="13"/><text class="bn" x="175" y="300">1</text><text class="lb" x="120" y="420">DIVERT</text></g>
+<g id="ice-stupa-swarm-s2" class="step" data-step="2"><circle class="hv fa" cx="270" cy="230" r="13"/><text class="bn" x="270" y="230">2</text><path class="ln" d="M250 160a12 12 0 1 0 9 20a10 10 0 1 1-9-20z"/><text class="lb" x="230" y="420">SPRAY ON COLD NIGHTS</text></g>
+<g id="ice-stupa-swarm-s3" class="step" data-step="3"><circle class="hv fa" cx="380" cy="160" r="13"/><text class="bn" x="380" y="160">3</text><path class="ln wat" d="M400 100l14-30l14 30z"/><text class="lb" x="400" y="420">GROW</text></g>
+<g id="ice-stupa-swarm-s4" class="step" data-step="4"><circle class="hv fsun" cx="600" cy="270" r="13"/><text class="bn" x="600" y="270">4</text><path class="ln acc" d="M640 220v-16M640 210q-10-10-14 0M640 206q10-10 14 0"/><text class="lb" x="560" y="420">MELT FOR SOWING</text></g>
+</svg>

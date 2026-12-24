@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" class="gcd" role="img" aria-labelledby="sand-battery-tandoor-tandoor-day-t sand-battery-tandoor-tandoor-day-d" data-card="sand-battery-tandoor">
+<title id="sand-battery-tandoor-tandoor-day-t">Sand-Battery Tandoor: a day in the life of the sand</title>
+<desc id="sand-battery-tandoor-tandoor-day-d">Line graph of sand temperature over 24 hours. From 9 am it climbs steeply under a sun icon, peaking mid-afternoon at several hundred degrees, drifts down until 7 pm, then falls faster during evening baking marked by a roti icon, ending around midnight. Numbered markers 1 to 4: charge, hold, bake, cool. Illustrative curve.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="444"/>
+<text class="hd" x="30" y="44">A DAY IN THE LIFE OF THE SAND</text><text class="sm mt" x="30" y="62">illustrative curve, not measured data</text>
+<path class="hv" d="M80 360H740M80 360V80"/><text class="sm mt" x="20" y="90">hot</text><text class="sm mt" x="20" y="356">cool</text>
+<path class="th" d="M80.0 360v8"/><text class="sm" x="70.0" y="386">00</text><path class="th" d="M162.5 360v8"/><text class="sm" x="152.5" y="386">03</text><path class="th" d="M245.0 360v8"/><text class="sm" x="235.0" y="386">06</text><path class="th" d="M327.5 360v8"/><text class="sm" x="317.5" y="386">09</text><path class="th" d="M410.0 360v8"/><text class="sm" x="400.0" y="386">12</text><path class="th" d="M492.5 360v8"/><text class="sm" x="482.5" y="386">15</text><path class="th" d="M575.0 360v8"/><text class="sm" x="565.0" y="386">18</text><path class="th" d="M657.5 360v8"/><text class="sm" x="647.5" y="386">21</text><path class="th" d="M740.0 360v8"/><text class="sm" x="730.0" y="386">24</text>
+<text class="sm mt" x="680" y="404">hour of day</text>
+<path class="ln acc" d="M80 300L327 300Q380 250 420 120Q440 100 460 104L602 120Q640 140 700 270L740 290"/>
+<circle class="ln sun" cx="350" cy="110" r="14"/><path class="th sun" d="M350 88v-6M372 110h6M328 110h-6"/>
+<circle class="ln" cx="660" cy="180" r="16"/><circle class="fs" cx="655" cy="176" r="1.2"/><circle class="fs" cx="665" cy="184" r="1.2"/>
+<g id="sand-battery-tandoor-s1" class="step" data-step="1"><circle class="hv fa" cx="380" cy="230" r="13"/><text class="bn" x="380" y="230">1</text><text class="lb" x="360" y="262">CHARGE</text></g><g id="sand-battery-tandoor-s2" class="step" data-step="2"><circle class="hv fa" cx="530" cy="90" r="13"/><text class="bn" x="530" y="90">2</text><text class="lb" x="510" y="122">HOLD</text></g><g id="sand-battery-tandoor-s3" class="step" data-step="3"><circle class="hv fa" cx="640" cy="240" r="13"/><text class="bn" x="640" y="240">3</text><text class="lb" x="620" y="272">BAKE</text></g><g id="sand-battery-tandoor-s4" class="step" data-step="4"><circle class="hv fa" cx="730" cy="320" r="13"/><text class="bn" x="730" y="320">4</text><text class="lb" x="710" y="352">COOL</text></g>
+</svg>

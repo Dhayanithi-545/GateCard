@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="sand-battery-tandoor-hero-t sand-battery-tandoor-hero-d" data-card="sand-battery-tandoor">
+<title id="sand-battery-tandoor-hero-t">Sand-Battery Tandoor: sunshine baked into midnight rotis</title>
+<desc id="sand-battery-tandoor-hero-d">A split scene. On the left, a blazing noon sun beams down on solar panels on a dhaba roof, with a cable leading to a fat round silo full of glowing sand grains wearing a cosy insulating jacket. On the right, under a crescent moon and stars, the same silo has a clay tandoor on top and a cook slaps a naan onto its glowing wall. A happy roti pops out with a face, and there is no smoke anywhere.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="dsh" d="M400 20V480"/>
+<g id="sand-battery-tandoor-hero-sun"><circle class="ln sun" cx="90" cy="80" r="30"/><path class="ln sun" d="M130 80L146 80"/><path class="ln sun" d="M118 108L130 120"/><path class="ln sun" d="M90 120L90 136"/><path class="ln sun" d="M62 108L50 120"/><path class="ln sun" d="M50 80L34 80"/><path class="ln sun" d="M62 52L50 40"/><path class="ln sun" d="M90 40L90 24"/><path class="ln sun" d="M118 52L130 40"/></g>
+<path class="ln sun" d="M130 110l40 40M150 96l50 40"/>
+<g id="sand-battery-tandoor-hero-panels"><path class="hv" d="M160 190l30-40h160l-30 40z"/><path class="th" d="M213 150l-30 40M246 150l-30 40M280 150l-30 40M313 150l-30 40M175 170h160"/><path class="ln" d="M200 190v20M310 190v20"/></g>
+<path class="ln acc" d="M260 210v60h-40v40"/>
+<g id="sand-battery-tandoor-hero-silo-day"><rect class="hv fh" x="140" y="310" width="160" height="150" rx="30"/><circle class="fsun" cx="170" cy="350" r="2"/><circle class="fsun" cx="200" cy="380" r="2"/><circle class="fsun" cx="230" cy="340" r="2"/><circle class="fsun" cx="260" cy="370" r="2"/><circle class="fsun" cx="180" cy="410" r="2"/><circle class="fsun" cx="240" cy="420" r="2"/><circle class="fsun" cx="270" cy="400" r="2"/><circle class="fsun" cx="210" cy="440" r="2"/><circle class="fsun" cx="160" cy="390" r="2"/><path class="th mut" d="M150 330q70 10 140 0M150 440q70 10 140 0"/></g>
+<text class="lb" x="40" y="470">NOON: CHARGE</text>
+<g id="sand-battery-tandoor-hero-moon"><path class="ln" d="M720 60a30 30 0 1 0 20 50a24 24 0 1 1-20-50z"/><path class="th" d="M600 70l4 4l-4 4l-4-4zM660 120l3 3l-3 3l-3-3zM520 90l3 3l-3 3l-3-3z"/></g>
+<g id="sand-battery-tandoor-hero-silo-night"><rect class="hv fh" x="500" y="330" width="160" height="130" rx="30"/><path class="hv fa" d="M530 330q-10-80 50-90q60 10 50 90z"/><path class="ln sun" d="M560 300q-6-10 0-20M600 300q-6-10 0-20"/></g>
+<g id="sand-battery-tandoor-hero-roti"><circle class="hv fbg" cx="720" cy="260" r="34"/><circle class="fs" cx="710" cy="252" r="3"/><circle class="fs" cx="730" cy="252" r="3"/><path class="ln" d="M708 270q12 10 24 0"/><path class="th mut" d="M700 240l4 2M736 280l4 2M716 284l2 3"/><path class="ln" d="M660 300l30-20"/></g>
+<path class="hv" d="M440 460v-80q0-20 20-20h20M470 340l30 -14"/><circle class="hv" cx="460" cy="330" r="16"/>
+<text class="lb" x="420" y="470">MIDNIGHT: BAKE, NO SMOKE</text>
+<text class="xl" x="430" y="60">BAKED BY</text><text class="xl" x="430" y="88">YESTERDAY'S SUN</text>
+</svg>

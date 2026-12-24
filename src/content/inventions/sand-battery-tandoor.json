@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "sand-battery-tandoor",
+  "title": "The Sand-Battery Tandoor",
+  "tagline": "A dhaba oven that eats noon sunshine, stores it in a tonne of glowing sand, and bakes rotis at midnight without a lump of charcoal.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["climate-inventions", "ideas-worth-prototyping"],
+  "tags": ["thermal storage", "sand battery", "solar", "tandoor", "cooking", "India"],
+  "problem": "Highway dhabas and city eateries run tandoors for hours every evening, mostly on charcoal or wood. The smoke fills kitchens and streets; the fuel is a daily cost; and the busiest baking happens after sunset, exactly when solar panels stop producing.\n\nBatteries big enough to run an electric tandoor all evening are expensive. But a tandoor does not want electricity. It wants heat. And heat is cheap to store.",
+  "users": ["Dhabas and restaurants with tandoors and flat roofs", "Community kitchens and langars", "Bakeries in places with strong sun"],
+  "principle": "A sand battery stores energy as heat in a mass of sand inside an insulated steel silo. In Finland, a commercial sand battery holds sand at about 500 to 600 °C and feeds a town's district heating, and can keep its heat for months.\n\nThe Sand-Battery Tandoor shrinks that idea to kitchen size. During the day, rooftop solar panels drive resistive heating elements buried in a tonne or so of sand inside an insulated drum, pushing it to several hundred degrees. In the evening, a small fan blows air through pipes in the hot sand and into the base of a clay tandoor, or the tandoor sits directly on the silo with its floor heated from below, aiming for the roughly 480 °C a charcoal tandoor reaches.\n\nNo smoke, no charcoal, no lithium. The trade-offs are honest: it needs a lot of roof, it is hot and heavy, and it will not give the smoky char some dishes rely on.",
+  "components": [
+    { "name": "Solar array", "material": "Rooftop photovoltaic panels", "role": "Supplies daytime electricity for charging" },
+    { "name": "Heating elements", "material": "Nichrome or Kanthal resistance elements in steel sheaths", "role": "Turn solar electricity into heat inside the sand" },
+    { "name": "Sand silo", "material": "Steel drum holding about a tonne of dry sand", "role": "Stores the heat at several hundred degrees" },
+    { "name": "Insulation jacket", "material": "Thick rock wool or ceramic fibre with a steel skin", "role": "Keeps heat in until evening and the outside touch-safe" },
+    { "name": "Hot-air loop", "material": "Steel pipes through the sand, small fan and damper", "role": "Carries heat to the tandoor on demand" },
+    { "name": "Clay tandoor", "material": "Traditional clay oven set into the silo top", "role": "Bakes naan and roti on its hot walls" }
+  ],
+  "steps": [
+    { "title": "Charge at noon", "text": "Solar panels power the heating elements; the sand climbs towards several hundred degrees." },
+    { "title": "Hold", "text": "The insulated silo keeps the heat through the afternoon with modest losses." },
+    { "title": "Bake at night", "text": "Open the damper and start the fan: hot air from the sand heats the tandoor walls and floor." },
+    { "title": "Cool and repeat", "text": "By closing time the sand has cooled a few hundred degrees, ready to recharge tomorrow." }
+  ],
+  "diagrams": [
+    {
+      "id": "tandoor-exploded",
+      "kind": "exploded",
+      "title": "The tandoor, exploded",
+      "caption": "From the clay oven on top to the elements in the sand. Not to scale.",
+      "alt": "An exploded vertical stack. At the top, a clay tandoor pot with a naan on its wall. Below it, the steel lid with an air inlet and a damper. Then the hot-air pipe coil. Then the sand silo filled with dotted sand and vertical heating elements. Then the thick insulation jacket drawn as a separate sleeve. To the side, a solar panel array with a cable running to the elements. Labels name each part.",
+      "src": "tandoor-exploded.svg"
+    },
+    {
+      "id": "tandoor-day",
+      "kind": "steps",
+      "title": "A day in the life of the sand",
+      "caption": "Sand temperature over a day: charged by noon sun, held in the afternoon, drawn down by evening baking. Illustrative curve.",
+      "alt": "A line graph of sand temperature over 24 hours. From 9 am the line rises steeply while a sun icon shines, peaking in mid-afternoon at several hundred degrees. It drifts down slightly until 7 pm, then falls faster during the evening baking marked with a roti icon, ending around midnight. Numbered markers 1 to 4 label charge, hold, bake and cool.",
+      "src": "tandoor-day.svg"
+    }
+  ],
+  "claims": [
+    { "id": "pne", "text": "A commercial sand battery in Kankaanpää, Finland, stores heat in sand at 500 to 600 °C in a 4 m by 7 m steel container, with 100 kW of heating power and 8 MWh of capacity, and can hold heat for several months.", "status": "referenced", "confidence": "high", "refs": ["pv-mag-2022"] },
+    { "id": "tandoor-temp", "text": "Temperatures in a tandoor can reach about 480 °C; traditional tandoors burn charcoal or wood, while gas and electric tandoors are more common for home use.", "status": "referenced", "confidence": "medium", "refs": ["wiki-tandoor"] },
+    { "id": "hap", "text": "Around 2.1 billion people cook with open fires or inefficient stoves, and household air pollution was linked to an estimated 2.9 million deaths in 2021.", "status": "referenced", "confidence": "high", "refs": ["who-hap"] },
+    { "id": "sand-cp", "text": "Dry sand stores roughly 0.8 kJ per kilogram per degree, so a tonne cooled by 300 °C releases on the order of 65 kWh of heat.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "roof-need", "text": "Recharging that much heat every day needs on the order of ten kilowatts of solar panels in sunny Indian conditions, more roof than many small dhabas have.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "small-loss", "text": "A kitchen-sized silo loses heat faster for its size than a large one; how much a one-tonne unit loses from noon to evening must be measured.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "pv-mag-2022", "title": "Sand-based system for seasonal storage comes online in Finland", "publisher": "pv magazine", "year": 2022, "url": "https://www.pv-magazine.com/2022/07/07/sand-based-system-for-seasonal-storage-comes-online-in-finland/", "accessed": "2026-12-24" },
+    { "id": "wiki-tandoor", "title": "Tandoor", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Tandoor", "accessed": "2026-12-24" },
+    { "id": "who-hap", "title": "Household air pollution (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Storing heat in hot sand and releasing it later is proven at district-heating scale.", "claimIds": ["pne"] },
+    "materials": { "state": "open", "reason": "Sand, steel, resistance elements and ceramic insulation are all ordinary.", "claimIds": ["pne"] },
+    "energy": { "state": "ajar", "reason": "An evening of baking needs tens of kWh, meaning around ten kilowatts of panels.", "claimIds": ["sand-cp", "roof-need"] },
+    "safety": { "state": "ajar", "reason": "Hundreds of degrees inside a kitchen demands robust insulation, guards and thermal cut-outs.", "claimIds": ["small-loss", "tandoor-temp"] },
+    "cost": { "state": "ajar", "reason": "Panels plus silo versus years of charcoal has not been costed for a real dhaba.", "claimIds": ["roof-need"] },
+    "ethics": { "state": "open", "reason": "Removes smoke from kitchens and streets, where solid-fuel pollution kills millions a year.", "claimIds": ["hap"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Needs a large, unshaded roof; cloudy monsoon weeks need a backup fuel.",
+    "A one-tonne silo is heavy; floors and roofs must carry it.",
+    "Some cooks will miss the flavour of charcoal smoke."
+  ],
+  "trl": [
+    { "component": "Sand thermal battery", "level": 8, "note": "Commercial unit feeding district heating in Finland.", "claimIds": ["pne"] },
+    { "component": "Electric tandoor", "level": 9, "note": "Sold for home use.", "claimIds": ["tandoor-temp"] },
+    { "component": "Solar sand-battery tandoor", "level": 2, "note": "Editorial concept combining the two.", "claimIds": ["small-loss"] }
+  ],
+  "energyBudget": {
+    "title": "Heat budget for one evening",
+    "question": "Can a tonne of hot sand run a tandoor all evening, and how much solar does it take to recharge?",
+    "inputs": [
+      { "key": "sand_kg", "label": "Sand in the silo", "unit": "kg", "value": 1000, "min": 200, "max": 5000, "step": 100, "assumption": "A drum about a metre across." },
+      { "key": "cp", "label": "Specific heat of sand", "unit": "kJ/kg·K", "value": 0.8, "min": 0.7, "max": 1, "step": 0.05, "claimId": "sand-cp" },
+      { "key": "swing", "label": "Temperature swing used", "unit": "°C", "value": 300, "min": 100, "max": 500, "step": 25, "assumption": "From about 650 °C down to 350 °C, staying hot enough to feed the oven." },
+      { "key": "loss", "label": "Share lost before and during baking", "unit": "", "value": 0.3, "min": 0, "max": 0.7, "step": 0.05, "claimId": "small-loss" },
+      { "key": "tandoor_kw", "label": "Tandoor heat demand", "unit": "kW", "value": 6, "min": 2, "max": 15, "step": 0.5, "assumption": "A busy restaurant tandoor; to be measured." },
+      { "key": "sun_h", "label": "Peak-sun hours per day", "unit": "h", "value": 5, "min": 3, "max": 7, "step": 0.5, "claimId": "roof-need" }
+    ],
+    "outputs": [
+      { "key": "stored_kwh", "label": "Heat stored", "unit": "kWh", "expr": "sand_kg * cp * swing / 3600" },
+      { "key": "usable_kwh", "label": "Heat delivered to the oven", "unit": "kWh", "expr": "stored_kwh * (1 - loss)" },
+      { "key": "hours", "label": "Hours of baking", "unit": "h", "expr": "usable_kwh / tandoor_kw", "digits": 2 },
+      { "key": "pv_kw", "label": "Solar panels needed to recharge daily", "unit": "kWp", "expr": "stored_kwh / sun_h", "digits": 2 }
+    ],
+    "conclusion": "A tonne of sand swinging 300 °C holds about 67 kWh: enough for roughly an eight-hour evening at 6 kW, if losses stay near 30%. Recharging it daily needs about 13 kWp of panels, which is the real constraint."
+  },
+  "art": {
+    "palette": { "bg": "#fbeee0", "ink": "#2e1a10", "accent": "#e0632a", "accent2": "#e8b04a" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "sand",
+    "layout": "exploded"
+  },
+  "relatives": [
+    { "title": "Polar Night Energy sand battery, Kankaanpää", "url": "https://www.pv-magazine.com/2022/07/07/sand-based-system-for-seasonal-storage-comes-online-in-finland/", "note": "The full-size version, heating a Finnish town.", "kind": "project" },
+    { "title": "Tandoor", "url": "https://en.wikipedia.org/wiki/Tandoor", "note": "The clay oven, fired by charcoal, wood, gas or electricity.", "kind": "history" }
+  ],
+  "smallestExperiment": "Fill a steel bucket with 20 kg of dry sand, bury a 1 kW heating element in it, wrap it in rock wool and heat it to 300 °C. Log how fast it cools over six hours, then try baking a roti on a steel plate warmed by air drawn through a pipe in the sand.",
+  "concepts": ["sand thermal energy storage", "solar thermal cooking"],
+  "wikipedia": ["Thermal_energy_storage", "Tandoor"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

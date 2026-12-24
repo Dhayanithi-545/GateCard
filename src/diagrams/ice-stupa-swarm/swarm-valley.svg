@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="ice-stupa-swarm-swarm-valley-t ice-stupa-swarm-swarm-valley-d" data-card="ice-stupa-swarm">
+<title id="ice-stupa-swarm-swarm-valley-t">Ice Stupa Swarm: one stupa in its valley</title>
+<desc id="ice-stupa-swarm-swarm-valley-d">Side section of a valley. High on the left, a stream intake feeds a buried pipeline downhill. At the bottom, a vertical riser sprays water onto a tall ice cone. A pole with a solar panel and sensor vanes controls the valve. Below the cone, a canal leads to terraced fields. Labels name each part.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M8 468H792"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="300" y="487">ICE STUPA SWARM · VALLEY SECTION</text><text class="sm mt" x="660" y="487">NOT TO SCALE</text>
+<text class="hd" x="30" y="44">VALLEY SECTION</text>
+<path class="hv" d="M20 90Q200 120 320 300Q400 400 780 420"/>
+<g id="ice-stupa-swarm-intake" class="part" data-part="Upstream intake"><path class="ln wat" d="M40 70q30 10 60 6q30-4 60 10"/><rect class="ln fm" x="90" y="90" width="30" height="16"/><text class="lb" x="130" y="74">UPSTREAM INTAKE</text></g>
+<g id="ice-stupa-swarm-pipe" class="part" data-part="Gravity pipeline"><path class="ln acc dsh" d="M110 106Q220 150 300 290Q340 360 420 384"/><text class="lb" x="70" y="200">GRAVITY PIPELINE</text><text class="sm mt" x="70" y="216">buried, insulated</text><path class="th" d="M200 196L240 180"/></g>
+<g id="ice-stupa-swarm-riser" class="part" data-part="Fountain riser"><path class="hv" d="M420 384V170"/><path class="ln wat" d="M420 170q-30-30-60 0M420 170q30-30 60 0M420 170v-20"/><path class="th" d="M426 160L520 120H540"/><text class="lb" x="544" y="124">FOUNTAIN RISER</text></g>
+<g id="ice-stupa-swarm-cone" class="part" data-part="Ice cone"><path class="hv fwt" d="M330 402L420 190L510 404z"/><path class="th mut" d="M370 310h100M350 360h140M390 260h60"/><path class="th" d="M500 330L560 300H580"/><text class="lb" x="584" y="304">ICE CONE</text><text class="sm mt" x="584" y="320">slow to melt</text></g>
+<g id="ice-stupa-swarm-ctrl" class="part" data-part="Weather controller"><path class="ln" d="M560 410V220"/><path class="ln" d="M540 220l20-20h30l-20 20z"/><path class="ln" d="M560 250h20M576 244v12"/><rect class="ln fa" x="548" y="270" width="24" height="18"/><path class="th" d="M548 280L460 370"/><text class="lb" x="600" y="214">WEATHER CONTROLLER</text><text class="sm mt" x="600" y="230">opens valve when it will freeze</text></g>
+<g id="ice-stupa-swarm-canal" class="part" data-part="Melt canal"><path class="ln wat" d="M510 412Q600 420 700 410"/><path class="ln" d="M640 412v-10h40v-8h40v-8h50"/><text class="lb" x="600" y="452">MELT CANAL TO FIELDS</text></g>
+<text class="sm mt" x="40" y="250">winter stream water that would otherwise leave the valley</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="ice-stupa-swarm-hero-t ice-stupa-swarm-hero-d" data-card="ice-stupa-swarm">
+<title id="ice-stupa-swarm-hero-t">Ice Stupa Swarm: a valley of tall ice friends</title>
+<desc id="ice-stupa-swarm-hero-d">A moonlit Himalayan valley with jagged peaks. Down the slopes stands a family of ice cones of different sizes, each with a fountain spraying from its tip like a little hat feather, and each with small dot eyes and a calm smile. Tiny sensor poles with solar panels stand beside them like lanterns. A thin pipeline winds down from a stream at the top, and stars twinkle above.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<path class="hv" d="M8 220L120 90L200 180L300 60L420 200L520 110L640 210L720 120L792 180"/><path class="th" d="M120 90l20 30l-30 10M300 60l26 40l-40 6M520 110l18 30l-26 6"/>
+<path class="ln" d="M720 40a20 20 0 1 0 14 34a16 16 0 1 1-14-34z"/>
+<path class="th" d="M600 50l3 3l-3 3l-3-3zM460 40l3 3l-3 3l-3-3zM200 40l3 3l-3 3l-3-3zM80 60l3 3l-3 3l-3-3z"/>
+<path class="ln acc dsh" d="M300 120Q260 200 180 260Q120 320 140 380M260 210Q380 260 420 340M420 340Q560 300 620 360"/>
+<path class="hv" d="M8 460H792"/>
+<g id="ice-stupa-swarm-hero-cone0"><path class="hv fbg" d="M80 460L140 290L200 460z"/><path class="th wat" d="M140 290v-16M132 282q8-14 16 0"/><circle class="fs" cx="134" cy="366" r="2"/><circle class="fs" cx="146" cy="366" r="2"/><path class="ln" d="M134 384q6 5 12 0"/></g><g id="ice-stupa-swarm-hero-cone1"><path class="hv fbg" d="M256 460L300 340L344 460z"/><path class="th wat" d="M300 340v-16M292 332q8-14 16 0"/><circle class="fs" cx="294" cy="394" r="2"/><circle class="fs" cx="306" cy="394" r="2"/><path class="ln" d="M294 406q6 5 12 0"/></g><g id="ice-stupa-swarm-hero-cone2"><path class="hv fbg" d="M360 460L430 260L500 460z"/><path class="th wat" d="M430 260v-16M422 252q8-14 16 0"/><circle class="fs" cx="424" cy="350" r="2"/><circle class="fs" cx="436" cy="350" r="2"/><path class="ln" d="M424 370q6 5 12 0"/></g><g id="ice-stupa-swarm-hero-cone3"><path class="hv fbg" d="M550 460L600 320L650 460z"/><path class="th wat" d="M600 320v-16M592 312q8-14 16 0"/><circle class="fs" cx="594" cy="383" r="2"/><circle class="fs" cx="606" cy="383" r="2"/><path class="ln" d="M594 397q6 5 12 0"/></g><g id="ice-stupa-swarm-hero-cone4"><path class="hv fbg" d="M684 460L720 360L756 460z"/><path class="th wat" d="M720 360v-16M712 352q8-14 16 0"/><circle class="fs" cx="714" cy="405" r="2"/><circle class="fs" cx="726" cy="405" r="2"/><path class="ln" d="M714 415q6 5 12 0"/></g>
+<g><path class="ln" d="M215 460v-50"/><path class="th" d="M205 404l10-10h12l-10 10z"/></g><g><path class="ln" d="M365 460v-50"/><path class="th" d="M355 404l10-10h12l-10 10z"/></g><g><path class="ln" d="M520 460v-50"/><path class="th" d="M510 404l10-10h12l-10 10z"/></g><g><path class="ln" d="M670 460v-50"/><path class="th" d="M660 404l10-10h12l-10 10z"/></g>
+<text class="xl" x="40" y="490">A VALLEY THAT SAVES ITS WINTER</text>
+</svg>
