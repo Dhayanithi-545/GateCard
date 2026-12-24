@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="gravity-train-chord-section-t gravity-train-chord-section-d" data-card="gravity-train">
+<title id="gravity-train-chord-section-t">Gravity Train: a straight chord through the Earth</title>
+<desc id="gravity-train-chord-section-d">Cross-section of the Earth with crust, mantle, outer core and inner core. A straight tunnel joins two surface cities. Four carriage positions show release at rest, speeding up, fastest at the middle, and arrival at rest. A panel gives about 42 minutes for any chord in a uniform Earth, about 20 km depth for a 1,000 km chord, and the Kola borehole at 12.3 km.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+<g class="frame" aria-hidden="true"><rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M108 8v5"/><path class="th" d="M208 8v5"/><path class="th" d="M308 8v5"/><path class="th" d="M408 8v5"/><path class="th" d="M508 8v5"/><path class="th" d="M608 8v5"/><path class="th" d="M708 8v5"/><path class="th" d="M8 108h5M792 108h-5"/><path class="th" d="M8 208h5M792 208h-5"/><path class="th" d="M8 308h5M792 308h-5"/><path class="th" d="M8 408h5M792 408h-5"/><path class="th" d="M8 468H792M250 468V492M560 468V492M690 468V492"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="260" y="487">GRAVITY TRAIN · SECTION</text><text class="sm mt" x="570" y="487">NOT TO SCALE</text><text class="sm mt" x="700" y="487">SHEET 1/2</text></g>
+<text class="hd" x="30" y="44">SECTION THROUGH THE EARTH</text>
+<circle class="hv" cx="300" cy="255" r="190"/>
+<circle class="th" cx="300" cy="255" r="184"/>
+<circle class="ln ft" cx="300" cy="255" r="104"/>
+<circle class="ln fm" cx="300" cy="255" r="36"/>
+<text class="sm mt" x="300" y="412" text-anchor="middle">MANTLE</text>
+<text class="sm mt" x="300" y="318" text-anchor="middle">OUTER CORE</text>
+<text class="sm" x="300" y="302" text-anchor="middle">INNER CORE</text>
+<text class="sm mt" x="300" y="344" text-anchor="middle">5 400–5 700 K</text>
+<circle class="fs th" cx="153.7" cy="372.8" r="2.2"/><path class="th" d="M153.7 372.8L160 432H146"/><text class="lb" x="142" y="436" text-anchor="end">CRUST</text><text class="sm mt" x="142" y="451" text-anchor="end">thin skin, ~0–70 km</text>
+<g id="gravity-train-part-chord-tunnel" class="part" data-part="Chord tunnel"><path class="ln" d="M154.4515558073942 130.8703541595575H445.5484441926058M154.4515558073942 134.8703541595575H445.5484441926058"/><circle class="fs th" cx="360" cy="134.9" r="2.2"/><path class="th" d="M360 134.9L506 176H520"/><text class="lb" x="524" y="180">CHORD TUNNEL</text><text class="sm mt" x="524" y="195">straight, through hot</text><text class="sm mt" x="524" y="209">high-pressure rock</text></g>
+<path class="ln" d="M144.4515558073942 110.87035415955751v12h20v-12M435.5484441926058 110.87035415955751v12h20v-12"/><text class="lb" x="154.5" y="104.9" text-anchor="middle">CITY A</text><text class="lb" x="445.5" y="104.9" text-anchor="middle">CITY B</text>
+<path class="th" d="M300 95.9L300 65M302 69.6L300 65L298 69.6"/><path class="th" d="M300 95.9L300 126.9M298 122.3L300 126.9L302 122.3"/><text class="sm" x="306" y="91.9">max depth</text>
+<g class="step" data-step="1" aria-label="Step 1: Release"><g id="gravity-train-part-carriage" class="part" data-part="Carriage"><rect class="ln fm" x="161.5" y="127.9" width="22" height="10" rx="4"/></g><circle class="ln fp" cx="172.5" cy="154.9" r="10"/><text class="bn" x="172.5" y="155.4">1</text><text class="sm" x="148.5" y="178.9">v = 0</text></g>
+<g class="step" data-step="2" aria-label="Step 2: Fall"><g id="gravity-train-part-carriage-2" class="part" data-part="Carriage"><rect class="ln fm" x="214" y="127.9" width="22" height="10" rx="4"/></g><path class="ln acc" d="M237 132.9L262 132.9M255.6 135.7L262 132.9L255.6 130"/><path class="th mut" d="M225 137.8703541595575L247.5 174.50924791169024"/><text class="sm mt" x="238" y="182.9">g</text><circle class="ln fp" cx="214" cy="158.9" r="10"/><text class="bn" x="214" y="159.4">2</text></g>
+<g class="step" data-step="3" aria-label="Step 3: Coast"><g id="gravity-train-part-carriage-3" class="part" data-part="Carriage"><rect class="ln fm" x="334" y="127.9" width="22" height="10" rx="4"/></g><path class="ln acc" d="M357 132.9L384 132.9M377.6 135.7L384 132.9L377.6 130"/><circle class="ln fp" cx="345" cy="154.9" r="10"/><text class="bn" x="345" y="155.4">3</text><text class="sm ta" x="300" y="148.9" text-anchor="middle">v max</text></g>
+<g class="step" data-step="4" aria-label="Step 4: Arrive"><g id="gravity-train-part-carriage-4" class="part" data-part="Carriage"><rect class="ln fm" x="416.5" y="127.9" width="22" height="10" rx="4"/></g><circle class="ln fp" cx="427.5" cy="154.9" r="10"/><text class="bn" x="427.5" y="155.4">4</text><text class="sm" x="451.5" y="178.9" text-anchor="end">v = 0</text></g>
+<rect class="th" x="520" y="222" width="256" height="228"/>
+<text class="lb" x="532" y="244">THE NUMBERS</text>
+<text class="sm" x="532" y="264">Uniform Earth, no friction:</text><text class="sm" x="532" y="279">≈ 42 min for ANY chord</text><text class="sm" x="532" y="294">Real density, via centre:</text><text class="sm" x="532" y="309">≈ 38 min</text><text class="sm" x="532" y="324">1 000 km chord dips ≈ 20 km</text><text class="sm" x="532" y="339">Deepest hole ever drilled:</text><text class="sm" x="532" y="354">Kola, 12.3 km (1989)</text><text class="sm" x="532" y="369">Drilling stopped at ~180 °C</text>
+<text class="sm mt" x="532" y="444">Depth exaggerated for clarity.</text>
+<text class="sm" x="520" y="70">1 Release at rest</text><text class="sm" x="520" y="86">2 Fall, speeding up</text><text class="sm" x="520" y="102">3 Coast uphill past the middle</text><text class="sm" x="520" y="118">4 Arrive at rest</text>
+</svg>

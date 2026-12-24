@@ -32,6 +32,14 @@
       "caption": "Cross-section of the Earth with a straight tunnel between two cities. The carriage falls toward the midpoint, then coasts up.",
       "alt": "A cross-section of the Earth showing the crust, mantle, outer core and inner core. A straight tunnel cuts a shallow chord between two surface cities. Four numbered positions show the carriage released at city A, accelerating downhill, reaching top speed at the tunnel's deepest point, and coasting uphill to arrive at rest at city B. A label notes the tunnel's maximum depth below the surface and compares it with the deepest borehole ever drilled, about 12 km.",
       "src": "chord-section.svg"
+    },
+    {
+      "id": "tube-section",
+      "kind": "labelled",
+      "title": "Tube and carriage cross-section",
+      "caption": "What the tunnel would need inside to coast: vacuum, levitation and a small top-up motor. Not to scale; no such system exists at this length.",
+      "alt": "A circular cross-section of the tunnel. Outside, radial ticks mark deep rock around the bore, labelled chord tunnel. Inside it, a double ring is the evacuated liner with a port at the top leading to vacuum pumps; the space inside is marked approximately vacuum. A round pressurised carriage with small windows and seats floats above a U-shaped magnetic levitation guideway, with a small levitation gap between them. Short coil marks on both sides of the guideway are the linear-motor top-up drive.",
+      "src": "tube-section.svg"
     }
   ],
   "claims": [

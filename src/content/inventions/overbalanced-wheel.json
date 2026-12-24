@@ -33,6 +33,14 @@
       "caption": "Eight hinged weights at rest. Four flung-out weights descend on the right; five tucked-in weights rise on the left. Their turning effects balance.",
       "alt": "A wheel with eight hinged arms. On the right (descending) side three weights hang at the rim, far from the axle. On the left (rising) side five weights rest against the hub, close to the axle. Labels show that the right side has larger lever arms but fewer weights, and the left side has shorter lever arms but more weights, so the total torque on each side is equal and the wheel does not turn by itself. A generator and lamp are attached to the axle.",
       "src": "wheel-torques.svg"
+    },
+    {
+      "id": "wheel-cycle",
+      "kind": "steps",
+      "title": "Five steps to a standstill",
+      "caption": "What every overbalanced wheel actually does, in five panels.",
+      "alt": "Five numbered panels. 1, push: a curved arrow shows a hand spin, the only energy the wheel receives. 2, arms out: three weights swing out past the rim on the descending side. 3, arms in: five weights fold in toward the hub on the rising side. 4, balance: a level beam on a pivot holds five weights close to the pivot on one side and three weights farther out on the other, labelled three times long equals five times short. 5, it stops: wavy heat lines rise from the axle, a weight rests at the bottom, and the lamp is off.",
+      "src": "wheel-cycle.svg"
     }
   ],
   "claims": [
