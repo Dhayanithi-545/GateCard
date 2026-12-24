@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" class="gcd gcd-pattern" role="img" aria-labelledby="fog-shelter-pattern-t fog-shelter-pattern-d" data-card="fog-shelter">
+<title id="fog-shelter-pattern-t">Fog pattern</title>
+<desc id="fog-shelter-pattern-d">Repeating tile of drifting fog lines and small droplets.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<g class="pat" opacity=".55"><path class="th" d="M0 18q12 -6 24 0t24 0t24 0t24 0"/><path class="ln wat" d="M0 50q12 -6 24 0t24 0t24 0t24 0"/><path class="th" d="M0 82q12 -6 24 0t24 0t24 0t24 0"/><circle class="fwat" cx="-82" cy="-62" r="1.6"/><circle class="fwat" cx="-82" cy="34" r="1.6"/><circle class="fwat" cx="-82" cy="130" r="1.6"/><circle class="fwat" cx="14" cy="-62" r="1.6"/><circle class="fwat" cx="14" cy="34" r="1.6"/><circle class="fwat" cx="14" cy="130" r="1.6"/><circle class="fwat" cx="110" cy="-62" r="1.6"/><circle class="fwat" cx="110" cy="34" r="1.6"/><circle class="fwat" cx="110" cy="130" r="1.6"/><circle class="fwat" cx="-34" cy="-30" r="2.2"/><circle class="fwat" cx="-34" cy="66" r="2.2"/><circle class="fwat" cx="-34" cy="162" r="2.2"/><circle class="fwat" cx="62" cy="-30" r="2.2"/><circle class="fwat" cx="62" cy="66" r="2.2"/><circle class="fwat" cx="62" cy="162" r="2.2"/><circle class="fwat" cx="158" cy="-30" r="2.2"/><circle class="fwat" cx="158" cy="66" r="2.2"/><circle class="fwat" cx="158" cy="162" r="2.2"/><circle class="fwat" cx="-16" cy="6" r="1.2"/><circle class="fwat" cx="-16" cy="102" r="1.2"/><circle class="fwat" cx="80" cy="6" r="1.2"/><circle class="fwat" cx="80" cy="102" r="1.2"/><circle class="fwat" cx="176" cy="6" r="1.2"/><circle class="fwat" cx="176" cy="102" r="1.2"/></g>
+</svg>
