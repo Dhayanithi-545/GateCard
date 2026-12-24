@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "transporter-booth",
+  "title": "The Transporter Booth",
+  "tagline": "Step in here, step out there. Physics allows a sliver of it, and the sliver is photons.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["useful-impossibilities"],
+  "tags": ["teleportation", "quantum", "information", "science fiction"],
+  "problem": "Commuting wastes years of human life. Fiction's answer is a booth that scans you, sends the pattern, and rebuilds you elsewhere in an instant. Real labs do 'teleport' things. This exhibit separates what they teleport from what the booth would need.",
+  "users": ["Science-fiction readers and writers", "Physics students meeting quantum information", "Anyone who has heard 'scientists teleported something' and wondered what"],
+  "principle": "Quantum teleportation moves the **quantum state** of a particle, not the particle itself, from one place to another. It uses a shared entangled pair plus an ordinary message sent no faster than light. The original state is destroyed in the process; it is not copied, because the no-cloning theorem forbids exact copies of an unknown quantum state.\n\nA human booth would have to measure and transmit the state of around 10²⁸ atoms, rebuild them at the far end, and destroy the original. Each of those steps is a separate gate.",
+  "components": [
+    { "name": "Scanning chamber", "material": "No known technology", "role": "Would measure the complete state of every particle in the traveller" },
+    { "name": "Entanglement link", "material": "Entangled photon source, optical channel", "role": "Shared quantum resource between booths" },
+    { "name": "Classical channel", "material": "Fibre or radio", "role": "Carries the measurement results; limits speed to light speed or slower" },
+    { "name": "Assembly chamber", "material": "No known technology", "role": "Would rebuild the traveller atom by atom from raw matter" }
+  ],
+  "steps": [
+    { "title": "Share entanglement", "text": "The two booths share entangled particles in advance." },
+    { "title": "Measure and destroy", "text": "The departure booth measures the traveller together with its half of the entanglement. The original state is gone." },
+    { "title": "Send the results", "text": "The measurement outcomes travel by an ordinary signal, no faster than light." },
+    { "title": "Reconstruct", "text": "The arrival booth applies corrections to its entangled half and, in fiction, rebuilds the person." }
+  ],
+  "diagrams": [
+    {
+      "id": "booth-protocol",
+      "kind": "steps",
+      "title": "What is really sent",
+      "caption": "The teleportation protocol in four steps, with what exists today (photons) and what the booth would need (people).",
+      "alt": "Two booths labelled A and B are connected by two lines: a wavy line for a shared entangled pair, and a straight line for an ordinary classical signal limited to light speed. Four numbered steps run along the bottom: share entanglement, measure at A destroying the original, send the classical results, correct at B. A comparison strip shows a single photon state (demonstrated over 1,400 km) beside a human of about 7 times 10 to the 27 atoms (no known method).",
+      "src": "booth-protocol.svg"
+    }
+  ],
+  "claims": [
+    { "id": "bouwmeester", "text": "Quantum teleportation of a photon's polarisation state was demonstrated experimentally in 1997 by Bouwmeester, Pan, Mattle, Eibl, Weinfurter and Zeilinger, one of the first such demonstrations.", "status": "referenced", "confidence": "high", "refs": ["bouwmeester-1997"] },
+    { "id": "no-cloning", "text": "The no-cloning theorem (Wootters and Zurek, 1982) states that an arbitrary unknown quantum state cannot be copied exactly.", "status": "referenced", "confidence": "high", "refs": ["wootters-1982", "wiki-no-cloning"] },
+    { "id": "micius", "text": "In 2017, single-photon qubits were teleported from a ground observatory to the Micius satellite over distances of up to 1,400 km.", "status": "referenced", "confidence": "high", "refs": ["ren-2017"] },
+    { "id": "info-not-matter", "text": "Quantum teleportation transfers quantum information rather than matter, and because it needs classical communication it cannot send information faster than light.", "status": "referenced", "confidence": "high", "refs": ["wiki-qt"] },
+    { "id": "atoms", "text": "An average 70 kg adult contains roughly 7 × 10²⁷ atoms.", "status": "referenced", "confidence": "high", "refs": ["wiki-body-composition"] },
+    { "id": "no-scanner", "text": "No known method can measure the full quantum state of a macroscopic object such as a person.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "no-assembler", "text": "No known technology can assemble a living body atom by atom.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "identity", "text": "Because the original must be destroyed, the booth raises unresolved questions about death, identity and consent.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "bouwmeester-1997", "title": "Experimental quantum teleportation", "publisher": "Nature 390, 575–579", "year": 1997, "url": "https://doi.org/10.1038/37539", "accessed": "2026-12-24" },
+    { "id": "wootters-1982", "title": "A single quantum cannot be cloned", "publisher": "Nature 299, 802–803", "year": 1982, "url": "https://doi.org/10.1038/299802a0", "accessed": "2026-12-24" },
+    { "id": "wiki-no-cloning", "title": "No-cloning theorem", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/No-cloning_theorem", "accessed": "2026-12-24" },
+    { "id": "ren-2017", "title": "Ground-to-satellite quantum teleportation", "publisher": "Nature", "year": 2017, "url": "https://doi.org/10.1038/nature23675", "accessed": "2026-12-24" },
+    { "id": "wiki-qt", "title": "Quantum teleportation", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Quantum_teleportation", "accessed": "2026-12-24" },
+    { "id": "wiki-body-composition", "title": "Composition of the human body", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Composition_of_the_human_body", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "ajar", "reason": "State teleportation is real for photons; no law is known to forbid larger systems, but none has been done and the original is always destroyed.", "claimIds": ["bouwmeester", "micius", "no-cloning", "info-not-matter"] },
+    "materials": { "state": "closed", "reason": "There is no scanner for a whole body's quantum state and no atom-by-atom assembler.", "claimIds": ["no-scanner", "no-assembler", "atoms"] },
+    "energy": { "state": "unassessed", "reason": "Nobody can estimate the energy of a process with no known mechanism.", "claimIds": [] },
+    "safety": { "state": "closed", "reason": "The protocol destroys the original. Any error is fatal.", "claimIds": ["no-cloning", "identity"] },
+    "cost": { "state": "unassessed", "reason": "Not meaningful to estimate.", "claimIds": [] },
+    "ethics": { "state": "closed", "reason": "Is the person who steps out the person who stepped in?", "claimIds": ["identity"] }
+  },
+  "derivedClass": "speculative",
+  "complexity": "extreme",
+  "limitations": [
+    "Real teleportation moves states, not things, and never faster than light.",
+    "Photon-scale demonstrations do not scale in any known way to people.",
+    "The data volume alone dwarfs any communication link (see the budget)."
+  ],
+  "trl": [
+    { "component": "Teleporting single-photon states", "level": 5, "note": "Demonstrated in a relevant environment, ground to orbit.", "claimIds": ["micius"] },
+    { "component": "Teleporting a person", "level": 1, "note": "Listed at the floor only for contrast: no principle for scanning or assembling a person has been observed.", "claimIds": ["no-scanner"] }
+  ],
+  "energyBudget": {
+    "title": "The data budget",
+    "question": "Even with a wildly generous shortcut, how long would it take to send a person's description?",
+    "inputs": [
+      { "key": "atoms", "label": "Atoms in a 70 kg adult", "unit": "atoms", "value": 7e27, "claimId": "atoms" },
+      { "key": "bits", "label": "Bits to describe each atom", "unit": "bits", "value": 100, "min": 1, "max": 10000, "step": 1, "assumption": "A deliberately low guess: element, position and a little state." },
+      { "key": "rate", "label": "Link speed", "unit": "Gbit/s", "value": 100, "min": 1, "max": 1000000, "step": 1, "assumption": "A fast data-centre link." }
+    ],
+    "outputs": [
+      { "key": "total", "label": "Total data", "unit": "bits", "expr": "atoms * bits" },
+      { "key": "seconds", "label": "Transmission time", "unit": "s", "expr": "total / (rate * 1e9)" },
+      { "key": "years", "label": "Transmission time", "unit": "years", "expr": "seconds / 31557600" }
+    ],
+    "conclusion": "About 200 billion years at 100 Gbit/s: over ten times the age of the universe, for one commute, before anyone builds a scanner."
+  },
+  "relatives": [
+    { "title": "Bouwmeester et al. (1997)", "url": "https://doi.org/10.1038/37539", "note": "Among the first experimental quantum teleportations.", "kind": "paper" },
+    { "title": "Micius ground-to-satellite teleportation (2017)", "url": "https://doi.org/10.1038/nature23675", "note": "The long-distance record for photon states at the time.", "kind": "paper" }
+  ],
+  "smallestExperiment": "Play the protocol as a classroom game with two decks of cards and coins standing in for entangled pairs, so students feel why the classical message is essential and why the original must be 'destroyed'.",
+  "concepts": ["quantum teleportation", "no-cloning theorem"],
+  "wikipedia": ["Quantum_teleportation", "No-cloning_theorem"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

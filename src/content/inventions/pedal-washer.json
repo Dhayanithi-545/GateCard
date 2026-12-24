@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "pedal-washer",
+  "title": "The Spin Cycle",
+  "tagline": "A pedal-driven washing drum for homes with water but no reliable power.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["ideas-worth-prototyping", "everyday-life-redesigned"],
+  "tags": ["laundry", "human power", "off-grid", "low cost"],
+  "problem": "Hand-washing clothes takes hours a week and is hard on backs and hands. Electric machines need power that many homes lack or cannot afford. Most of a washing machine's energy goes into heating water, not turning the drum, so a cold-wash drum could plausibly run on legs.",
+  "users": ["Households without reliable electricity", "Off-grid cabins and campsites", "Community laundries in informal settlements"],
+  "principle": "A sealed drum with paddles sits on a bicycle-style frame. Pedalling turns the drum through a chain and gear ratio: slowly and reversing for washing, fast for spinning water out.\n\nIn electric washers, water heating dominates the energy bill; the mechanical part is the small remainder. That remainder is within what a person can pedal in ten minutes.",
+  "components": [
+    { "name": "Sealed drum with paddles", "material": "Food-grade HDPE", "role": "Holds clothes and water; paddles agitate the load" },
+    { "name": "Pedal frame and seat", "material": "Welded steel tube", "role": "Lets the user pedal in comfort" },
+    { "name": "Chain drive and two-speed gear", "material": "Bicycle chain, sprockets", "role": "Slow gear for washing, fast gear for spinning" },
+    { "name": "Drain valve and hose", "material": "Brass valve, PVC hose", "role": "Empties the dirty water" },
+    { "name": "Chain guard", "material": "Pressed steel", "role": "Keeps hands and clothing out of the drive" }
+  ],
+  "steps": [
+    { "title": "Load", "text": "Add clothes, cold water and detergent; seal the lid." },
+    { "title": "Wash", "text": "Pedal in the slow gear for about five minutes; paddles tumble the load." },
+    { "title": "Rinse", "text": "Drain, add clean water, pedal again." },
+    { "title": "Spin", "text": "Shift to the fast gear and spin water out so clothes dry quickly." }
+  ],
+  "diagrams": [
+    {
+      "id": "washer-labelled",
+      "kind": "labelled",
+      "title": "The drive train",
+      "caption": "Side view: pedals drive the drum through a two-speed chain. Labels show each part.",
+      "alt": "A side-view technical drawing of a pedal-powered washing machine. A seated rider pedals a crank. A chain runs from the crank sprocket to a two-speed gear on the axle of a round drum mounted at the front of a steel frame. The drum has internal paddles, a sealed lid and a drain valve with a hose at the bottom. A pressed-steel guard covers the chain. Callouts give a typical sustained human output of about 75 watts.",
+      "src": "washer-labelled.svg"
+    }
+  ],
+  "claims": [
+    { "id": "giradora", "text": "GiraDora, a foot-pedal washer and spin dryer needing no electricity, was designed by Alex Cabunoc and Ji A You in 2012 for the Safe Agua Peru programme, at an estimated cost of about US$40; the women it was designed for spent up to six hours washing, up to five times a week.", "status": "referenced", "confidence": "high", "refs": ["newatlas-giradora"] },
+    { "id": "drumi", "text": "The Drumi, from Toronto company Yirego, is a foot-powered washer holding about 6 to 7 garments, with roughly five-minute wash and rinse phases.", "status": "referenced", "confidence": "high", "refs": ["newatlas-drumi"] },
+    { "id": "human-power", "text": "A healthy manual labourer may sustain about 75 W over an 8-hour shift; a fit adult typically averages 50 to 150 W over an hour of vigorous exercise.", "status": "referenced", "confidence": "medium", "refs": ["wiki-human-power"] },
+    { "id": "heating-90", "text": "ENERGY STAR states that water heating uses about 90% of the energy it takes to operate a clothes washer.", "status": "referenced", "confidence": "high", "refs": ["energystar-washers"] },
+    { "id": "heating-80", "text": "A model study of US and Canadian households found water heating accounts for 80 to 85% of the energy per wash in conventional top-loading machines.", "status": "referenced", "confidence": "high", "refs": ["sabaliunas-2006"] },
+    { "id": "guarded", "text": "With a fully enclosed chain, a pedal drum's hazards are similar to those of a stationary bicycle.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "newatlas-giradora", "title": "GiraDora pedal-powered washer and spin dryer", "publisher": "New Atlas", "year": 2012, "url": "https://newatlas.com/giradora-pedail-power-washer/23548/", "accessed": "2026-12-24" },
+    { "id": "newatlas-drumi", "title": "Yirego Drumi foot-powered washer", "publisher": "New Atlas", "year": 2015, "url": "https://newatlas.com/yirego-drumi-foot-powered-washer/37586", "accessed": "2026-12-24" },
+    { "id": "wiki-human-power", "title": "Human power", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Human_power", "accessed": "2026-12-24", "note": "The 75 W figure cites Marks' Standard Handbook for Mechanical Engineers; the 50 to 150 W range is uncited in the article." },
+    { "id": "energystar-washers", "title": "Clothes Washers", "publisher": "ENERGY STAR (US EPA)", "url": "https://www.energystar.gov/products/clothes_washers", "accessed": "2026-12-24" },
+    { "id": "sabaliunas-2006", "title": "Residential energy use and potential conservation through reduced laundering temperatures in the United States and Canada", "publisher": "Integrated Environmental Assessment and Management 2, 142–153", "year": 2006, "url": "https://doi.org/10.1002/ieam.5630020206", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Turning a drum by pedal is plain mechanics.", "claimIds": ["human-power"] },
+    "materials": { "state": "open", "reason": "Plastic drums, steel frames and bicycle parts are everywhere.", "claimIds": ["giradora", "drumi"] },
+    "energy": { "state": "open", "reason": "Heating dominates a washer's energy; the mechanical remainder fits within human pedalling power.", "claimIds": ["heating-90", "heating-80", "human-power"] },
+    "safety": { "state": "open", "reason": "Guarded chain drive, low speed, no electricity near water.", "claimIds": ["guarded"] },
+    "cost": { "state": "open", "reason": "Earlier designs were costed at tens of dollars.", "claimIds": ["giradora"] },
+    "ethics": { "state": "open", "reason": "Saves hours of hard manual work, often done by women.", "claimIds": ["giradora"] }
+  },
+  "derivedClass": "established-science",
+  "complexity": "low",
+  "limitations": [
+    "Cold-water washing only; stubborn stains may need pre-soaking.",
+    "Small loads per cycle.",
+    "Cleaning performance relative to electric machines has not been independently measured in our sources."
+  ],
+  "trl": [
+    { "component": "Foot-pedal washer prototypes", "level": 6, "note": "Prototypes designed and shown for real households; field results not verified by us.", "claimIds": ["giradora", "drumi"] },
+    { "component": "Bicycle-geared drum (this design)", "level": 3, "note": "Editorial concept built from proven parts.", "claimIds": ["human-power"] }
+  ],
+  "energyBudget": {
+    "title": "Pedal budget",
+    "question": "How much energy does a person put into one pedalled wash?",
+    "inputs": [
+      { "key": "P", "label": "Sustained pedalling power", "unit": "W", "value": 75, "min": 30, "max": 150, "step": 5, "claimId": "human-power" },
+      { "key": "min", "label": "Pedalling time per load", "unit": "min", "value": 15, "min": 5, "max": 40, "step": 1, "assumption": "Wash, rinse and spin, about five minutes each, as in the Drumi's phases." },
+      { "key": "heat", "label": "Share of an electric wash spent heating water", "unit": "fraction", "value": 0.85, "min": 0.5, "max": 0.95, "step": 0.01, "claimId": "heating-80" }
+    ],
+    "outputs": [
+      { "key": "E", "label": "Energy you pedal in", "unit": "Wh", "expr": "P * min / 60" },
+      { "key": "kJ", "label": "The same in kilojoules", "unit": "kJ", "expr": "E * 3.6" },
+      { "key": "mech", "label": "Share of an electric wash that is mechanical", "unit": "%", "expr": "(1 - heat) * 100" }
+    ],
+    "conclusion": "About 19 Wh of pedalling per load. Skipping the hot water removes the 80 to 90% of a washer's energy that legs could never supply."
+  },
+  "relatives": [
+    { "title": "GiraDora (2012)", "url": "https://newatlas.com/giradora-pedail-power-washer/23548/", "note": "Foot-pedal washer and spin dryer designed for Peru.", "kind": "prototype" },
+    { "title": "Yirego Drumi (2015)", "url": "https://newatlas.com/yirego-drumi-foot-powered-washer/37586", "note": "A compact foot-powered washer.", "kind": "product" }
+  ],
+  "smallestExperiment": "Mount a sealed 30-litre drum on a stationary bicycle trainer with a belt. Wash one load of mildly soiled towels for five minutes and compare with a hand-washed load by a blind sniff and stain test.",
+  "concepts": ["human powered washing machine", "pedal power"],
+  "wikipedia": ["Human_power"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

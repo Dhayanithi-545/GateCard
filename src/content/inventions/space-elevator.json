@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "id": "space-elevator",
+  "title": "The Equatorial Ribbon",
+  "tagline": "A cable from the equator to beyond geostationary orbit, climbed like a rope.",
+  "status": "editorial-demo",
+  "authors": [
+    {
+      "name": "GateCard editorial desk",
+      "handle": "gatecard-editorial"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "collections": [
+    "wild-engineering"
+  ],
+  "tags": [
+    "space",
+    "materials",
+    "carbon nanotubes",
+    "megastructure"
+  ],
+  "problem": "Rockets spend most of their mass on fuel to lift a little cargo. A space elevator would replace the rocket with a fixed ribbon anchored at the equator and held taut by a counterweight beyond geostationary orbit. Electric climbers would ride it to orbit.",
+  "users": [
+    "Satellite operators (in a far future)",
+    "Students learning about orbits and material strength",
+    "Science-fiction writers"
+  ],
+  "principle": "At geostationary altitude, about 35,786 km up, an orbit takes exactly one day, so a satellite there hangs over one spot. A cable whose centre of mass sits at or beyond that height is pulled outward by its own orbital motion, keeping it taut while its lower end touches the ground.\n\nThe whole idea rests on one number: **specific strength**, how strong a material is for its weight. The cable must hold up tens of thousands of kilometres of itself.",
+  "components": [
+    {
+      "name": "Ocean anchor platform",
+      "material": "Floating platform at the equator",
+      "role": "Holds the bottom of the ribbon and can move it away from storms"
+    },
+    {
+      "name": "Ribbon",
+      "material": "Hypothetical carbon nanotube composite",
+      "role": "Carries its own weight and the climbers"
+    },
+    {
+      "name": "Climber",
+      "material": "Electric crawler with tractor rollers",
+      "role": "Grips the ribbon and climbs to orbit"
+    },
+    {
+      "name": "Power beam",
+      "material": "Ground laser and photovoltaic panel",
+      "role": "Delivers power to the climber without a cable"
+    },
+    {
+      "name": "Counterweight",
+      "material": "Captured asteroid mass or spent hardware",
+      "role": "Sits beyond geostationary orbit to keep the ribbon taut"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Anchor",
+      "text": "A sea platform on the equator holds the foot of the ribbon."
+    },
+    {
+      "title": "Climb",
+      "text": "An electric climber grips the ribbon and starts the days-long ascent."
+    },
+    {
+      "title": "Pass geostationary orbit",
+      "text": "At 35,786 km, a payload released from the climber stays in orbit over the same spot."
+    },
+    {
+      "title": "Counterweight",
+      "text": "Beyond geostationary orbit, the counterweight's outward pull keeps the whole ribbon in tension."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "ribbon-exploded",
+      "kind": "exploded",
+      "title": "From sea anchor to counterweight",
+      "caption": "Not to scale. The ribbon runs from an equatorial sea platform past geostationary orbit to a counterweight.",
+      "alt": "A vertical, not-to-scale diagram. At the bottom, an ocean platform at the equator anchors a thin ribbon. A climber with rollers grips the ribbon and receives a laser power beam from the ground. Higher up, a dashed ring marks geostationary orbit at 35,786 km. Beyond it, a counterweight holds the ribbon taut. A side panel compares specific strength: steel and other metals are far below the required value, individual carbon nanotubes come near it, and real nanotube fibres fall short.",
+      "src": "ribbon-exploded.svg"
+    }
+  ],
+  "claims": [
+    {
+      "id": "geo",
+      "text": "Geostationary orbit lies about 35,786 km above Earth's equator, 42,164 km from Earth's centre.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "wiki-geo"
+      ]
+    },
+    {
+      "id": "edwards",
+      "text": "Bradley C. Edwards carried out a six-month NASA Institute for Advanced Concepts study of the space elevator, proposing a carbon nanotube composite ribbon and using a theoretical nanotube strength of 130 GPa with a safety factor of two.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "edwards-niac"
+      ]
+    },
+    {
+      "id": "specific",
+      "text": "The Edwards design assumes a cable of at least 100 GPa at 1,300 kg/m³, about 77 MPa/(kg/m³) specific strength, while titanium, steel and aluminium alloys reach only about 0.2 to 0.3 MPa/(kg/m³).",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "wiki-space-elevator"
+      ]
+    },
+    {
+      "id": "not-yet",
+      "text": "Wikipedia's summary of the literature states that currently available materials are not strong and light enough to build an Earth space elevator.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "wiki-space-elevator"
+      ]
+    },
+    {
+      "id": "yu2000",
+      "text": "In 2000, tensile tests on 19 individual multiwalled carbon nanotubes measured outer-layer strengths of 11 to 63 GPa.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "yu-2000"
+      ]
+    },
+    {
+      "id": "bai2018",
+      "text": "Nanotubes lose strength when assembled into fibres, through defects, impurities, random orientation and short lengths; centimetre-long bundles of ultralong tubes exceeded 80 GPa in 2018.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "bai-2018"
+      ]
+    },
+    {
+      "id": "debris",
+      "text": "Orbital debris, lightning and wind would strike a ribbon tens of thousands of kilometres long; repair strategies at that scale are untested.",
+      "status": "unverified-hypothesis",
+      "confidence": "medium",
+      "refs": []
+    },
+    {
+      "id": "beaming",
+      "text": "Powering climbers by ground-based laser over thousands of kilometres would need efficiencies not yet demonstrated at that range.",
+      "status": "unverified-hypothesis",
+      "confidence": "medium",
+      "refs": []
+    },
+    {
+      "id": "control",
+      "text": "A single structure controlling cheap access to orbit raises questions of ownership, military use and equitable access.",
+      "status": "unverified-hypothesis",
+      "confidence": "medium",
+      "refs": []
+    },
+    {
+      "id": "cost-unknown",
+      "text": "Credible cost estimates cannot be made until a material exists; any figure today would be a guess.",
+      "status": "unverified-hypothesis",
+      "confidence": "high",
+      "refs": []
+    }
+  ],
+  "references": [
+    {
+      "id": "wiki-geo",
+      "title": "Geostationary orbit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Geostationary_orbit",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "edwards-niac",
+      "title": "The Space Elevator: NIAC Phase I Final Report",
+      "publisher": "Bradley C. Edwards for NASA Institute for Advanced Concepts (copy hosted by the National Space Society)",
+      "year": 2000,
+      "url": "https://nss.org/wp-content/uploads/2017/07/2000-Space-Elevator-NIAC-phase1.pdf",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-space-elevator",
+      "title": "Space elevator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_elevator",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "yu-2000",
+      "title": "Strength and Breaking Mechanism of Multiwalled Carbon Nanotubes Under Tensile Load",
+      "publisher": "Science 287(5453), 637–640",
+      "year": 2000,
+      "url": "https://doi.org/10.1126/science.287.5453.637",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "bai-2018",
+      "title": "Carbon nanotube bundles with tensile strength over 80 GPa",
+      "publisher": "Nature Nanotechnology 13, 589–595",
+      "year": 2018,
+      "url": "https://doi.org/10.1038/s41565-018-0141-z",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "gates": {
+    "physics": {
+      "state": "open",
+      "reason": "A tether balanced around geostationary orbit is consistent with orbital mechanics.",
+      "claimIds": [
+        "geo",
+        "edwards"
+      ]
+    },
+    "materials": {
+      "state": "closed",
+      "reason": "It needs roughly 300 times the specific strength of steel, in a cable tens of thousands of kilometres long. Only centimetre-scale nanotube bundles come close.",
+      "claimIds": [
+        "specific",
+        "not-yet",
+        "yu2000",
+        "bai2018"
+      ]
+    },
+    "energy": {
+      "state": "ajar",
+      "reason": "Climbing is cheap in principle; beaming the power up over thousands of kilometres is unproven.",
+      "claimIds": [
+        "beaming"
+      ]
+    },
+    "safety": {
+      "state": "ajar",
+      "reason": "Debris strikes and storms could sever the ribbon; failure modes are unstudied at full scale.",
+      "claimIds": [
+        "debris"
+      ]
+    },
+    "cost": {
+      "state": "unassessed",
+      "reason": "No honest number is possible before the material exists.",
+      "claimIds": [
+        "cost-unknown"
+      ]
+    },
+    "ethics": {
+      "state": "ajar",
+      "reason": "Whoever owns the ribbon controls the cheapest road to orbit.",
+      "claimIds": [
+        "control"
+      ]
+    }
+  },
+  "derivedClass": "speculative",
+  "complexity": "extreme",
+  "limitations": [
+    "Single-nanotube strengths do not carry over to long fibres: that gap is the whole problem.",
+    "The anchor must sit near the equator, limiting who could host one.",
+    "A climb to geostationary orbit would take days, not minutes."
+  ],
+  "trl": [
+    {
+      "component": "Carbon nanotube ribbon at elevator strength",
+      "level": 2,
+      "note": "Concept formulated; strength shown only in single tubes and centimetre-long bundles.",
+      "claimIds": [
+        "edwards",
+        "bai2018"
+      ]
+    },
+    {
+      "component": "Full elevator system",
+      "level": 2,
+      "note": "Studied on paper, notably the NIAC report.",
+      "claimIds": [
+        "edwards"
+      ]
+    }
+  ],
+  "energyBudget": {
+    "title": "The strength gap",
+    "question": "How far are today's materials from what the ribbon needs?",
+    "inputs": [
+      {
+        "key": "need",
+        "label": "Required specific strength (Edwards design)",
+        "unit": "MPa/(kg/m³)",
+        "value": 77,
+        "claimId": "specific"
+      },
+      {
+        "key": "steel",
+        "label": "Steel and metal alloys",
+        "unit": "MPa/(kg/m³)",
+        "value": 0.25,
+        "min": 0.1,
+        "max": 1,
+        "step": 0.05,
+        "claimId": "specific"
+      },
+      {
+        "key": "bundle",
+        "label": "Best nanotube bundle strength (centimetre-long)",
+        "unit": "GPa",
+        "value": 80,
+        "min": 1,
+        "max": 130,
+        "step": 1,
+        "claimId": "bai2018"
+      },
+      {
+        "key": "rho",
+        "label": "Assumed nanotube material density",
+        "unit": "kg/m³",
+        "value": 1300,
+        "claimId": "specific"
+      }
+    ],
+    "outputs": [
+      {
+        "key": "vs_steel",
+        "label": "Required strength, as a multiple of steel",
+        "unit": "×",
+        "expr": "need / steel"
+      },
+      {
+        "key": "bundle_sp",
+        "label": "Specific strength of the best bundle",
+        "unit": "MPa/(kg/m³)",
+        "expr": "bundle * 1000 / rho"
+      },
+      {
+        "key": "fraction",
+        "label": "Best bundle as a share of the requirement",
+        "unit": "%",
+        "expr": "bundle_sp / need * 100"
+      }
+    ],
+    "conclusion": "Metals miss by a factor of about 300. The best lab bundles get within reach, but only over centimetres, and the ribbon needs tens of thousands of kilometres with no weak spot."
+  },
+  "relatives": [
+    {
+      "title": "Edwards NIAC study (2000)",
+      "url": "https://nss.org/wp-content/uploads/2017/07/2000-Space-Elevator-NIAC-phase1.pdf",
+      "note": "The most cited engineering study of a ribbon elevator.",
+      "kind": "paper"
+    },
+    {
+      "title": "Ultralong nanotube bundles over 80 GPa (2018)",
+      "url": "https://doi.org/10.1038/s41565-018-0141-z",
+      "note": "The current best result for strength at (small) scale.",
+      "kind": "paper"
+    }
+  ],
+  "smallestExperiment": "Weigh one metre each of cotton thread, fishing line and a paper strip, then find the load that breaks each. Breaking length = breaking load ÷ (mass per metre × g). Compare your three numbers with what a ribbon to orbit would need: thousands of kilometres.",
+  "concepts": [
+    "space elevator",
+    "carbon nanotube fiber tensile strength"
+  ],
+  "wikipedia": [
+    "Space_elevator",
+    "Geostationary_orbit"
+  ],
+  "lineage": {},
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "summary": "First editorial version."
+    }
+  ],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

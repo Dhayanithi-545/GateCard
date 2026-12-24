@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "self-sealing-street",
+  "title": "The Self-Sealing Street",
+  "tagline": "Kerbs and road slabs that wake dormant bacteria to plug their own cracks.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["near-future-tools", "everyday-life-redesigned"],
+  "tags": ["infrastructure", "concrete", "bacteria", "maintenance"],
+  "problem": "Potholes start small: water gets into a crack, weakens what is underneath, and traffic does the rest. Fixing roads means closures, crews and more material. Concrete that seals its own hairline cracks before water gets in could slow the whole cycle.",
+  "users": ["City road departments", "Residents tired of potholes and closures", "Civil engineering students"],
+  "principle": "Spores of limestone-producing bacteria and a lactate-based food are mixed into the concrete inside small clay pellets. They can lie dormant for a very long time. When a crack opens and water seeps in, the spores wake, eat the lactate, and deposit calcium carbonate (limestone) that plugs the crack.\n\nThis exhibit proposes using the approach in concrete road slabs, kerbs and gutters, the places where water first gets in.",
+  "components": [
+    { "name": "Concrete slab", "material": "Ordinary concrete", "role": "The road or kerb structure" },
+    { "name": "Healing-agent pellets", "material": "Clay pellets (2 to 4 mm) holding Bacillus spores and lactate", "role": "Wait dormant until a crack lets water in" },
+    { "name": "Crack", "material": "A hairline fracture", "role": "Lets in water, which activates the bacteria" },
+    { "name": "Limestone plug", "material": "Calcium carbonate made by the bacteria", "role": "Seals the crack against further water" }
+  ],
+  "steps": [
+    { "title": "Dormant", "text": "Spores and food sit sealed inside clay pellets in the concrete." },
+    { "title": "Crack opens", "text": "Traffic or temperature cracks the slab; a pellet splits and water seeps in." },
+    { "title": "Bacteria wake", "text": "Moisture activates the spores, which feed on the lactate." },
+    { "title": "Limestone seals", "text": "The bacteria deposit calcium carbonate, closing the crack before water reaches the base." }
+  ],
+  "diagrams": [
+    {
+      "id": "crack-steps",
+      "kind": "steps",
+      "title": "Four stages of a crack",
+      "caption": "A magnified slab section across four stages: dormant pellets, crack, activation, sealed.",
+      "alt": "Four side-by-side magnified panels of a concrete slab. Panel 1: round clay pellets containing dots (spores) sit inside intact concrete. Panel 2: a jagged crack runs down through the slab and splits a pellet; water droplets enter from the top. Panel 3: small rod-shaped bacteria swim in the wet crack near the broken pellet. Panel 4: the crack is filled with a pale limestone deposit and water beads on the surface instead of entering. A note reads 'cracks up to about 0.8 mm sealed in laboratory tests'.",
+      "src": "crack-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "pothole", "text": "Potholes form when water weakens the soil beneath a road and traffic then fatigues and breaks the poorly supported surface.", "status": "referenced", "confidence": "high", "refs": ["wiki-pothole"] },
+    { "id": "jonkers-2010", "text": "Jonkers and colleagues described bacteria as a self-healing agent for sustainable concrete in Ecological Engineering in 2010.", "status": "referenced", "confidence": "high", "refs": ["jonkers-2010"] },
+    { "id": "lab-08", "text": "A healing agent of bacterial spores and lactate sealed cracks up to 0.8 mm wide in laboratory tests, depending on dosage.", "status": "referenced", "confidence": "high", "refs": ["mors-2020"] },
+    { "id": "demonstrators", "text": "Bacteria-based self-healing concrete has been evaluated in full-scale demonstrator projects.", "status": "referenced", "confidence": "high", "refs": ["mors-2020"] },
+    { "id": "epo", "text": "Henk Jonkers was a European Inventor Award 2015 finalist for 'bio-concrete', in which Bacillus spores in 2 to 4 mm clay pellets activate when water enters a crack and produce limestone.", "status": "referenced", "confidence": "high", "refs": ["epo-2015"] },
+    { "id": "asphalt", "text": "Most urban roads are surfaced with asphalt, where this concrete healing agent is untested in our sources; the idea applies first to concrete slabs, kerbs and gutters.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "winter", "text": "Whether the bacteria act fast enough in cold weather, when freeze-thaw damage happens, is not established in our sources.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "regulation", "text": "Adding live microbes to public infrastructure is likely to need regulatory approval and public explanation.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "premium", "text": "The healing agent adds cost per cubic metre; whether saved repairs repay it on roads is unproven.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-pothole", "title": "Pothole", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pothole", "accessed": "2026-12-24" },
+    { "id": "jonkers-2010", "title": "Application of bacteria as self-healing agent for the development of sustainable concrete", "publisher": "Ecological Engineering 36, 230–235", "year": 2010, "url": "https://doi.org/10.1016/j.ecoleng.2008.12.036", "accessed": "2026-12-24", "note": "Metadata verified; full text paywalled and not used for figures." },
+    { "id": "mors-2020", "title": "Bacteria-based self-healing concrete: evaluation of full scale demonstrator projects", "publisher": "RILEM Technical Letters 4, 138–144", "year": 2020, "url": "https://doi.org/10.21809/rilemtechlett.2019.93", "accessed": "2026-12-24" },
+    { "id": "epo-2015", "title": "'Bio-concrete' set to revolutionise the building industry", "publisher": "European Patent Office", "year": 2015, "url": "https://www.epo.org/en/news-events/press-centre/press-release/2015/451642", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Bacterial limestone precipitation in cracks has been demonstrated.", "claimIds": ["lab-08", "epo"] },
+    "materials": { "state": "ajar", "reason": "Works in concrete; roads are mostly asphalt, and winter performance is unproven.", "claimIds": ["asphalt", "winter", "demonstrators"] },
+    "energy": { "state": "open", "reason": "No power: the healing agent is built in.", "claimIds": ["epo"] },
+    "safety": { "state": "ajar", "reason": "Live microbes in public works need regulatory review.", "claimIds": ["regulation"] },
+    "cost": { "state": "ajar", "reason": "Added material cost must be repaid by fewer repairs; unproven on roads.", "claimIds": ["premium"] },
+    "ethics": { "state": "open", "reason": "Fewer closures and potholes benefit everyone who uses the street.", "claimIds": ["pothole"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Seals hairline cracks, not open potholes.",
+    "Concrete-only in current evidence.",
+    "Each pellet works once; repeated cracking in the same spot may outlast it."
+  ],
+  "trl": [
+    { "component": "Bacteria-based self-healing concrete", "level": 7, "note": "Full-scale demonstrator projects evaluated.", "claimIds": ["demonstrators"] },
+    { "component": "Self-sealing road slabs and kerbs", "level": 3, "note": "Editorial estimate: same agent, new setting.", "claimIds": ["asphalt"] }
+  ],
+  "relatives": [
+    { "title": "TU Delft bio-concrete", "url": "https://www.epo.org/en/news-events/press-centre/press-release/2015/451642", "note": "Henk Jonkers' self-healing concrete, European Inventor Award finalist.", "kind": "product" },
+    { "title": "Mors and Jonkers (2020), demonstrator projects", "url": "https://doi.org/10.21809/rilemtechlett.2019.93", "note": "How the approach performed outside the lab.", "kind": "paper" }
+  ],
+  "smallestExperiment": "Cast two small mortar bars, one with a commercial bacterial healing agent and one without. Crack both, keep them wet, and photograph the cracks weekly under a phone macro lens for two months.",
+  "concepts": ["bacterial self-healing concrete", "microbially induced calcite precipitation"],
+  "wikipedia": ["Self-healing_concrete", "Pothole"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

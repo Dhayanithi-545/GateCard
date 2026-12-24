@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "footstep-doormat",
+  "title": "The Doormat That Charges Your Phone",
+  "tagline": "Wipe your feet, top up your battery. The arithmetic has other plans.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["everyday-life-redesigned", "ideas-worth-prototyping"],
+  "tags": ["energy harvesting", "home", "footsteps", "batteries"],
+  "problem": "Everyone forgets to charge their phone. Footsteps carry energy, and the front door sees a lot of them. A doormat with a tiny generator inside could trickle-charge a battery by the door, ready to top up your phone as you leave.",
+  "users": ["Households who forget to charge", "Teachers looking for a vivid energy-budget lesson", "Designers of public floors in busy stations"],
+  "principle": "Stepping on a sprung plate pushes it down a few millimetres. A rack, flywheel or piezoelectric stack under the plate turns that small movement into electricity, which charges a buffer battery.\n\nThe catch is scale. A step can give up at most a few joules. A phone battery holds tens of thousands of joules. **This exhibit is about doing that division before building anything.**",
+  "components": [
+    { "name": "Sprung top plate", "material": "Rubber-faced aluminium", "role": "Moves a few millimetres under each step" },
+    { "name": "Rack and flywheel generator", "material": "Steel gears, small electromagnetic generator", "role": "Converts the plate's travel into electricity" },
+    { "name": "Rectifier and charge controller", "material": "Electronics", "role": "Conditions the pulses to charge a battery" },
+    { "name": "Buffer battery and USB port", "material": "Lithium-ion cell", "role": "Stores the harvest and charges the phone" }
+  ],
+  "steps": [
+    { "title": "Step down", "text": "Your weight pushes the plate down a few millimetres." },
+    { "title": "Spin the flywheel", "text": "A rack turns a flywheel and generator, making a short pulse of electricity." },
+    { "title": "Store it", "text": "The charge controller banks each pulse in a small battery." },
+    { "title": "Do the division", "text": "Divide the phone battery's energy by the energy per step. That number of steps is the real price of a full charge." }
+  ],
+  "diagrams": [
+    {
+      "id": "mat-exploded",
+      "kind": "exploded",
+      "title": "Inside the mat",
+      "caption": "Exploded view: plate, rack and flywheel generator, electronics, battery.",
+      "alt": "An exploded diagram of a doormat. From top to bottom: a rubber top plate with a footprint, springs at the corners, a toothed rack that drives a small flywheel generator, a circuit board labelled rectifier and charge controller, and a slim battery with a USB port at the edge. A side note shows one step yields about 1 to 5 joules while a phone battery holds about 50,000 joules.",
+      "src": "mat-exploded.svg"
+    }
+  ],
+  "claims": [
+    { "id": "partridge", "text": "A 2016 analysis estimated that up to about 5 joules of electrical energy per step could be available from walking on level ground, while noting it is unclear whether this can be used in practice.", "status": "referenced", "confidence": "high", "refs": ["partridge-2016"] },
+    { "id": "pavegen", "text": "Pavegen floor tiles use a footstep to spin a flywheel driving electromagnetic generators; reported output is 1 to 5 J per footstep (company-reported figures).", "status": "referenced", "confidence": "medium", "refs": ["imeche-2016"] },
+    { "id": "iphone", "text": "Teardowns found a 13.83 Wh battery in the iPhone 16 and a 15.55 Wh battery in the iPhone 16e.", "status": "referenced", "confidence": "high", "refs": ["macrumors-16e"] },
+    { "id": "g0", "text": "Standard acceleration of gravity is defined as exactly 9.80665 m/s².", "status": "referenced", "confidence": "high", "refs": ["nist-gn"] },
+    { "id": "home-steps", "text": "A front-door mat in a household is likely stepped on only tens of times a day.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "trip", "text": "A plate that moves underfoot must be designed so it does not cause trips or ankle strain.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "parts", "text": "Gears, small generators and charge controllers are cheap, mature parts.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "partridge-2016", "title": "An analysis of the energy flow and energy potential from human energy harvesting with a focus on walking", "publisher": "Cogent Engineering", "year": 2016, "url": "https://doi.org/10.1080/23311916.2016.1215203", "accessed": "2026-12-24" },
+    { "id": "imeche-2016", "title": "Energy underfoot", "publisher": "Institution of Mechanical Engineers", "year": 2016, "url": "https://www.imeche.org/news/news-article/energy-underfoot", "accessed": "2026-12-24" },
+    { "id": "macrumors-16e", "title": "iPhone 16e teardown", "publisher": "MacRumors", "year": 2025, "url": "https://www.macrumors.com/2025/02/28/iphone-16e-teardown/", "accessed": "2026-12-24" },
+    { "id": "nist-gn", "title": "CODATA value: standard acceleration of gravity", "publisher": "NIST", "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Footsteps do carry a few joules each; harvesting them is ordinary electromechanics.", "claimIds": ["partridge"] },
+    "materials": { "state": "open", "reason": "Commercial footstep tiles already exist.", "claimIds": ["pavegen", "parts"] },
+    "energy": { "state": "closed", "reason": "A home doormat would need thousands of steps per charge: months of front-door traffic for one phone.", "claimIds": ["partridge", "pavegen", "iphone", "home-steps"] },
+    "safety": { "state": "ajar", "reason": "A moving floor plate is a trip hazard if designed carelessly.", "claimIds": ["trip"] },
+    "cost": { "state": "ajar", "reason": "Cheap parts, but the energy is worth almost nothing compared with mains charging.", "claimIds": ["parts", "iphone"] },
+    "ethics": { "state": "open", "reason": "Harmless, though it risks greenwashing if sold as meaningful energy.", "claimIds": ["partridge"] }
+  },
+  "derivedClass": "speculative",
+  "complexity": "low",
+  "limitations": [
+    "Energy per step is tiny; the home version cannot meaningfully charge a phone.",
+    "Busy public floors see far more steps; the remix worth trying is a station floor powering lights, not phones.",
+    "Per-step figures come from the manufacturer and one modelling study, not independent field measurement."
+  ],
+  "trl": [
+    { "component": "Commercial footstep tiles", "level": 7, "note": "Installed in public settings; performance figures are company-reported.", "claimIds": ["pavegen"] },
+    { "component": "Phone-charging home doormat", "level": 3, "note": "Editorial estimate: the parts are proven, the use case fails the energy budget.", "claimIds": ["partridge"] }
+  ],
+  "energyBudget": {
+    "title": "Steps per charge",
+    "question": "How many steps does one full phone charge cost?",
+    "inputs": [
+      { "key": "Estep", "label": "Electrical energy per step", "unit": "J", "value": 3, "min": 0.5, "max": 5, "step": 0.5, "claimId": "pavegen" },
+      { "key": "Wh", "label": "Phone battery capacity", "unit": "Wh", "value": 13.83, "min": 5, "max": 25, "step": 0.01, "claimId": "iphone" },
+      { "key": "perday", "label": "Steps on the mat per day", "unit": "steps", "value": 40, "min": 5, "max": 50000, "step": 5, "assumption": "A busy household doorway. Try 20,000 for a station entrance." },
+      { "key": "m", "label": "Walker's mass", "unit": "kg", "value": 70, "min": 20, "max": 150, "step": 1, "assumption": "An adult." },
+      { "key": "h", "label": "Plate travel", "unit": "m", "value": 0.005, "min": 0.001, "max": 0.02, "step": 0.001, "assumption": "5 mm: more feels like a trapdoor." },
+      { "key": "g", "label": "Gravity", "unit": "m/s²", "value": 9.80665, "claimId": "g0" }
+    ],
+    "outputs": [
+      { "key": "Emax", "label": "Ceiling from body weight alone (m × g × h)", "unit": "J", "expr": "m * g * h" },
+      { "key": "battery", "label": "Battery energy", "unit": "J", "expr": "Wh * 3600" },
+      { "key": "steps", "label": "Steps for one full charge", "unit": "steps", "expr": "battery / Estep" },
+      { "key": "days", "label": "Days of doorway traffic per charge", "unit": "days", "expr": "steps / perday" }
+    ],
+    "conclusion": "About 16,600 steps per charge: more than a year of household traffic. At a station entrance with 20,000 steps a day, it is under a day. The idea works where crowds are, not at your door."
+  },
+  "relatives": [
+    { "title": "Pavegen footstep tiles", "url": "https://www.imeche.org/news/news-article/energy-underfoot", "note": "Commercial flywheel tiles, used mostly for public engagement in busy spaces.", "kind": "product" },
+    { "title": "Partridge and Bucknall (2016)", "url": "https://doi.org/10.1080/23311916.2016.1215203", "note": "What walking can and cannot give.", "kind": "paper" }
+  ],
+  "smallestExperiment": "Put a bathroom scale under a plank with a 5 mm spring stop, step on it 100 times, and use a cheap hand-crank generator and USB power meter to measure the energy you can actually bank. Then redo the division.",
+  "concepts": ["footstep energy harvesting floor", "human walking energy harvesting"],
+  "wikipedia": ["Energy_harvesting"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

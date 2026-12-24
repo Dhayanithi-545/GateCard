@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "gravity-train",
+  "title": "The Chord Line",
+  "tagline": "A straight tunnel between two cities, where gravity does all the driving.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["wild-engineering", "useful-impossibilities"],
+  "tags": ["transport", "gravity", "tunnelling", "megastructure"],
+  "problem": "Fast intercity travel burns energy accelerating and braking. A gravity train would drill a perfectly straight tunnel, a chord through the Earth, between two cities. The carriage falls downhill for the first half, coasts uphill for the second, and arrives at rest with almost no engine at all.",
+  "users": ["Intercity travellers (in a far future)", "Physics students meeting simple harmonic motion", "Worldbuilders designing transport for other planets"],
+  "principle": "Inside a planet, the pull of gravity along a straight tunnel grows in proportion to your distance from the tunnel's midpoint. That is the signature of simple harmonic motion, like a pendulum. In a uniform, frictionless Earth, the one-way trip takes about **42 minutes whatever the tunnel's length**: a longer tunnel is steeper, so you go faster.\n\nWith Earth's real density, which is concentrated toward the core, the fall straight through the centre takes about 38 minutes, and the time then depends on the route.",
+  "components": [
+    { "name": "Chord tunnel", "material": "Unknown: rock at depth is hot and under enormous pressure", "role": "A straight path between two surface stations" },
+    { "name": "Evacuated tube", "material": "Steel or concrete liner with vacuum pumps", "role": "Removes air drag so the carriage can coast" },
+    { "name": "Magnetic levitation track", "material": "Magnets and guideway", "role": "Removes wheel friction" },
+    { "name": "Carriage", "material": "Pressurised capsule", "role": "Carries passengers; falls, then coasts" },
+    { "name": "Top-up drive", "material": "Linear motor", "role": "Replaces the small losses friction still causes" }
+  ],
+  "steps": [
+    { "title": "Release", "text": "The carriage leaves the station at rest. The tunnel slopes downward and gravity pulls it along." },
+    { "title": "Fall", "text": "It speeds up all the way to the midpoint, the deepest part of the tunnel." },
+    { "title": "Coast", "text": "Past the midpoint the tunnel slopes upward. The carriage trades speed back for height." },
+    { "title": "Arrive", "text": "It reaches the far station at rest, about 42 minutes later in the uniform-Earth model. A small motor makes up for friction." }
+  ],
+  "diagrams": [
+    {
+      "id": "chord-section",
+      "kind": "steps",
+      "title": "A chord through the planet",
+      "caption": "Cross-section of the Earth with a straight tunnel between two cities. The carriage falls toward the midpoint, then coasts up.",
+      "alt": "A cross-section of the Earth showing the crust, mantle, outer core and inner core. A straight tunnel cuts a shallow chord between two surface cities. Four numbered positions show the carriage released at city A, accelerating downhill, reaching top speed at the tunnel's deepest point, and coasting uphill to arrive at rest at city B. A label notes the tunnel's maximum depth below the surface and compares it with the deepest borehole ever drilled, about 12 km.",
+      "src": "chord-section.svg"
+    }
+  ],
+  "claims": [
+    { "id": "t42", "text": "For a frictionless straight tunnel through a uniform-density spherical Earth, the one-way trip takes about 42 minutes, regardless of the tunnel's length.", "status": "referenced", "confidence": "high", "refs": ["wiki-gravity-train"] },
+    { "id": "cooper", "text": "Physicist Paul W. Cooper revived the idea in a 1966 American Journal of Physics paper, 'Through the Earth in Forty Minutes'.", "status": "referenced", "confidence": "high", "refs": ["cooper-1966", "wiki-gravity-train"] },
+    { "id": "t38", "text": "With a seismic model of Earth's real density, the fall straight through the centre takes about 38 minutes, and trip time then depends on the chord.", "status": "referenced", "confidence": "high", "refs": ["klotz-2015"] },
+    { "id": "kola-depth", "text": "The Kola Superdeep Borehole reached a true vertical depth of 12,262 m in 1989 and remains the deepest borehole ever drilled.", "status": "referenced", "confidence": "high", "refs": ["wiki-kola"] },
+    { "id": "kola-heat", "text": "Drilling at Kola stopped in 1992 when the temperature reached about 180 °C.", "status": "referenced", "confidence": "high", "refs": ["bbc-kola"] },
+    { "id": "core-temp", "text": "Earth's inner core is estimated at roughly 5,400 to 5,700 K.", "status": "referenced", "confidence": "medium", "refs": ["wiki-inner-core"] },
+    { "id": "earth-radius", "text": "Earth's globally averaged radius is about 6,371 km.", "status": "referenced", "confidence": "high", "refs": ["wiki-earth-radius"] },
+    { "id": "g0", "text": "Standard acceleration of gravity is defined as exactly 9.80665 m/s².", "status": "referenced", "confidence": "high", "refs": ["nist-gn"] },
+    { "id": "depth-calc", "text": "A straight tunnel between cities 1,000 km apart would dip about 20 km below the surface at its midpoint, deeper than any hole yet drilled (calculated in the budget below).", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "friction-free", "text": "Coasting the whole way would need near-perfect vacuum and levitation over hundreds of kilometres; no such system has been built at that length.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] },
+    { "id": "cost-scale", "text": "Tunnelling tens of kilometres deep for hundreds of kilometres would exceed the scale of any civil project to date.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "geo-risk", "text": "Deep tunnels would cross faults and aquifers; earthquakes, flooding and heat would threaten anyone inside.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-gravity-train", "title": "Gravity train", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gravity_train", "accessed": "2026-12-24" },
+    { "id": "cooper-1966", "title": "Through the Earth in Forty Minutes", "publisher": "American Journal of Physics 34, 68–70", "year": 1966, "url": "https://doi.org/10.1119/1.1972773", "accessed": "2026-12-24", "note": "Metadata checked on Crossref; full text not read." },
+    { "id": "klotz-2015", "title": "The gravity tunnel in a non-uniform Earth", "publisher": "American Journal of Physics 83(3), 231–237", "year": 2015, "url": "https://doi.org/10.1119/1.4898780", "accessed": "2026-12-24" },
+    { "id": "wiki-kola", "title": "Kola Superdeep Borehole", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole", "accessed": "2026-12-24" },
+    { "id": "bbc-kola", "title": "The deepest hole we have ever dug", "publisher": "BBC Future", "year": 2019, "url": "https://www.bbc.com/future/article/20190503-the-deepest-hole-we-have-ever-dug", "accessed": "2026-12-24" },
+    { "id": "wiki-inner-core", "title": "Earth's inner core", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core", "accessed": "2026-12-24" },
+    { "id": "wiki-earth-radius", "title": "Earth radius", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Earth_radius", "accessed": "2026-12-24" },
+    { "id": "nist-gn", "title": "CODATA value: standard acceleration of gravity", "publisher": "NIST", "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "The orbital-mechanics arithmetic is sound and published; nothing breaks a law of nature.", "claimIds": ["t42", "cooper", "t38"] },
+    "materials": { "state": "closed", "reason": "Even a 1,000 km chord dips about 20 km, past the deepest hole ever drilled, where rock already hit 180 °C.", "claimIds": ["kola-depth", "kola-heat", "depth-calc", "core-temp"] },
+    "energy": { "state": "ajar", "reason": "Gravity does the work only if air drag and friction are almost eliminated for the whole route.", "claimIds": ["friction-free"] },
+    "safety": { "state": "ajar", "reason": "Heat, pressure, faults and flooding at depth make rescue nearly impossible.", "claimIds": ["geo-risk", "kola-heat"] },
+    "cost": { "state": "closed", "reason": "No civil project has tunnelled at this depth or length.", "claimIds": ["cost-scale"] },
+    "ethics": { "state": "ajar", "reason": "Who pays, who is displaced at the portals, and who bears the geological risk?", "claimIds": ["geo-risk"] }
+  },
+  "derivedClass": "speculative",
+  "complexity": "extreme",
+  "limitations": [
+    "The 42-minute result assumes a uniform, frictionless, non-rotating Earth.",
+    "Real trips need a top-up drive, because friction cannot be fully removed.",
+    "Short tunnels are nearly level, so the time advantage over ordinary trains is smallest exactly where tunnels are most buildable."
+  ],
+  "trl": [
+    { "component": "Gravity-tunnel dynamics (theory)", "level": 2, "note": "The concept and its maths are formulated and published, with no physical test.", "claimIds": ["cooper", "t38"] },
+    { "component": "Drilling to tunnel depth", "level": 1, "note": "Editorial estimate. Boreholes reached 12 km; a passenger tunnel at 20 km has no demonstrated basis.", "claimIds": ["kola-depth"] }
+  ],
+  "energyBudget": {
+    "title": "How deep, how fast",
+    "question": "For a chosen distance between cities, how deep is the tunnel and how fast does the carriage go?",
+    "inputs": [
+      { "key": "d", "label": "Straight-line distance between cities", "unit": "km", "value": 1000, "min": 50, "max": 12000, "step": 50, "assumption": "Choose any pair of cities." },
+      { "key": "R", "label": "Earth's mean radius", "unit": "km", "value": 6371, "claimId": "earth-radius" },
+      { "key": "g", "label": "Gravity at the surface", "unit": "m/s²", "value": 9.80665, "claimId": "g0" }
+    ],
+    "outputs": [
+      { "key": "half", "label": "Half the chord", "unit": "km", "expr": "d / 2" },
+      { "key": "depth", "label": "Deepest point below the surface", "unit": "km", "expr": "R - (R ^ 2 - half ^ 2) ^ 0.5" },
+      { "key": "vmax", "label": "Top speed at the midpoint (uniform Earth)", "unit": "m/s", "expr": "(g / (R * 1000)) ^ 0.5 * half * 1000" },
+      { "key": "T", "label": "One-way time (uniform Earth)", "unit": "min", "expr": "3.14159 * (R * 1000 / g) ^ 0.5 / 60" }
+    ],
+    "conclusion": "The trip time never changes, but the depth grows fast: 1,000 km already means about 20 km down, beyond the 12.3 km record borehole."
+  },
+  "relatives": [
+    { "title": "Kola Superdeep Borehole", "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole", "note": "The deepest hole humans have drilled, and why it stopped.", "kind": "history" },
+    { "title": "Cooper, 'Through the Earth in Forty Minutes' (1966)", "url": "https://doi.org/10.1119/1.1972773", "note": "The paper that put the gravity train back in physics classrooms.", "kind": "paper" },
+    { "title": "Klotz, 'The gravity tunnel in a non-uniform Earth' (2015)", "url": "https://doi.org/10.1119/1.4898780", "note": "Redoes the sum with Earth's real density.", "kind": "paper" }
+  ],
+  "smallestExperiment": "Model it on a desk: a marble on a curved track shaped to the force profile of a chord will take the same time to cross whether the track is short or long. Time five tracks of different lengths and compare.",
+  "concepts": ["gravity tunnel", "deep drilling temperature"],
+  "wikipedia": ["Gravity_train", "Kola_Superdeep_Borehole"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "night-sky-tile",
+  "title": "The Night-Sky Tile",
+  "tagline": "A roof tile that sheds heat into outer space, even at noon.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["climate-inventions", "near-future-tools"],
+  "tags": ["cooling", "housing", "radiative cooling", "passive"],
+  "problem": "Tin and concrete roofs turn small homes into ovens. Air conditioning is expensive and adds heat outside. A roof tile coated to reflect almost all sunlight while radiating heat to the cold sky could keep rooms cooler with no electricity at all.",
+  "users": ["Households under metal or concrete roofs in hot climates", "Market stalls and bus depots", "Builders of low-cost housing"],
+  "principle": "Everything warm glows in infrared. Most of that glow is absorbed and re-emitted by the atmosphere, but in a window between about 8 and 13 micrometres the air is nearly transparent, so heat radiated at those wavelengths escapes to cold outer space.\n\nA surface that **reflects almost all sunlight** and **emits strongly in that window** can end up cooler than the surrounding air, even in direct sun. The Night-Sky Tile is an ordinary clay or fibre-cement tile with such a coating, plus a small air gap underneath.",
+  "components": [
+    { "name": "Ultra-white top coat", "material": "Barium sulfate nanoparticle acrylic paint", "role": "Reflects about 98% of sunlight and emits in the sky window" },
+    { "name": "Tile body", "material": "Fired clay or fibre cement", "role": "Structural roof surface" },
+    { "name": "Air gap and batten", "material": "Timber or steel batten", "role": "Separates the cool tile from the hot roof deck" },
+    { "name": "Optional wind shield", "material": "Thin infrared-transparent polyethylene film", "role": "Reduces heat gained from warm air blowing over the tile" }
+  ],
+  "steps": [
+    { "title": "Sunlight bounces", "text": "The ultra-white coat reflects nearly all incoming sunlight." },
+    { "title": "Heat leaves upward", "text": "The coat radiates infrared through the 8 to 13 µm atmospheric window into space." },
+    { "title": "Tile drops below air temperature", "text": "Losing more heat than it gains, the tile cools below the surrounding air." },
+    { "title": "Room stays cooler", "text": "Less heat reaches the ceiling; the room below runs cooler without power." }
+  ],
+  "diagrams": [
+    {
+      "id": "tile-layers",
+      "kind": "exploded",
+      "title": "Layers and light paths",
+      "caption": "Exploded tile: coating, body, air gap. Sunlight reflects; infrared escapes through the atmospheric window.",
+      "alt": "An exploded diagram of a roof tile with three layers pulled apart: an ultra-white barium sulfate coating on top, the clay tile body in the middle, and an air gap above the roof deck. Yellow arrows show sunlight arriving and about 98 percent bouncing away. Red wavy arrows show infrared heat leaving upward through a highlighted band labelled 'atmospheric window 8 to 13 micrometres' toward cold space. A small thermometer shows the tile below air temperature.",
+      "src": "tile-layers.svg"
+    }
+  ],
+  "claims": [
+    { "id": "raman", "text": "In 2014, a seven-layer photonic cooler under direct sunlight above 850 W/m² stayed 4.9 °C below ambient air temperature, with a cooling power of 40.1 W/m² at ambient temperature.", "status": "referenced", "confidence": "high", "refs": ["raman-2014"] },
+    { "id": "window", "text": "Radiative coolers shed heat to outer space through an atmospheric transparency window between about 8 and 13 micrometres.", "status": "referenced", "confidence": "high", "refs": ["raman-2014"] },
+    { "id": "zhai", "text": "In 2017, a roll-to-roll glass-polymer metamaterial film backed with silver reached a noontime cooling power of 93 W/m² in direct sunshine.", "status": "referenced", "confidence": "high", "refs": ["zhai-2017"] },
+    { "id": "li-paint", "text": "In 2021, barium sulfate paints reached 98.1% solar reflectance; BaSO₄ films stayed more than 4.5 °C below ambient in field tests or averaged 117 W/m² of cooling.", "status": "referenced", "confidence": "high", "refs": ["li-2021"] },
+    { "id": "soiling", "text": "Dust, soot and ageing lower solar reflectance; multi-year durability of such coatings on roofs in monsoon climates is not established in the sources above.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "humid", "text": "Humid or hazy skies make the atmospheric window less transparent and are likely to reduce cooling.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "winter", "text": "In cold seasons a permanently cooling roof could increase heating needs.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "paint-cost", "text": "A paint-based coating could be applied with ordinary tools, but its cost at scale is unknown.", "status": "unverified-hypothesis", "confidence": "low", "refs": [] },
+    { "id": "benign", "text": "A painted tile introduces no hazard beyond those of ordinary exterior paint.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "raman-2014", "title": "Passive radiative cooling below ambient air temperature under direct sunlight", "publisher": "Nature 515, 540–544", "year": 2014, "url": "https://doi.org/10.1038/nature13883", "accessed": "2026-12-24" },
+    { "id": "zhai-2017", "title": "Scalable-manufactured randomized glass-polymer hybrid metamaterial for daytime radiative cooling", "publisher": "Science 355(6329), 1062–1066", "year": 2017, "url": "https://doi.org/10.1126/science.aai7899", "accessed": "2026-12-24" },
+    { "id": "li-2021", "title": "Ultrawhite BaSO4 Paints and Films for Remarkable Daytime Subambient Radiative Cooling", "publisher": "ACS Applied Materials & Interfaces 13(18), 21733–21739", "year": 2021, "url": "https://doi.org/10.1021/acsami.1c02368", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Sub-ambient cooling in direct sunlight has been measured repeatedly.", "claimIds": ["raman", "window", "li-paint"] },
+    "materials": { "state": "ajar", "reason": "The coatings exist; whether they stay white on dusty roofs for years is unproven.", "claimIds": ["li-paint", "zhai", "soiling"] },
+    "energy": { "state": "open", "reason": "Passive: no power in, tens of watts per square metre of heat out.", "claimIds": ["raman", "zhai"] },
+    "safety": { "state": "open", "reason": "No more hazardous than painting a roof.", "claimIds": ["benign"] },
+    "cost": { "state": "ajar", "reason": "Paint is cheap in principle; costs of specialised pigments at scale are unknown.", "claimIds": ["paint-cost"] },
+    "ethics": { "state": "open", "reason": "Cooling without power helps those who can least afford air conditioning, if winter overcooling is handled.", "claimIds": ["winter"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Cooling falls under hazy, humid or cloudy skies.",
+    "Reflectance falls as the coating gets dirty.",
+    "Needs a seasonal answer (removable covers, or acceptance of cooler winters)."
+  ],
+  "trl": [
+    { "component": "BaSO₄ ultra-white paint", "level": 5, "note": "Field-tested outdoors in published work.", "claimIds": ["li-paint"] },
+    { "component": "Roll-to-roll metamaterial film", "level": 5, "note": "Scalable manufacture and outdoor measurement reported.", "claimIds": ["zhai"] },
+    { "component": "Coated roof tile product", "level": 2, "note": "Editorial concept.", "claimIds": ["soiling"] }
+  ],
+  "energyBudget": {
+    "title": "Heat shed by a roof",
+    "question": "How much heat could a coated roof send to the sky over an afternoon?",
+    "inputs": [
+      { "key": "area", "label": "Roof area", "unit": "m²", "value": 20, "min": 5, "max": 200, "step": 5, "assumption": "A small single-room home." },
+      { "key": "q", "label": "Cooling power per square metre", "unit": "W/m²", "value": 40.1, "min": 10, "max": 120, "step": 1, "claimId": "raman" },
+      { "key": "hours", "label": "Hours of effective cooling", "unit": "h", "value": 6, "min": 1, "max": 24, "step": 1, "assumption": "Clear afternoon hours." }
+    ],
+    "outputs": [
+      { "key": "P", "label": "Cooling power of the roof", "unit": "W", "expr": "area * q" },
+      { "key": "E", "label": "Heat removed over the period", "unit": "kWh", "expr": "P * hours / 1000" }
+    ],
+    "conclusion": "At the conservative 2014 figure, a 20 m² roof removes about 800 W of heat for as long as the sky stays clear, with no electricity at all."
+  },
+  "relatives": [
+    { "title": "Raman et al. (2014), photonic radiative cooler", "url": "https://doi.org/10.1038/nature13883", "note": "First widely cited sub-ambient daytime cooler.", "kind": "paper" },
+    { "title": "Li et al. (2021), ultra-white BaSO₄ paint", "url": "https://doi.org/10.1021/acsami.1c02368", "note": "A paintable version of the same physics.", "kind": "paper" }
+  ],
+  "smallestExperiment": "Paint one tile with the whitest exterior paint you can buy and leave a second tile unpainted. Put both in full sun on insulating foam with a thermometer under each, shaded from direct sun, and log temperatures every 15 minutes for a clear day.",
+  "concepts": ["passive daytime radiative cooling", "barium sulfate paint cooling"],
+  "wikipedia": ["Passive_daytime_radiative_cooling"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

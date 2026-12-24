@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "dew-jar",
+  "title": "The Dew Jar",
+  "tagline": "A countertop jar that breathes desert air at night and gives back water by day.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["climate-inventions", "near-future-tools"],
+  "tags": ["water", "metal-organic frameworks", "desert", "sorbent"],
+  "problem": "Air holds water even in deserts, but ordinary dehumidifiers need humid air and a lot of electricity. Families far from pipes still carry water for hours. A jar packed with a water-loving crystal could pull moisture from dry night air and release it when the sun warms the lid.",
+  "users": ["Households in arid regions without piped water", "Remote field workers and rangers", "Science classrooms studying porous materials"],
+  "principle": "Metal-organic frameworks (MOFs) are crystals riddled with pores the size of a few molecules. Some, such as MOF-801 and MOF-303, soak up water vapour even at low humidity.\n\nAt night the jar's vents open and cool air flows over a tray of MOF, which loads with water. By day the vents close, the dark lid absorbs sunlight, the MOF warms and releases vapour, and the vapour condenses on the cooler jar walls and drips into a cup.",
+  "components": [
+    { "name": "Sorbent tray", "material": "MOF-303 or MOF-801 powder bonded to a mesh", "role": "Captures water vapour from night air" },
+    { "name": "Solar lid", "material": "Black-coated aluminium under a clear cover", "role": "Heats the sorbent by day to release the water" },
+    { "name": "Condenser wall", "material": "Thin aluminium or glass jar wall with fins", "role": "Stays cooler so vapour condenses on it" },
+    { "name": "Night vents", "material": "Hinged louvres", "role": "Open at night to let air in, close by day to trap vapour" },
+    { "name": "Collection cup", "material": "Food-grade glass", "role": "Catches the condensed water" }
+  ],
+  "steps": [
+    { "title": "Night: breathe", "text": "Vents open. Cool desert air flows over the MOF tray, which fills its pores with water vapour." },
+    { "title": "Morning: seal", "text": "Vents close, trapping the loaded sorbent inside the jar." },
+    { "title": "Day: heat", "text": "Sunlight warms the dark lid and the MOF, which releases the water as vapour." },
+    { "title": "Condense and collect", "text": "Vapour meets the cooler jar wall, condenses, and drips into the cup." }
+  ],
+  "diagrams": [
+    {
+      "id": "jar-cycle",
+      "kind": "steps",
+      "title": "A day-night cycle",
+      "caption": "Left: night intake through open vents. Right: daytime release under the solar lid and condensation on the walls.",
+      "alt": "Two side-by-side cutaways of the same jar. On the left, labelled night, louvred vents are open and blue arrows carry air over a tray of MOF crystals, which fill with water molecules. On the right, labelled day, the vents are closed, sunlight heats a black lid, red arrows show vapour leaving the MOF, and droplets form on finned walls and drip into a cup at the bottom. A caption notes that a field test yielded about 0.1 litre per kilogram of MOF per cycle.",
+      "src": "jar-cycle.svg"
+    }
+  ],
+  "claims": [
+    { "id": "kim", "text": "In 2017, a MOF-801 device harvested water using only sunlight below 1 sun; the authors report 2.8 litres per kilogram of MOF per day at relative humidity as low as 20% (not an outdoor field result).", "status": "referenced", "confidence": "high", "refs": ["kim-2017"] },
+    { "id": "atmos", "text": "Atmospheric water is a resource equivalent to roughly 10% of all fresh water in Earth's lakes.", "status": "referenced", "confidence": "high", "refs": ["kim-2017"] },
+    { "id": "fathieh", "text": "In an Arizona desert test, a prototype with up to 1.2 kg of MOF-801 produced about 100 g of water per kg of MOF per day-night cycle, using only natural cooling and sunlight; MOF-303 delivered more than twice as much.", "status": "referenced", "confidence": "high", "refs": ["fathieh-2018"] },
+    { "id": "hanikel", "text": "A rapidly cycling MOF-303 harvester produced 1.3 L/kg/day indoors at 32% humidity and 0.7 L/kg/day in the Mojave Desert at humidity as low as 10%.", "status": "referenced", "confidence": "high", "refs": ["hanikel-2019"] },
+    { "id": "mof-cost", "text": "The cost of producing MOF-303 in household quantities is unknown, and likely the deciding factor.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "water-quality", "text": "Whether harvested water picks up metal ions or linker fragments over years of cycling has not been shown in the sources above; it should be tested before drinking.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "rapid-power", "text": "The rapid-cycling yields rely on more active operation than a purely passive jar; how much of that a sun-only jar can match is unproven.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] }
+  ],
+  "references": [
+    { "id": "kim-2017", "title": "Water harvesting from air with metal-organic frameworks powered by natural sunlight", "publisher": "Science", "year": 2017, "url": "https://doi.org/10.1126/science.aam8743", "accessed": "2026-12-24" },
+    { "id": "fathieh-2018", "title": "Practical water production from desert air", "publisher": "Science Advances", "year": 2018, "url": "https://doi.org/10.1126/sciadv.aat3198", "accessed": "2026-12-24" },
+    { "id": "hanikel-2019", "title": "Rapid Cycling and Exceptional Yield in a Metal-Organic Framework Water Harvester", "publisher": "ACS Central Science", "year": 2019, "url": "https://doi.org/10.1021/acscentsci.9b00745", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Sorption harvesting from dry air has been demonstrated in deserts.", "claimIds": ["kim", "fathieh", "hanikel"] },
+    "materials": { "state": "ajar", "reason": "The MOFs exist; making them cheaply at household scale has not been shown.", "claimIds": ["mof-cost", "fathieh"] },
+    "energy": { "state": "ajar", "reason": "Passive sun-only yields are about a tenth of a litre per kilo per day; higher yields need active cycling.", "claimIds": ["fathieh", "rapid-power"] },
+    "safety": { "state": "ajar", "reason": "Water quality over long use must be tested before anyone drinks it.", "claimIds": ["water-quality"] },
+    "cost": { "state": "ajar", "reason": "Several kilograms of MOF per family is a cost nobody has quoted yet.", "claimIds": ["mof-cost"] },
+    "ethics": { "state": "open", "reason": "Water independence for households, owned by the household.", "claimIds": ["atmos"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "medium",
+  "limitations": [
+    "Passive yields are small: a family needs many kilograms of MOF.",
+    "Lab figures (2.8 L/kg/day) are not field figures (0.1 L/kg/cycle).",
+    "Dusty air may foul the sorbent."
+  ],
+  "trl": [
+    { "component": "Passive MOF-801 harvester", "level": 5, "note": "Field-tested in a desert environment.", "claimIds": ["fathieh"] },
+    { "component": "Rapid-cycling MOF-303 harvester", "level": 5, "note": "Tested indoors and in the Mojave Desert.", "claimIds": ["hanikel"] },
+    { "component": "Consumer countertop jar", "level": 2, "note": "Editorial concept.", "claimIds": ["mof-cost"] }
+  ],
+  "energyBudget": {
+    "title": "Water budget",
+    "question": "How much MOF does a household need for its drinking water?",
+    "inputs": [
+      { "key": "target", "label": "Daily drinking water wanted", "unit": "L/day", "value": 2, "min": 0.5, "max": 20, "step": 0.5, "assumption": "Roughly one person's drinking water." },
+      { "key": "y_passive", "label": "Passive field yield (MOF-801)", "unit": "L/kg/day", "value": 0.1, "claimId": "fathieh" },
+      { "key": "boost", "label": "MOF-303 advantage over MOF-801", "unit": "×", "value": 2, "min": 1, "max": 3, "step": 0.1, "claimId": "fathieh" },
+      { "key": "y_active", "label": "Rapid-cycling desert yield (MOF-303)", "unit": "L/kg/day", "value": 0.7, "claimId": "hanikel" }
+    ],
+    "outputs": [
+      { "key": "kg_passive", "label": "MOF needed, passive jar", "unit": "kg", "expr": "target / (y_passive * boost)" },
+      { "key": "kg_active", "label": "MOF needed, rapid cycling", "unit": "kg", "expr": "target / y_active" }
+    ],
+    "conclusion": "A sun-only jar needs about 10 kg of MOF per person-day of drinking water; active cycling cuts that to about 3 kg. The material's price decides everything."
+  },
+  "relatives": [
+    { "title": "Fathieh et al. (2018), desert field test", "url": "https://doi.org/10.1126/sciadv.aat3198", "note": "The honest field number for passive harvesting.", "kind": "paper" },
+    { "title": "Atmospheric water generator", "url": "https://en.wikipedia.org/wiki/Atmospheric_water_generator", "note": "Conventional, electricity-hungry machines that do the same job in humid air.", "kind": "product" }
+  ],
+  "smallestExperiment": "Use silica gel as a cheap stand-in sorbent. Weigh a tray of it at dusk, leave it outside overnight, weigh it at dawn, then heat it in a sealed jar in the sun and measure the water collected. Compare against the MOF numbers.",
+  "concepts": ["metal organic framework water harvesting", "atmospheric water harvesting desert"],
+  "wikipedia": ["Atmospheric_water_generator"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}
