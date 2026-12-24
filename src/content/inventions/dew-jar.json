@@ -32,6 +32,14 @@
       "caption": "Left: night intake through open vents. Right: daytime release under the solar lid and condensation on the walls.",
       "alt": "Two side-by-side cutaways of the same jar. On the left, labelled night, louvred vents are open and blue arrows carry air over a tray of MOF crystals, which fill with water molecules. On the right, labelled day, the vents are closed, sunlight heats a black lid, red arrows show vapour leaving the MOF, and droplets form on finned walls and drip into a cup at the bottom. A caption notes that a field test yielded about 0.1 litre per kilogram of MOF per cycle.",
       "src": "jar-cycle.svg"
+    },
+    {
+      "id": "jar-exploded",
+      "kind": "exploded",
+      "title": "Dew jar, exploded",
+      "caption": "The jar's five parts pulled apart along its axis, with a detail of MOF pores holding water. Drawn to explain, not to scale.",
+      "alt": "An exploded vertical view of the jar. From top to bottom: a black solar lid under a clear cover; a ring of hinged louvre vents; a mesh tray coated with MOF powder; the finned condenser wall of the jar; and a glass collection cup with a little water. A circular detail on the left shows a lattice of hexagonal MOF pores, each holding a water molecule, labelled water held at night.",
+      "src": "jar-exploded.svg"
     }
   ],
   "claims": [

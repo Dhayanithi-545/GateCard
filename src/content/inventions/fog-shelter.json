@@ -32,6 +32,14 @@
       "caption": "Exploded view of the shelter: mesh wall, frame, gutter, tank and tap, with the path the water takes.",
       "alt": "An exploded side view of a bus shelter. Arrows show fog blowing from the left into a mesh panel that forms the shelter's back wall. Droplets run down the mesh into a gutter along its base, then through a pipe into a covered tank under the bench. From the tank, one line feeds a planter and another feeds a push tap marked 'test and treat before drinking'. Parts are pulled apart slightly so each one is visible: mesh, frame, gutter, tank and filter, planter and tap.",
       "src": "shelter-flow.svg"
+    },
+    {
+      "id": "fog-steps",
+      "kind": "steps",
+      "title": "How the mesh collects water",
+      "caption": "Four steps from fog to stored water. The mesh detail is magnified and not to scale.",
+      "alt": "Four numbered panels. Panel 1, fog arrives: wavy arrows carry fog droplets toward a mesh. Panel 2, droplets stick: a magnified mesh grid with droplets of different sizes caught on its fibres. Panel 3, water runs down: arrows run down the mesh into a gutter labelled gutter to tank. Panel 4, store and use: a covered tank, partly full, feeds a planter and a tap.",
+      "src": "fog-steps.svg"
     }
   ],
   "claims": [
