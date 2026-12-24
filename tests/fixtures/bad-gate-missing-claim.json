@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "fog-shelter",
+  "title": "The Fog Shelter",
+  "tagline": "A bus shelter whose back wall combs drinking water out of the morning fog.",
+  "status": "editorial-demo",
+  "authors": [
+    {
+      "name": "GateCard editorial desk",
+      "handle": "gatecard-editorial"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "collections": [
+    "climate-inventions",
+    "ideas-worth-prototyping"
+  ],
+  "tags": [
+    "water",
+    "fog",
+    "street furniture",
+    "passive"
+  ],
+  "problem": "Coastal and hillside towns in arid regions can be foggy for months yet short of water. Fog nets already work on remote ridges. Could ordinary street furniture do the same job where people actually wait?",
+  "users": [
+    "People waiting for buses in foggy, dry towns",
+    "Street gardeners and municipal planters",
+    "Schools running water-science projects"
+  ],
+  "principle": "Fog is a cloud of droplets too small to fall as rain. When wind pushes fog through a fine mesh, droplets hit the fibres, merge, and run down into a gutter. No power is needed: the wind does the work.\n\nThe shelter's back wall is a tensioned mesh panel facing the prevailing fog wind. A gutter feeds a covered tank, which supplies a planter and, after testing and treatment, a tap.",
+  "components": [
+    {
+      "name": "Mesh panel",
+      "material": "Polyolefin shade mesh (or coated mesh)",
+      "role": "Catches fog droplets from the wind"
+    },
+    {
+      "name": "Frame",
+      "material": "Galvanised steel",
+      "role": "Holds the mesh taut and supports the roof"
+    },
+    {
+      "name": "Gutter",
+      "material": "Folded aluminium",
+      "role": "Collects water running off the mesh"
+    },
+    {
+      "name": "Covered tank with filter",
+      "material": "Food-grade plastic, sand or cartridge filter",
+      "role": "Stores water and keeps out debris and light"
+    },
+    {
+      "name": "Planter and tap",
+      "material": "Concrete planter, push tap",
+      "role": "Uses the water: irrigation first, drinking only after testing"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fog arrives",
+      "text": "Wind carries fog droplets toward the shelter's back wall."
+    },
+    {
+      "title": "Droplets stick",
+      "text": "Droplets strike the mesh fibres and merge into larger drops."
+    },
+    {
+      "title": "Water runs down",
+      "text": "Gravity pulls the drops down the mesh into the gutter."
+    },
+    {
+      "title": "Store and use",
+      "text": "The tank fills; the planter drinks first, and a tested, treated tap can follow."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "shelter-flow",
+      "kind": "exploded",
+      "title": "Fog to tap",
+      "caption": "Exploded view of the shelter: mesh wall, frame, gutter, tank and tap, with the path the water takes.",
+      "alt": "An exploded side view of a bus shelter. Arrows show fog blowing from the left into a mesh panel that forms the shelter's back wall. Droplets run down the mesh into a gutter along its base, then through a pipe into a covered tank under the bench. From the tank, one line feeds a planter and another feeds a push tap marked 'test and treat before drinking'. Parts are pulled apart slightly so each one is visible: mesh, frame, gutter, tank and filter, planter and tap.",
+      "src": "shelter-flow.svg"
+    },
+    {
+      "id": "fog-steps",
+      "kind": "steps",
+      "title": "How the mesh collects water",
+      "caption": "Four steps from fog to stored water. The mesh detail is magnified and not to scale.",
+      "alt": "Four numbered panels. Panel 1, fog arrives: wavy arrows carry fog droplets toward a mesh. Panel 2, droplets stick: a magnified mesh grid with droplets of different sizes caught on its fibres. Panel 3, water runs down: arrows run down the mesh into a gutter labelled gutter to tank. Panel 4, store and use: a covered tank, partly full, feeds a planter and a tap.",
+      "src": "fog-steps.svg"
+    }
+  ],
+  "claims": [
+    {
+      "id": "yield",
+      "text": "Fog-collection rates vary dramatically from site to site, but yearly averages of 3 to 10 litres per square metre of mesh per day are typical of operational projects.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "klemm-2012"
+      ]
+    },
+    {
+      "id": "chungungo",
+      "text": "In northern Chile, fog collectors tested on El Tofo mountain were expanded to 94 nylon mesh collectors to supply water to the roughly 300 inhabitants of Chungungo.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "wiki-fog"
+      ]
+    },
+    {
+      "id": "chungungo-fail",
+      "text": "The same account describes the apparent failure of the Chungungo project, a reminder that upkeep and community ownership matter as much as mesh.",
+      "status": "referenced",
+      "confidence": "medium",
+      "refs": [
+        "wiki-fog"
+      ]
+    },
+    {
+      "id": "mit-mesh",
+      "text": "MIT researchers showed that mesh wettability, wire radius and spacing govern fog capture, and demonstrated a five-fold improvement in collection efficiency over conventional polyolefin mesh.",
+      "status": "referenced",
+      "confidence": "high",
+      "refs": [
+        "park-2013"
+      ]
+    },
+    {
+      "id": "first-1969",
+      "text": "The first recorded fog-collection project, in South Africa in 1969, averaged 11 litres per day from two 100 m² fences.",
+      "status": "referenced",
+      "confidence": "medium",
+      "refs": [
+        "wiki-fog"
+      ]
+    },
+    {
+      "id": "urban-site",
+      "text": "A street-level shelter is lower and more sheltered than a ridge-top collector and may catch far less fog; each site must be measured before building.",
+      "status": "unverified-hypothesis",
+      "confidence": "medium",
+      "refs": []
+    },
+    {
+      "id": "hygiene",
+      "text": "Fog water in cities may carry pollutants and microbes, so drinking use requires testing and treatment; irrigation is the safe first use.",
+      "status": "unverified-hypothesis",
+      "confidence": "medium",
+      "refs": []
+    },
+    {
+      "id": "parts-cheap",
+      "text": "Mesh, a steel frame, a gutter and a tank are ordinary, inexpensive street-furniture parts.",
+      "status": "unverified-hypothesis",
+      "confidence": "high",
+      "refs": []
+    }
+  ],
+  "references": [
+    {
+      "id": "klemm-2012",
+      "title": "Fog as a Fresh-Water Resource: Overview and Perspectives",
+      "publisher": "AMBIO 41(3), 221–234",
+      "year": 2012,
+      "url": "https://doi.org/10.1007/s13280-012-0247-8",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "wiki-fog",
+      "title": "Fog collection",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fog_collection",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "park-2013",
+      "title": "Optimal Design of Permeable Fiber Network Structures for Fog Harvesting",
+      "publisher": "Langmuir 29(43), 13269–13277",
+      "year": 2013,
+      "url": "https://doi.org/10.1021/la402409f",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "gates": {
+    "physics": {
+      "state": "open",
+      "reason": "Fog capture on mesh is well understood and measured.",
+      "claimIds": [
+        "no-such-claim"
+      ]
+    },
+    "materials": {
+      "state": "open",
+      "reason": "Shade mesh, steel and plastic tanks are off the shelf; better coated meshes exist in the lab.",
+      "claimIds": [
+        "mit-mesh",
+        "parts-cheap"
+      ]
+    },
+    "energy": {
+      "state": "open",
+      "reason": "Entirely passive: the wind delivers the fog.",
+      "claimIds": [
+        "yield"
+      ]
+    },
+    "safety": {
+      "state": "ajar",
+      "reason": "Safe for plants at once; safe to drink only with testing and treatment.",
+      "claimIds": [
+        "hygiene"
+      ]
+    },
+    "cost": {
+      "state": "ajar",
+      "reason": "Cheap to build, but earlier fog projects faltered on maintenance and ownership.",
+      "claimIds": [
+        "chungungo-fail",
+        "parts-cheap"
+      ]
+    },
+    "ethics": {
+      "state": "open",
+      "reason": "A free public water point in a shared space.",
+      "claimIds": [
+        "chungungo"
+      ]
+    }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "low",
+  "limitations": [
+    "Only works where fog is frequent and windy; most cities are not candidates.",
+    "Street-level yields are unmeasured and may be far below ridge-top figures.",
+    "Mesh needs cleaning and re-tensioning; untended nets sag and tear."
+  ],
+  "trl": [
+    {
+      "component": "Ridge-top fog nets",
+      "level": 9,
+      "note": "Operational projects exist with years of yield data.",
+      "claimIds": [
+        "yield",
+        "chungungo"
+      ]
+    },
+    {
+      "component": "Coated high-efficiency mesh",
+      "level": 4,
+      "note": "Validated in the laboratory.",
+      "claimIds": [
+        "mit-mesh"
+      ]
+    },
+    {
+      "component": "Bus-shelter integration",
+      "level": 2,
+      "note": "Editorial concept; no prototype known to us.",
+      "claimIds": [
+        "urban-site"
+      ]
+    }
+  ],
+  "energyBudget": {
+    "title": "Water budget",
+    "question": "How much water could one shelter wall collect on a foggy day?",
+    "inputs": [
+      {
+        "key": "area",
+        "label": "Mesh area of the back wall",
+        "unit": "m²",
+        "value": 6,
+        "min": 1,
+        "max": 20,
+        "step": 0.5,
+        "assumption": "A 3 m × 2 m back wall."
+      },
+      {
+        "key": "rate",
+        "label": "Collection rate at a good fog site",
+        "unit": "L/m²/day",
+        "value": 3,
+        "min": 1,
+        "max": 10,
+        "step": 0.5,
+        "claimId": "yield"
+      },
+      {
+        "key": "site",
+        "label": "Street-level penalty",
+        "unit": "fraction",
+        "value": 0.3,
+        "min": 0.05,
+        "max": 1,
+        "step": 0.05,
+        "assumption": "Guess: a street shelter catches 30% of a ridge-top net. Measure it."
+      },
+      {
+        "key": "cup",
+        "label": "Cup size",
+        "unit": "L",
+        "value": 0.25,
+        "assumption": "A standard cup."
+      }
+    ],
+    "outputs": [
+      {
+        "key": "litres",
+        "label": "Water per foggy day",
+        "unit": "L",
+        "expr": "area * rate * site"
+      },
+      {
+        "key": "cups",
+        "label": "Cups per foggy day",
+        "unit": "cups",
+        "expr": "litres / cup",
+        "digits": 2
+      }
+    ],
+    "conclusion": "Even with a harsh street-level penalty, one wall gives a few litres a day: plenty for a planter, a modest top-up for a tap."
+  },
+  "art": {
+    "palette": {
+      "bg": "#e6edf0",
+      "ink": "#23343b",
+      "accent": "#3d8fb0",
+      "accent2": "#7f9f82"
+    },
+    "motif": "fog",
+    "layout": "specimen",
+    "pattern": "pattern.svg",
+    "hero": "hero.svg"
+  },
+  "relatives": [
+    {
+      "title": "El Tofo and Chungungo fog collectors, Chile",
+      "url": "https://en.wikipedia.org/wiki/Fog_collection",
+      "note": "A well-documented large fog-water project, including what went wrong.",
+      "kind": "project"
+    },
+    {
+      "title": "Park et al. (2013), mesh design for fog harvesting",
+      "url": "https://doi.org/10.1021/la402409f",
+      "note": "How to design a better mesh.",
+      "kind": "paper"
+    }
+  ],
+  "smallestExperiment": "Hang a 1 m² sheet of shade mesh at a candidate bus stop with a gutter and a measuring jug. Log litres every morning for a foggy month. That single number decides whether the shelter is worth building.",
+  "concepts": [
+    "fog harvesting mesh",
+    "fog water collection"
+  ],
+  "wikipedia": [
+    "Fog_collection"
+  ],
+  "lineage": {},
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "summary": "First editorial version."
+    }
+  ],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

@@ -9,10 +9,11 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "test:all": "npm run test && npm run build && npm run test:e2e"
+    "test:guard": "node scripts/check-build-guard.mjs",
+    "test:all": "npm test && npm run build && npm run test:e2e",
+    "supabase:sql": "node scripts/build-supabase-sql.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
@@ -38,5 +39,8 @@
     "jsdom": "^31.3.0",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
