@@ -1,0 +1,15 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Editor from '../../../islands/Editor';
+import { href } from '../../../lib/config';
+---
+<Base title="Remix studio" description="Draft or remix a GateCard with a live preview." section="studio" noindex>
+  <section class="section" style="padding-top:var(--sp-6)">
+    <div class="wrap">
+      <ol class="breadcrumb"><li><a href={href('studio/')}>Studio</a></li><li aria-current="page">Editor</li></ol>
+      <h1 style="font-size:var(--fs-xl)">Remix studio</h1>
+      <noscript><p class="notice">The editor needs JavaScript. You can still propose an idea with the <a href="https://github.com/Dhayanithi-545/GateCard/issues/new/choose">GitHub issue forms</a>.</p></noscript>
+      <Editor client:only="react" />
+    </div>
+  </section>
+</Base>

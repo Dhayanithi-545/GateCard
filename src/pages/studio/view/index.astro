@@ -1,0 +1,14 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DraftView from '../../../islands/DraftView';
+import { href } from '../../../lib/config';
+---
+<Base title="Draft card" description="A GateCard draft that has not been reviewed by the curators." section="studio" noindex>
+  <section class="section" style="padding-top:var(--sp-6)">
+    <div class="wrap">
+      <ol class="breadcrumb"><li><a href={href('studio/')}>Studio</a></li><li aria-current="page">Draft</li></ol>
+      <noscript><p class="notice">Drafts live in your browser, so viewing one needs JavaScript.</p></noscript>
+      <DraftView client:only="react" />
+    </div>
+  </section>
+</Base>

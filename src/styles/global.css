@@ -509,3 +509,6 @@ mark { background: var(--c-ajar-wash); color: inherit; border-radius: 2px; paddi
 }
 .tile-face.tile-front { position: relative; min-height: 25rem; height: 100%; }
 .tile { min-height: 0; }
+.gate-rail { list-style: none; padding: 0; margin: 0; }
+.icon-btn.menu-toggle { display: none; }
+@media (max-width: 860px) { .icon-btn.menu-toggle { display: inline-grid; margin-left: auto; } }

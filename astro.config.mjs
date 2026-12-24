@@ -56,6 +56,8 @@ export default defineConfig({
   output: 'static',
   integrations: [react()],
   build: { inlineStylesheets: 'never' },
+  // Never inline fonts or images as data: URIs (the CSP allows fonts from 'self' only).
+  vite: { build: { assetsInlineLimit: 0 } },
   security: {
     csp: {
       algorithm: 'SHA-256',

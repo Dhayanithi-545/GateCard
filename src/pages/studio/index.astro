@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import StudioHome from '../../islands/StudioHome';
+---
+<Base title="Your studio" description="Your drafts, remixes and collections. Saved in your browser; export any time." section="studio" noindex>
+  <section class="section">
+    <div class="wrap">
+      <h1>Your studio</h1>
+      <p class="muted measure" style="font-size:var(--fs-lg)">Drafts, remixes and the cards you collected. Nothing here is public until you propose it.</p>
+      <noscript><p class="notice">The studio needs JavaScript because your work is stored in this browser. Every museum page works without it.</p></noscript>
+      <div style="margin-top:var(--sp-6)"><StudioHome client:only="react" /></div>
+    </div>
+  </section>
+</Base>
