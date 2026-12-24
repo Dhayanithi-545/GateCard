@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="overbalanced-wheel-hero-t overbalanced-wheel-hero-d" data-card="overbalanced-wheel">
+<title id="overbalanced-wheel-hero-t">Overbalanced Wheel: forever (until friction)</title>
+<desc id="overbalanced-wheel-hero-d">A grand wheel with hinged weights flopping out on one side and folding in on the other, on a wooden stand. A banner reads perpetual motion with the word perpetual crossed out and replaced by until friction. A hand gives the wheel its only push. A lamp on the generator looks sleepy and dim.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<path class="hv" d="M60 430H740"/>
+<g id="overbalanced-wheel-part-rim-and-hub" class="part" data-part="Rim and hub"><circle class="hv" cx="330" cy="250" r="130"/><path class="th" d="M330 250L421.9 158.1M330 250L460.0 250.0M330 250L421.9 341.9M330 250L330.0 380.0M330 250L238.1 341.9M330 250L200.0 250.0M330 250L238.1 158.1M330 250L330.0 120.0"/><circle class="hv fp" cx="330" cy="250" r="16"/></g>
+<g id="overbalanced-wheel-part-hinged-arms-with-end-weights" class="part" data-part="Hinged arms with end weights"><path class="ln" d="M421.9 158.1L451.3 128.7"/><circle class="hv fm" cx="451.3" cy="128.7" r="11"/><path class="ln" d="M460.0 250.0L501.6 250.0"/><circle class="hv fm" cx="501.6" cy="250" r="11"/><path class="ln" d="M421.9 341.9L451.3 371.3"/><circle class="hv fm" cx="451.3" cy="371.3" r="11"/><path class="ln" d="M330.0 380.0L350.1 311.8"/><circle class="hv fm" cx="350.1" cy="311.8" r="11"/><path class="ln" d="M238.1 341.9L300.5 307.9"/><circle class="hv fm" cx="300.5" cy="307.9" r="11"/><path class="ln" d="M200.0 250.0L268.2 270.1"/><circle class="hv fm" cx="268.2" cy="270.1" r="11"/><path class="ln" d="M238.1 158.1L272.1 220.5"/><circle class="hv fm" cx="272.1" cy="220.5" r="11"/><path class="ln" d="M330.0 120.0L309.9 188.2"/><circle class="hv fm" cx="309.9" cy="188.2" r="11"/></g>
+<g id="overbalanced-wheel-part-axle-bearings" class="part" data-part="Axle bearings"><circle class="ln fm" cx="330" cy="250" r="6"/><path class="hv" d="M260 430L330 250L400 430"/></g>
+<path class="hv acc" d="M150 110A200 200 0 0 1 250 70"/><path class="hv acc" d="M240 74L254 69M248.9 73.8L254 69L247 68.5"/><text class="lb ta" x="110" y="104">one push</text>
+<g id="overbalanced-wheel-part-small-generator" class="part" data-part="Small generator"><path class="th" d="M330 234L560 352M330 266L560 388"/><rect class="hv fm" x="540" y="346" width="70" height="48" rx="6"/></g>
+<g id="overbalanced-wheel-part-lamp" class="part" data-part="Lamp"><path class="ln" d="M610 370h40"/><circle class="hv fp" cx="674" cy="360" r="22"/><path class="ln" d="M664 382v12h20v-12"/><path class="ln" d="M664 356q4 4 8 0M676 356q4 4 8 0"/><path class="ln" d="M668 368q6 -3 12 0"/><text class="sm mt" x="674" y="420" text-anchor="middle">zzz…</text></g>
+<path class="hv fp" d="M470 70h270l-16 22l16 22H470l16-22z"/><text class="lb" x="605" y="90" text-anchor="middle">PERPETUAL MOTION</text><path class="hv acc" d="M532 86h84"/><text class="hd ta" x="560" y="136" text-anchor="middle">until friction</text>
+</svg>

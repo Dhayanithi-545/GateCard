@@ -86,6 +86,7 @@
     ],
     "conclusion": "About 16,600 steps per charge: more than a year of household traffic. At a station entrance with 20,000 steps a day, it is under a day. The idea works where crowds are, not at your door."
   },
+  "art": {"palette":{"bg":"#fff5d6","ink":"#222222","accent":"#e4572e","accent2":"#2a9d8f"},"motif":"footprints","layout":"comic","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Pavegen footstep tiles", "url": "https://www.imeche.org/news/news-article/energy-underfoot", "note": "Commercial flywheel tiles, used mostly for public engagement in busy spaces.", "kind": "product" },
     { "title": "Partridge and Bucknall (2016)", "url": "https://doi.org/10.1080/23311916.2016.1215203", "note": "What walking can and cannot give.", "kind": "paper" }

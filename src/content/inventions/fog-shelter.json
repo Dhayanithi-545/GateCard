@@ -92,6 +92,7 @@
     ],
     "conclusion": "Even with a harsh street-level penalty, one wall gives a few litres a day: plenty for a planter, a modest top-up for a tap."
   },
+  "art": {"palette":{"bg":"#e6edf0","ink":"#23343b","accent":"#3d8fb0","accent2":"#7f9f82"},"motif":"fog","layout":"specimen","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "El Tofo and Chungungo fog collectors, Chile", "url": "https://en.wikipedia.org/wiki/Fog_collection", "note": "A well-documented large fog-water project, including what went wrong.", "kind": "project" },
     { "title": "Park et al. (2013), mesh design for fog harvesting", "url": "https://doi.org/10.1021/la402409f", "note": "How to design a better mesh.", "kind": "paper" }

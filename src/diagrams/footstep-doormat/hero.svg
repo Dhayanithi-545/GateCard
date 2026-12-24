@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="footstep-doormat-hero-t footstep-doormat-hero-d" data-card="footstep-doormat">
+<title id="footstep-doormat-hero-t">Footstep Doormat: one step, a tiny charge</title>
+<desc id="footstep-doormat-hero-d">A comic front door with a welcome mat. A big shoe stamps on the mat with motion lines. A cable runs from the mat to a phone whose battery shows a thin sliver; a speech bubble from the phone says plus 0.01 percent, only about 10,000 steps to go.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<path class="hv" d="M20 430H780"/>
+<rect class="hv ft" x="300" y="70" width="200" height="330"/><rect class="ln" x="320" y="90" width="160" height="120"/><rect class="ln" x="320" y="230" width="160" height="150"/><circle class="ln fm" cx="470" cy="250" r="7"/>
+<g id="footstep-doormat-part-sprung-top-plate" class="part" data-part="Sprung top plate"><path class="hv fm" d="M250 404h300l30 26H220z"/><text class="lb" x="400" y="422" text-anchor="middle">WELCOME</text><path class="ln" d="M232 432l8 -6M560 432l-8 -6"/></g>
+<path class="hv fp" d="M360 330q-30 0-30 24v20q0 10 14 10h86q18 0 18-14q0-12-24-16l-30-6q-6-18-34-18z"/><path class="ln" d="M334 384h98"/><path class="ln acc" d="M320 300l-10-14M350 296l0-18M380 300l10-14"/><text class="hd ta" x="400" y="300">STOMP!</text>
+<g id="footstep-doormat-part-buffer-battery-and-usb-port" class="part" data-part="Buffer battery and USB port"><rect class="ln fm" x="552" y="414" width="14" height="8"/><path class="ln" d="M566 418q60 0 80-40t30-40"/></g>
+<rect class="hv fp" x="660" y="300" width="56" height="96" rx="8"/><rect class="ln" x="672" y="316" width="32" height="54"/><rect class="facc" x="674" y="362" width="28" height="6"/><path class="ln" d="M682 312h12"/><circle class="fs" cx="683.5" cy="342.2" r="1.4"/><circle class="fs" cx="692.5" cy="342.2" r="1.4"/><circle class="ln" cx="688" cy="349.4" r="2.3"/>
+<path class="hv fp" d="M600 150h170v80h-110l-20 26l-2-26h-38z"/><text class="hd ta" x="612" y="176">+0.01 % !</text><text class="sm" x="612" y="198">only ~10 000</text><text class="sm" x="612" y="214">steps to go…</text>
+<text class="lb" x="40" y="60">1 step ≈ 1–5 J</text><text class="sm mt" x="40" y="78">a phone ≈ 50 000 J</text>
+</svg>

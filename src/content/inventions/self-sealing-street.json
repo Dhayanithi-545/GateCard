@@ -77,6 +77,7 @@
     { "component": "Bacteria-based self-healing concrete", "level": 7, "note": "Full-scale demonstrator projects evaluated.", "claimIds": ["demonstrators"] },
     { "component": "Self-sealing road slabs and kerbs", "level": 3, "note": "Editorial estimate: same agent, new setting.", "claimIds": ["asphalt"] }
   ],
+  "art": {"palette":{"bg":"#ecebe5","ink":"#2b2b2b","accent":"#c9970f","accent2":"#5f8a6a"},"motif":"pellets","layout":"blueprint","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "TU Delft bio-concrete", "url": "https://www.epo.org/en/news-events/press-centre/press-release/2015/451642", "note": "Henk Jonkers' self-healing concrete, European Inventor Award finalist.", "kind": "product" },
     { "title": "Mors and Jonkers (2020), demonstrator projects", "url": "https://doi.org/10.21809/rilemtechlett.2019.93", "note": "How the approach performed outside the lab.", "kind": "paper" }

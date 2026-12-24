@@ -85,6 +85,7 @@
     ],
     "conclusion": "About 200 billion years at 100 Gbit/s: over ten times the age of the universe, for one commute, before anyone builds a scanner."
   },
+  "art": {"palette":{"bg":"#0f1a20","ink":"#d8fff6","accent":"#00c9a7","accent2":"#ff4fa3"},"motif":"photons","layout":"blueprint","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Bouwmeester et al. (1997)", "url": "https://doi.org/10.1038/37539", "note": "Among the first experimental quantum teleportations.", "kind": "paper" },
     { "title": "Micius ground-to-satellite teleportation (2017)", "url": "https://doi.org/10.1038/nature23675", "note": "The long-distance record for photon states at the time.", "kind": "paper" }

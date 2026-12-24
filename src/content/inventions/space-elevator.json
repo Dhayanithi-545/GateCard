@@ -341,6 +341,7 @@
     ],
     "conclusion": "Metals miss by a factor of about 300. The best lab bundles get within reach, but only over centimetres, and the ribbon needs tens of thousands of kilometres with no weak spot."
   },
+  "art": {"palette":{"bg":"#080c1c","ink":"#dfe7ff","accent":"#ff6b4a","accent2":"#8fa8ff"},"motif":"orbits","layout":"exploded","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     {
       "title": "Edwards NIAC study (2000)",

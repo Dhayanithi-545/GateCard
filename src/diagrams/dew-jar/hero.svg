@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="dew-jar-hero-t dew-jar-hero-d" data-card="dew-jar">
+<title id="dew-jar-hero-t">Dew Jar: a jar on the windowsill that drinks the desert night</title>
+<desc id="dew-jar-hero-d">A window at dawn looking out over desert dunes as the sun rises and the last stars fade. On the sill sits the dew jar: a dark solar lid, finned walls, a tray of crystals and a cup holding a smiling water droplet. A small cactus in a pot keeps it company.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<rect class="hv" x="140" y="50" width="520" height="340"/><path class="ln" d="M400 50V390M140 220H660"/>
+<path class="ln ft" d="M142 330q80-40 174-10V388H142Z"/><path class="ln ft" d="M444 318q120-20 214-18V388H444Z"/>
+<path class="hv sun" d="M180 318a46 46 0 0 1 92 -6"/><path class="ln sun" d="M177.5 290.0L163.6 282.0"/><path class="ln sun" d="M198.0 269.5L190.0 255.6"/><path class="ln sun" d="M226.0 262.0L226.0 246.0"/><path class="ln sun" d="M254.0 269.5L262.0 255.6"/><path class="ln sun" d="M274.5 290.0L288.4 282.0"/>
+<path class="ln sun" d="M200 85Q200 90 205 90Q200 90 200 95Q200 90 195 90Q200 90 200 85Z"/><path class="ln sun" d="M290 127Q290 130 293 130Q290 130 290 133Q290 130 287 130Q290 130 290 127Z"/><path class="ln sun" d="M470 76Q470 80 474 80Q470 80 470 84Q470 80 466 80Q470 80 470 76Z"/><path class="ln sun" d="M350 67Q350 70 353 70Q350 70 350 73Q350 70 347 70Q350 70 350 67Z"/>
+<rect class="hv fm" x="90" y="390" width="620" height="22"/>
+<g id="dew-jar-part-solar-lid" class="part" data-part="Solar lid"><rect class="hv fm" x="318" y="214" width="124" height="16"/></g><path class="ln sun" d="M250 250L314 224M309.2 229.1L314 224L307 223.8"/><path class="ln sun" d="M270 270L316 236M312.6 242.1L316 236L309.2 237.5"/>
+<g id="dew-jar-part-condenser-wall" class="part" data-part="Condenser wall"><path class="hv" d="M330 230V378q0 12 12 12h76q12 0 12-12V230"/><path class="ln" d="M330 250h-10M430 250h10M330 270h-10M430 270h10M330 290h-10M430 290h10M330 310h-10M430 310h10M330 330h-10M430 330h10M330 350h-10M430 350h10"/></g>
+<g id="dew-jar-part-night-vents" class="part" data-part="Night vents"><path class="ln" d="M330 238l-10 8M330 250l-10 8M430 238l10 8M430 250l10 8"/></g>
+<g id="dew-jar-part-sorbent-tray" class="part" data-part="Sorbent tray"><rect class="ln" x="342" y="272" width="76" height="8"/><circle class="fs" cx="367.8" cy="265.5" r="1.4"/><circle class="fs" cx="411.2" cy="266.7" r="1.4"/><circle class="fs" cx="391.4" cy="265.8" r="1.4"/><circle class="fs" cx="413.3" cy="267" r="1.4"/><circle class="fs" cx="371.1" cy="267.4" r="1.4"/><circle class="fs" cx="412.4" cy="269" r="1.4"/><circle class="fs" cx="370.1" cy="268.4" r="1.4"/><circle class="fs" cx="394.3" cy="264.1" r="1.4"/><circle class="fs" cx="408.8" cy="269.1" r="1.4"/><circle class="fs" cx="406.2" cy="265.1" r="1.4"/><circle class="fs" cx="360.9" cy="266.2" r="1.4"/><circle class="fs" cx="404.4" cy="268.4" r="1.4"/><circle class="fs" cx="401.7" cy="266.4" r="1.4"/><circle class="fs" cx="366.8" cy="269.1" r="1.4"/></g>
+<g id="dew-jar-part-collection-cup" class="part" data-part="Collection cup"><path class="ln" d="M356 320h48l-5 62h-38z"/><rect class="fwt" x="362" y="352" width="36" height="28"/></g>
+<path class="ln wat" d="M380 330c7 9 7 16 0 18c-7-2-7-9 0-18z"/><circle class="fs" cx="377.5" cy="341" r="0.8"/><circle class="fs" cx="382.5" cy="341" r="0.8"/><path class="ln" d="M377.5 344q2.5 2.5 5 0"/>
+<path class="hv" d="M560 390v-30h40v30"/><path class="hv" d="M580 360v-52a10 10 0 0 1 20 0v20M580 330h-12v-16"/><path class="th" d="M586 320h4M586 340h4"/>
+<text class="lb" x="420" y="120">NIGHT AIR IN,</text><text class="lb" x="420" y="136">WATER OUT BY DAY</text>
+</svg>

@@ -91,6 +91,7 @@
     ],
     "conclusion": "About 19 Wh of pedalling per load. Skipping the hot water removes the 80 to 90% of a washer's energy that legs could never supply."
   },
+  "art": {"palette":{"bg":"#e8f5f1","ink":"#1d3b38","accent":"#ee8a24","accent2":"#2a8fbd"},"motif":"bubbles","layout":"comic","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "GiraDora (2012)", "url": "https://newatlas.com/giradora-pedail-power-washer/23548/", "note": "Foot-pedal washer and spin dryer designed for Peru.", "kind": "prototype" },
     { "title": "Yirego Drumi (2015)", "url": "https://newatlas.com/yirego-drumi-foot-powered-washer/37586", "note": "A compact foot-powered washer.", "kind": "product" }

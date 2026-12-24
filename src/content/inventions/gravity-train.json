@@ -101,6 +101,7 @@
     ],
     "conclusion": "The trip time never changes, but the depth grows fast: 1,000 km already means about 20 km down, beyond the 12.3 km record borehole."
   },
+  "art": {"palette":{"bg":"#1b1626","ink":"#f2e6d8","accent":"#e07a3f","accent2":"#8a6fc2"},"motif":"chords","layout":"timeline","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Kola Superdeep Borehole", "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole", "note": "The deepest hole humans have drilled, and why it stopped.", "kind": "history" },
     { "title": "Cooper, 'Through the Earth in Forty Minutes' (1966)", "url": "https://doi.org/10.1119/1.1972773", "note": "The paper that put the gravity train back in physics classrooms.", "kind": "paper" },

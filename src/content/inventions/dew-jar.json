@@ -91,6 +91,7 @@
     ],
     "conclusion": "A sun-only jar needs about 10 kg of MOF per person-day of drinking water; active cycling cuts that to about 3 kg. The material's price decides everything."
   },
+  "art": {"palette":{"bg":"#f6efe3","ink":"#3a2f25","accent":"#2f8fb5","accent2":"#d9993a"},"motif":"droplets","layout":"specimen","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Fathieh et al. (2018), desert field test", "url": "https://doi.org/10.1126/sciadv.aat3198", "note": "The honest field number for passive harvesting.", "kind": "paper" },
     { "title": "Atmospheric water generator", "url": "https://en.wikipedia.org/wiki/Atmospheric_water_generator", "note": "Conventional, electricity-hungry machines that do the same job in humid air.", "kind": "product" }

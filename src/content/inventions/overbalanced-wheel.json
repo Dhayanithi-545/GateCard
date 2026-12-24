@@ -97,6 +97,7 @@
     ],
     "conclusion": "A brisk spin stores about 40 joules: roughly a dozen seconds of a small lamp, before friction takes its share. The hinged weights add nothing over a full turn, because gravity's work around a closed loop is zero."
   },
+  "art": {"palette":{"bg":"#f3e9d2","ink":"#3b2a1a","accent":"#b5452b","accent2":"#c8922f"},"motif":"gears","layout":"poster","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Bhāskara's wheel (c. 1150)", "url": "https://en.wikipedia.org/wiki/Bh%C4%81skara%27s_wheel", "note": "An early recorded design of the same idea, using mercury instead of hinged weights.", "kind": "history" },
     { "title": "Redheffer's generator (1812 to 1813)", "url": "https://en.wikipedia.org/wiki/History_of_perpetual_motion_machines", "note": "A public 'perpetual motion' exhibit that turned out to be crank-driven from an attic.", "kind": "history" },

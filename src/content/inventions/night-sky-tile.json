@@ -83,6 +83,7 @@
     ],
     "conclusion": "At the conservative 2014 figure, a 20 m² roof removes about 800 W of heat for as long as the sky stays clear, with no electricity at all."
   },
+  "art": {"palette":{"bg":"#0e1630","ink":"#e6ecff","accent":"#ffb347","accent2":"#7fc8ff"},"motif":"stars","layout":"poster","pattern":"pattern.svg","hero":"hero.svg"},
   "relatives": [
     { "title": "Raman et al. (2014), photonic radiative cooler", "url": "https://doi.org/10.1038/nature13883", "note": "First widely cited sub-ambient daytime cooler.", "kind": "paper" },
     { "title": "Li et al. (2021), ultra-white BaSO₄ paint", "url": "https://doi.org/10.1021/acsami.1c02368", "note": "A paintable version of the same physics.", "kind": "paper" }

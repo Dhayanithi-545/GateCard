@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="gravity-train-hero-t gravity-train-hero-d" data-card="gravity-train">
+<title id="gravity-train-hero-t">Gravity Train: falling to the next city</title>
+<desc id="gravity-train-hero-d">A cartoon Earth with continents. A straight tunnel cuts across just under the surface between two little cities, and a capsule train full of smiling passengers whooshes along it. A stopwatch bubble reads 42 minutes. Stars dot the background.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}</style>
+
+<path class="ln sun" d="M80 75Q80 80 85 80Q80 80 80 85Q80 80 75 80Q80 80 80 75Z"/><path class="ln sun" d="M700 64Q700 70 706 70Q700 70 700 76Q700 70 694 70Q700 70 700 64Z"/><path class="ln sun" d="M640 157Q640 160 643 160Q640 160 640 163Q640 160 637 160Q640 160 640 157Z"/><path class="ln sun" d="M130 197Q130 200 133 200Q130 200 130 203Q130 200 127 200Q130 200 130 197Z"/><path class="ln sun" d="M730 396Q730 400 734 400Q730 400 730 404Q730 400 726 400Q730 400 730 396Z"/><path class="ln sun" d="M60 416Q60 420 64 420Q60 420 60 424Q60 420 56 420Q60 420 60 416Z"/>
+<circle class="hv ft" cx="400" cy="300" r="170"/><path class="ln fm" d="M300 200q40-30 70 0t60 20q20 40-30 50t-60-20q-40-10-40-50zM470 340q40-20 60 10t-10 50q-40 10-50-20zM290 360q30 0 30 30t-40 10z"/>
+<g id="gravity-train-part-chord-tunnel" class="part" data-part="Chord tunnel"><path class="hv" d="M260.7 196.5H539.3M260.7 208.5H539.3"/></g>
+<path class="ln" d="M248.7 196.5v-26h10v-10h10v36M541.3 196.5v-30h12v30"/>
+<g id="gravity-train-part-carriage" class="part" data-part="Carriage"><rect class="ln fp" x="346" y="197.5" width="96" height="10" rx="5"/><rect class="hv fp" x="350" y="184.5" width="90" height="26" rx="12"/><circle class="ln" cx="366" cy="196.5" r="7"/><circle class="fs" cx="363.8" cy="195.6" r="0.7"/><circle class="fs" cx="368.3" cy="195.6" r="0.7"/><path class="ln" d="M363.75 198.29200582032217q2.25 2.25 4.5 0"/><circle class="ln" cx="390" cy="196.5" r="7"/><circle class="fs" cx="387.8" cy="195.6" r="0.7"/><circle class="fs" cx="392.3" cy="195.6" r="0.7"/><path class="ln" d="M387.75 198.29200582032217q2.25 2.25 4.5 0"/><circle class="ln" cx="414" cy="196.5" r="7"/><circle class="fs" cx="411.8" cy="195.6" r="0.7"/><circle class="fs" cx="416.3" cy="195.6" r="0.7"/><path class="ln" d="M411.75 198.29200582032217q2.25 2.25 4.5 0"/></g>
+<path class="ln acc" d="M330 190.49200582032216h-30M326 202.49200582032216h-40M330 212.49200582032216h-24"/>
+<circle class="hv fp" cx="640" cy="260" r="44"/><path class="ln" d="M640 226v-14M632 212h16"/><path class="ln" d="M640 260V232M640 260l18 10"/><text class="hd" x="640" y="330" text-anchor="middle">42 MIN</text><text class="sm mt" x="640" y="346" text-anchor="middle">any chord, ideal Earth</text>
+<text class="lb" x="80" y="470">GRAVITY DOES THE DRIVING</text><text class="sm mt" x="80" y="486">tunnel depth exaggerated</text>
+</svg>
