@@ -30,6 +30,8 @@ GateCard: "The Internet of Things That Don't Exist". A museum of inventions that
 - 177996f Method, contribute, policy, feeds, community, moderation, issue forms
 - f6ebcf3 Unit and e2e tests, AI client on the final contract. This is the first green Pages deploy.
 - f28bc7b `seed_update.sql` for the 12 newer cards
+- 6eff781 Docs, e2e fixes, diagram part-selection fix (CI deploy succeeded)
+- 3b586cd Site-wide Open Graph image; 89ec283 ignore Playwright output
 
 ### Tests
 - `npm test`: 88 unit tests passing (vitest).
