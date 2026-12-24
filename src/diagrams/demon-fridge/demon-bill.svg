@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" class="gcd" role="img" aria-labelledby="demon-fridge-demon-bill-t demon-fridge-demon-bill-d" data-card="demon-fridge">
+<title id="demon-fridge-demon-bill-t">Demon Fridge: why the demon pays</title>
+<desc id="demon-fridge-demon-bill-d">Four numbered steps on a timeline: an eye watches a molecule; the door opens for a slow one; a memory tape fills with ones and zeros; an eraser wipes the tape and heat flows back, labelled at least kT ln 2 per bit. Below, history markers: Maxwell 1867, Szilard 1929, Landauer 1961, Bennett 1982 and the 2012 measurement.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="444"/>
+<text class="hd" x="30" y="44">WHY THE DEMON PAYS</text>
+<path class="hv" d="M60 200H740"/>
+<g id="demon-fridge-s1" class="step" data-step="1"><circle class="hv fa" cx="120" cy="200" r="16"/><text class="bn" x="120" y="200">1</text><path class="ln" d="M90 130q30-24 60 0q-30 24-60 0z"/><circle class="fs" cx="120" cy="130" r="5"/><text class="lb" x="88" y="250">WATCH</text></g>
+<g id="demon-fridge-s2" class="step" data-step="2"><circle class="hv fa" cx="300" cy="200" r="16"/><text class="bn" x="300" y="200">2</text><path class="hv" d="M300 100v60M300 120l-20-14"/><circle class="fwat" cx="270" cy="140" r="7"/><text class="lb" x="276" y="250">SORT</text></g>
+<g id="demon-fridge-s3" class="step" data-step="3"><circle class="hv fa" cx="480" cy="200" r="16"/><text class="bn" x="480" y="200">3</text><rect class="ln" x="440" y="110" width="80" height="40"/><text class="sm" x="448" y="135">1011001</text><text class="lb" x="446" y="250">REMEMBER</text></g>
+<g id="demon-fridge-s4" class="step" data-step="4"><circle class="hv fsun" cx="660" cy="200" r="16"/><text class="bn" x="660" y="200">4</text><rect class="ln fh" x="630" y="110" width="60" height="26" rx="4"/><path class="ln sun" d="M640 160q-8-8 0-16M660 160q-8-8 0-16M680 160q-8-8 0-16"/><text class="lb" x="620" y="250">ERASE</text><text class="sm th2" x="590" y="270">≥ kT ln 2 of heat per bit</text></g>
+<path class="ln" d="M60 360H740"/>
+<path class="th" d="M100 352v16"/><text class="lb" x="82" y="390">1867</text><text class="sm mt" x="70" y="408">Maxwell</text><path class="th" d="M250 352v16"/><text class="lb" x="232" y="390">1929</text><text class="sm mt" x="220" y="408">Szilárd</text><path class="th" d="M400 352v16"/><text class="lb" x="382" y="390">1961</text><text class="sm mt" x="370" y="408">Landauer</text><path class="th" d="M550 352v16"/><text class="lb" x="532" y="390">1982</text><text class="sm mt" x="520" y="408">Bennett</text><path class="th" d="M700 352v16"/><text class="lb" x="682" y="390">2012</text><text class="sm mt" x="670" y="408">Bérut et al.</text>
+<text class="sm mt" x="60" y="340">A CENTURY AND A HALF OF THE SAME ANSWER</text>
+</svg>

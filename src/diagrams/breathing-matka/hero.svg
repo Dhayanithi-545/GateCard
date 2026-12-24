@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="breathing-matka-hero-t breathing-matka-hero-d" data-card="breathing-matka">
+<title id="breathing-matka-hero-t">Breathing Matka: a clay pot in a sun hat</title>
+<desc id="breathing-matka-hero-d">A round, contented clay matka with a sleepy smile sits on a little slatted stand under a wide white sun hat, wearing a cosy woven jacket. Wavy lines of evaporation rise off it like it is gently sweating, a hot sun glares from the corner, and a steel tumbler under the tap fills with water that has a tiny snowflake above it.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<g id="breathing-matka-hero-sun"><circle class="ln sun" cx="700" cy="90" r="40"/><path class="ln sun" d="M752 90L770 90"/><path class="ln sun" d="M745 116L761 125"/><path class="ln sun" d="M726 135L735 151"/><path class="ln sun" d="M700 142L700 160"/><path class="ln sun" d="M674 135L665 151"/><path class="ln sun" d="M655 116L639 125"/><path class="ln sun" d="M648 90L630 90"/><path class="ln sun" d="M655 64L639 55"/><path class="ln sun" d="M674 45L665 29"/><path class="ln sun" d="M700 38L700 20"/><path class="ln sun" d="M726 45L735 29"/><path class="ln sun" d="M745 64L761 55"/><path class="ln" d="M684 84l8 4M716 84l-8 4M688 104h24"/></g>
+<g id="breathing-matka-hero-hat"><path class="hv fbg" d="M220 150Q400 70 580 150Z"/><path class="ln" d="M250 150v80M550 150v80"/></g>
+<g id="breathing-matka-hero-pot"><path class="hv fa" d="M320 220q-90 50-60 150q24 70 140 70q116 0 140-70q30-100-60-150z"/><path class="hv" d="M330 220v-26h140v26"/><path class="th" d="M280 290q120 30 240 0M270 330q130 30 260 0M276 370q124 30 248 0"/><path class="th mut" d="M300 260l-20 140M360 250l-10 180M440 250l10 180M500 260l20 140"/><path class="ln" d="M350 300q12-8 24 0M426 300q12-8 24 0"/><path class="ln" d="M380 340q20 14 40 0"/><circle class="fh" cx="340" cy="324" r="10"/><circle class="fh" cx="460" cy="324" r="10"/></g>
+<path class="hv" d="M280 440h240M300 440v30M500 440v30M300 456h200"/>
+<path class="ln wat" d="M250 260q-12-12 0-24q12-12 0-24M560 260q-12-12 0-24q12-12 0-24M230 330q-12-12 0-24q12-12 0-24M580 330q-12-12 0-24q12-12 0-24"/>
+<path class="hv" d="M520 380h40v10"/><path class="ln wat" d="M556 394v22"/><path class="hv" d="M540 420h36l-4 40h-28z"/><path class="ln wat" d="M558 404l0 0M546 400l24 0M558 392v16M550 396l16 8M566 396l-16 8"/>
+<text class="xl" x="40" y="60">STAY COOL, LITTLE POT</text>
+<text class="lb" x="40" y="470">NO PLUG. NO MOTOR. JUST SWEAT.</text>
+</svg>

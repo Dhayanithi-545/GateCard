@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "demon-fridge",
+  "title": "The Demon Fridge",
+  "tagline": "A fridge with no plug: a tiny doorkeeper lets only slow, cold molecules in. A lovely idea that physics has been politely refusing since 1867.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["useful-impossibilities"],
+  "tags": ["thermodynamics", "Maxwell's demon", "information", "entropy", "refrigeration"],
+  "problem": "Hundreds of millions of people live with unreliable electricity, and food and medicine spoil in the heat. A fridge that needed no power at all would be one of the most useful machines ever built.\n\nThe air inside and outside a fridge is a crowd of molecules moving at different speeds. Some are fast (hot), some slow (cold). What if a tiny, tireless doorkeeper simply let the slow ones in and the fast ones out?",
+  "users": ["Households without reliable power (as a thought experiment)", "Physics students meeting the second law of thermodynamics", "Anyone who has wondered why fridges must hum"],
+  "principle": "As proposed: a wall between the fridge and the kitchen holds a molecular-scale trapdoor. A sensor watches each approaching air molecule. If a slow one comes from outside, the door opens; if a fast one comes from inside, the door opens; otherwise it stays shut. Over time the inside fills with slow molecules and gets colder, with no compressor and, apparently, no energy.\n\nWhy it fails: this is Maxwell's demon, proposed by James Clerk Maxwell in 1867. To sort molecules the doorkeeper must measure them and remember what it saw. Its memory is finite, so it must eventually erase old records, and erasing information has an unavoidable minimum heat cost of k·T·ln 2 per bit (Landauer's principle). That heat, dumped into the fridge or kitchen, pays back at least the entropy the sorting removed. The second law of thermodynamics survives, and the fridge needs an energy source after all.\n\nThe kind ending: real 'demons' exist in labs, such as light-driven molecular ratchets and laser one-way walls for atoms, but every one of them is powered. The nearest working relative of the demon fridge is the ordinary humming fridge, and the nearest unpowered relative is a clay pot that sweats.",
+  "components": [
+    { "name": "Molecular trapdoor", "material": "Hypothetical frictionless door one molecule wide", "role": "Opens and shuts for individual molecules" },
+    { "name": "Speed sensor", "material": "Hypothetical detector that measures each molecule's speed", "role": "Decides which molecules may pass" },
+    { "name": "Demon memory", "material": "Any physical memory (bits)", "role": "Records each measurement; must be erased when full" },
+    { "name": "Insulated cabinet", "material": "Foam-insulated box, as in any fridge", "role": "Keeps the sorted cold air from mixing back" }
+  ],
+  "steps": [
+    { "title": "Watch", "text": "The sensor measures an approaching molecule's speed." },
+    { "title": "Sort", "text": "Slow ones from outside and fast ones from inside are let through; the rest are blocked." },
+    { "title": "Remember", "text": "Every decision is a bit written into the demon's memory." },
+    { "title": "Pay the bill", "text": "The memory fills. Erasing it costs at least k·T·ln 2 of heat per bit, which cancels the gain. The fridge was never free." }
+  ],
+  "diagrams": [
+    {
+      "id": "demon-door",
+      "kind": "labelled",
+      "title": "The doorkeeper at work",
+      "caption": "Cabinet, trapdoor, sensor and memory. Fast molecules are drawn with long tails, slow ones with short tails.",
+      "alt": "A cutaway of a fridge wall. On the left, the warm kitchen with molecules drawn with long motion tails; on the right, the cold cabinet with short-tailed molecules. In the wall, a tiny trapdoor is held open for a slow molecule entering. Above it, a speed sensor eye looks at the molecule, and a memory tape covered with ones and zeros spills out of a box. Labels name the trapdoor, speed sensor, demon memory and insulated cabinet.",
+      "src": "demon-door.svg"
+    },
+    {
+      "id": "demon-bill",
+      "kind": "steps",
+      "title": "Why the demon pays",
+      "caption": "Watch, sort, remember, erase: the last step returns the heat.",
+      "alt": "Four numbered steps along a timeline. Step 1: an eye watches a molecule. Step 2: the door opens for a slow molecule. Step 3: a memory tape fills with ones and zeros. Step 4: an eraser wipes the tape and wavy heat lines flow back into the cabinet, labelled at least kT ln 2 per bit. Below, dates mark Maxwell 1867, Szilard 1929, Landauer 1961, Bennett 1982 and the 2012 experiment that measured the erasure cost.",
+      "src": "demon-bill.svg"
+    }
+  ],
+  "claims": [
+    { "id": "maxwell", "text": "Maxwell's demon is a thought experiment proposed by James Clerk Maxwell in 1867 in which a being sorts fast and slow gas molecules through a door, appearing to defeat the second law of thermodynamics.", "status": "referenced", "confidence": "high", "refs": ["wiki-demon"] },
+    { "id": "resolution", "text": "Szilárd (1929) linked measurement to entropy; Landauer (1961) showed that erasing information is logically irreversible and costs at least k·T·ln 2 of heat per bit; Bennett (1982) argued the demon must eventually erase its memory, so the second law holds.", "status": "referenced", "confidence": "high", "refs": ["wiki-demon"] },
+    { "id": "berut", "text": "In 2012, experiments with a colloidal particle in an optical trap showed the mean heat dissipated by erasing one bit approaches the Landauer bound in the limit of slow erasure cycles.", "status": "referenced", "confidence": "high", "refs": ["berut-2012"] },
+    { "id": "lab-demons", "text": "Laboratory 'demons' exist, such as a light-powered molecular ratchet (2007) and a laser-based one-way wall for atoms (2009), but each relies on an external energy source and does not violate the second law.", "status": "referenced", "confidence": "high", "refs": ["wiki-demon"] },
+    { "id": "nonelectric", "text": "Non-electric evaporative clay coolers already help reduce post-harvest spoilage where electricity is scarce.", "status": "referenced", "confidence": "medium", "refs": ["wiki-potinpot"] }
+  ],
+  "references": [
+    { "id": "wiki-demon", "title": "Maxwell's demon", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Maxwell%27s_demon", "accessed": "2026-12-24" },
+    { "id": "berut-2012", "title": "Experimental verification of Landauer's principle linking information and thermodynamics", "publisher": "Nature", "year": 2012, "url": "https://doi.org/10.1038/nature10872", "accessed": "2026-12-24" },
+    { "id": "wiki-potinpot", "title": "Pot-in-pot refrigerator", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "closed", "reason": "An unpowered sorter would break the second law; the cost of erasing its memory restores it.", "claimIds": ["maxwell", "resolution", "berut"] },
+    "materials": { "state": "ajar", "reason": "Molecular-scale gates have been built in labs, but none at fridge scale or speed.", "claimIds": ["lab-demons"] },
+    "energy": { "state": "closed", "reason": "Every real demon needs an energy input at least as large as the entropy it removes.", "claimIds": ["resolution", "lab-demons"] },
+    "safety": { "state": "unassessed", "reason": "Nothing to make safe until the physics allows it.", "claimIds": [] },
+    "cost": { "state": "unassessed", "reason": "Not meaningful for a device that cannot work as described.", "claimIds": [] },
+    "ethics": { "state": "open", "reason": "The goal, cold storage without power, is good; it is better pursued with sweating pots and solar fridges.", "claimIds": ["nonelectric"] }
+  },
+  "derivedClass": "violates-known-constraints",
+  "complexity": "extreme",
+  "limitations": [
+    "As described, it conflicts with the second law of thermodynamics.",
+    "Some philosophers (Earman and Norton) argue the standard resolution partly assumes the second law; no experiment has shown a violation.",
+    "Even the powered lab demons move vanishingly small amounts of heat."
+  ],
+  "trl": [
+    { "component": "Landauer erasure cost, measured", "level": 4, "note": "Laboratory physics experiment, not a component.", "claimIds": ["berut"] },
+    { "component": "Powered molecular sorters", "level": 3, "note": "Proof-of-concept lab devices.", "claimIds": ["lab-demons"] },
+    { "component": "Unpowered demon fridge", "level": 1, "note": "Thought experiment; refuted as a free-energy device.", "claimIds": ["resolution"] }
+  ],
+  "energyBudget": {
+    "title": "The demon's paperwork",
+    "question": "How does the minimum cost of one remembered decision compare with the heat one sorted molecule carries?",
+    "inputs": [
+      { "key": "kB", "label": "Boltzmann constant", "unit": "J/K", "value": 1.380649e-23, "assumption": "Exact SI value." },
+      { "key": "T", "label": "Kitchen temperature", "unit": "K", "value": 303, "min": 273, "max": 323, "step": 1, "assumption": "30 °C." },
+      { "key": "bits", "label": "Bits recorded per sorted molecule", "unit": "bit", "value": 1, "min": 1, "max": 10, "step": 1, "assumption": "At least one yes/no decision per molecule." },
+      { "key": "dE_kT", "label": "Energy difference moved per sorted molecule", "unit": "× kT", "value": 0.5, "min": 0.1, "max": 3, "step": 0.1, "assumption": "Order of kT: the typical difference between a fast and a slow molecule." }
+    ],
+    "outputs": [
+      { "key": "erase_J", "label": "Minimum erasure heat per molecule", "unit": "J", "expr": "bits * kB * T * 0.6931" },
+      { "key": "moved_J", "label": "Heat moved per molecule", "unit": "J", "expr": "dE_kT * kB * T" },
+      { "key": "ratio", "label": "Erasure cost ÷ heat moved", "unit": "×", "expr": "erase_J / moved_J", "digits": 2 }
+    ],
+    "conclusion": "The demon's minimum paperwork costs about the same as the heat it moves, molecule by molecule. A careful entropy accounting shows it can never come out ahead; the fridge always needs a plug, a sun or a sweating pot."
+  },
+  "art": {
+    "palette": { "bg": "#1d1b2f", "ink": "#ece6ff", "accent": "#8fd0ff", "accent2": "#ff7a6b" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "molecules",
+    "layout": "timeline"
+  },
+  "relatives": [
+    { "title": "Bérut et al. (2012)", "url": "https://doi.org/10.1038/nature10872", "note": "Measured the heat cost of forgetting one bit.", "kind": "paper" },
+    { "title": "Maxwell's demon", "url": "https://en.wikipedia.org/wiki/Maxwell%27s_demon", "note": "150 years of arguments, with lab demons that all need power.", "kind": "history" },
+    { "title": "Pot-in-pot refrigerator", "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator", "note": "The nearest unpowered fridge that actually works: it is paid by dry air.", "kind": "product" }
+  ],
+  "smallestExperiment": "Do the demon's job by hand: put 40 red (fast) and 40 blue (slow) counters in two boxes, sort them one at a time through a 'door', and write down every decision on paper. Count the decisions, then ask what it costs to erase the page. A classroom game, not a fridge.",
+  "concepts": ["Maxwell's demon", "Landauer principle"],
+  "wikipedia": ["Maxwell's_demon", "Landauer's_principle", "Second_law_of_thermodynamics"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

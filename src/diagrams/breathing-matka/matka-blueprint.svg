@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd" role="img" aria-labelledby="breathing-matka-matka-blueprint-t breathing-matka-matka-blueprint-d" data-card="breathing-matka">
+<title id="breathing-matka-matka-blueprint-t">Breathing Matka: blueprint section</title>
+<desc id="breathing-matka-matka-blueprint-d">Cross section of a round clay pot on a slatted stand, covered with a jute jacket fed by a drip ring with wicks at the neck. A wide white hood on legs shades it with open sides. Arrows show dry air entering from the sides and below; wavy arrows show heat leaving with evaporating water. Labels name each part.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/><path class="th" d="M8 468H792M560 468V492"/><text class="sm mt" x="18" y="487">GATECARD · EDITORIAL DEMO</text><text class="lb" x="260" y="487">BREATHING MATKA · SECTION A-A</text><text class="sm mt" x="580" y="487">NOT TO SCALE · SHEET 1/2</text>
+<text class="hd" x="30" y="44">SECTION A-A</text>
+<path class="ctr" d="M330 70V450"/>
+<g id="breathing-matka-hood" class="part" data-part="Shade hood"><path class="hv fbg" d="M160 120Q330 60 500 120Z"/><path class="ln" d="M180 120V240M480 120V240"/><path class="th" d="M500 110L560 90H580"/><text class="lb" x="584" y="94">SHADE HOOD</text><text class="sm mt" x="584" y="110">white, open sides</text></g>
+<g id="breathing-matka-ring" class="part" data-part="Drip ring"><rect class="ln fwt" x="270" y="160" width="120" height="16" rx="8"/><path class="th wat" d="M280 176q-10 20-24 44M380 176q10 20 24 44"/><path class="th" d="M390 168L560 150H580"/><text class="lb" x="584" y="154">DRIP RING</text><text class="sm mt" x="584" y="170">with cotton wicks</text></g>
+<g id="breathing-matka-pot" class="part" data-part="Clay pot"><path class="hv" d="M290 190q-100 40-80 140q16 80 120 80q104 0 120-80q20-100-80-140zM290 190v-14M370 190v-14"/><path class="ln fwt" d="M230 300q100 20 200 0q0 80-100 100q-100-20-100-100z"/><path class="hv" d="M430 360h40v10"/><path class="th" d="M450 330L560 300H580"/><text class="lb" x="584" y="304">CLAY POT</text><text class="sm mt" x="584" y="320">unglazed, with tap</text></g>
+<g id="breathing-matka-jacket" class="part" data-part="Jute jacket"><path class="dsh acc" d="M282 200q-106 40-84 136q18 86 132 86q114 0 132-86q22-96-84-136"/><path class="th" d="M200 300L120 290H100"/><text class="lb" x="40" y="280">JUTE JACKET</text><text class="sm mt" x="40" y="264">evenly damp</text></g>
+<g id="breathing-matka-stand" class="part" data-part="Slatted stand"><path class="hv" d="M220 430h220M230 430v24M430 430v24"/><path class="th" d="M250 430v-6M290 430v-6M330 430v-6M370 430v-6M410 430v-6"/><path class="th" d="M440 440L560 420H580"/><text class="lb" x="584" y="424">SLATTED STAND</text></g>
+<path class="ln acc" d="M60 200h80M128 192l12 8l-12 8M60 446h120M168 438l12 8l-12 8"/><text class="sm" x="40" y="190">dry air in</text>
+<path class="ln sun" d="M180 330q-16-10 0-20q16-10 0-20M480 330q16-10 0-20q-16-10 0-20"/><text class="sm" x="40" y="380">heat leaves with vapour</text>
+</svg>

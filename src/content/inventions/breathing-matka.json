@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "breathing-matka",
+  "title": "The Breathing Matka",
+  "tagline": "The 5,000-year-old clay water pot, given a sweating jacket, a sun hat and a drip ring, so it stays cool all afternoon.",
+  "status": "editorial-demo",
+  "authors": [{ "name": "GateCard editorial desk", "handle": "gatecard-editorial" }],
+  "license": "CC-BY-SA-4.0",
+  "collections": ["climate-inventions", "everyday-life-redesigned"],
+  "tags": ["evaporative cooling", "matka", "clay", "water", "India", "no electricity"],
+  "problem": "A clay matka cools drinking water by letting a little of it seep through the wall and evaporate. It is brilliant, free and ancient, but it has quirks: the wall dries out on the sunny side, the pot sits on a floor with no air moving under it, and by late afternoon, when people are thirstiest, the water is often lukewarm.\n\nFridges cost money and electricity that many households ration. Can the matka itself be tuned?",
+  "users": ["Households without a fridge or with unreliable power", "Roadside water stalls (pyaus) and bus stands", "Schools and clinics in hot, dry districts", "Anyone who prefers matka water to fridge water"],
+  "principle": "Evaporation steals heat. Every gram of water that evaporates from the pot's surface carries away a large amount of heat, and the water inside can cool towards the wet-bulb temperature of the air, which in dry heat can be far below the air temperature.\n\nThe Breathing Matka adds three cheap things to a standard pot. A jute jacket wicks water evenly over the whole outer surface, fed by a drip ring at the neck, so no side ever dries. A wide, white, ventilated hood shades the pot from sun and from hot walls while letting air through. A slatted stand lifts the pot so air flows underneath, carrying away the humid layer that otherwise smothers evaporation.\n\nIt adds no power and no moving parts. Its honest limit is humidity: evaporative cooling works best in dry air and poorly in humid air, so it shines in Rajasthan's May and fades in Mumbai's July.",
+  "components": [
+    { "name": "Clay pot", "material": "Unglazed terracotta matka with a brass or food-grade tap", "role": "Holds the drinking water and lets a little seep outwards" },
+    { "name": "Jute jacket", "material": "Loose-weave jute or cotton sleeve, removable and washable", "role": "Spreads water evenly over the outer surface to evaporate" },
+    { "name": "Drip ring", "material": "Clay or steel ring reservoir with cotton wicks", "role": "Feeds the jacket slowly from the top" },
+    { "name": "Shade hood", "material": "White-painted cane or tin hood on legs, open at the sides", "role": "Blocks sun and hot-wall radiation while letting air pass" },
+    { "name": "Slatted stand", "material": "Wood, bamboo or steel stand with open slats", "role": "Lets air flow under and around the pot" }
+  ],
+  "steps": [
+    { "title": "Fill", "text": "Fill the pot with drinking water and pour a glass or two into the drip ring." },
+    { "title": "Wick", "text": "Cotton wicks carry water from the ring onto the jute jacket, which stays evenly damp." },
+    { "title": "Evaporate", "text": "Dry air flows through the hood and under the stand, evaporating water from the jacket and pot wall." },
+    { "title": "Cool", "text": "Each gram evaporated takes heat from the pot; the water inside drifts down towards the wet-bulb temperature." }
+  ],
+  "diagrams": [
+    {
+      "id": "matka-blueprint",
+      "kind": "labelled",
+      "title": "Blueprint of the upgraded pot",
+      "caption": "Section through pot, jacket, drip ring, hood and stand. Arrows show air and heat. Not to scale.",
+      "alt": "A blueprint-style cross section of a round clay pot on a slatted stand. A loose jute jacket covers the outside. At the neck, a ring reservoir drips water into the jacket through wicks. Above, a wide white hood on thin legs shades the pot while open sides let air through. Arrows show dry air entering from the sides and under the stand, and wavy arrows show heat leaving with the evaporating water. Labels name each part.",
+      "src": "matka-blueprint.svg"
+    },
+    {
+      "id": "matka-steps",
+      "kind": "steps",
+      "title": "Four steps to cold water",
+      "caption": "Fill, wick, evaporate, cool. The last panel shows why humid days are weaker.",
+      "alt": "Four numbered panels. One: a jug fills the pot and the drip ring. Two: droplets run down wicks into the jacket. Three: wavy evaporation lines rise from the jacket as air arrows pass. Four: a thermometer inside the pot drops; a small inset shows a humid cloud with fewer evaporation lines and a smaller drop.",
+      "src": "matka-steps.svg"
+    }
+  ],
+  "claims": [
+    { "id": "potinpot", "text": "Pot-in-pot and clay-pot coolers are non-electric evaporative cooling devices; evaporation of the outer water draws heat from the inner contents.", "status": "referenced", "confidence": "high", "refs": ["wiki-potinpot"] },
+    { "id": "matka-history", "text": "In the Indian subcontinent, clay pots called ghara, matka and surahi are used daily to cool water, and similar pots from around 3000 BC in the Indus Valley were likely used for cooling and storing water.", "status": "referenced", "confidence": "medium", "refs": ["wiki-potinpot"] },
+    { "id": "wetbulb", "text": "Evaporative cooling can bring contents towards the wet-bulb temperature, but performs poorly in high humidity; clay coolers work best below about 40% relative humidity with daily highs above 25 °C.", "status": "referenced", "confidence": "high", "refs": ["wiki-potinpot", "wiki-evap-cooler"] },
+    { "id": "jacket-gain", "text": "An evenly wetted jacket, shade from sun and airflow under the pot will cool the water faster and further than a bare pot on the floor; the size of the gain has not been measured for this design.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "hygiene", "text": "A damp jute jacket can grow mould unless it is washed and dried regularly; the drinking water inside is separated from it by the pot wall.", "status": "unverified-hypothesis", "confidence": "medium", "refs": [] },
+    { "id": "cheap", "text": "Every part is made from materials already sold in Indian markets for a small fraction of a fridge's price.", "status": "unverified-hypothesis", "confidence": "high", "refs": [] }
+  ],
+  "references": [
+    { "id": "wiki-potinpot", "title": "Pot-in-pot refrigerator", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator", "accessed": "2026-12-24" },
+    { "id": "wiki-evap-cooler", "title": "Evaporative cooler", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Evaporative_cooler", "accessed": "2026-12-24" }
+  ],
+  "gates": {
+    "physics": { "state": "open", "reason": "Evaporative cooling of clay pots is millennia-old, well-understood physics.", "claimIds": ["potinpot", "matka-history"] },
+    "materials": { "state": "open", "reason": "Terracotta, jute, cane and wood are everywhere.", "claimIds": ["cheap"] },
+    "energy": { "state": "open", "reason": "No power: the sun-dried air does the work, a cupful of evaporated water per pot.", "claimIds": ["wetbulb"] },
+    "safety": { "state": "ajar", "reason": "The jacket must be washed and dried often enough to stay free of mould.", "claimIds": ["hygiene"] },
+    "cost": { "state": "open", "reason": "A few market-bought parts around a pot people already own.", "claimIds": ["cheap"] },
+    "ethics": { "state": "open", "reason": "Cold water without electricity, for those who can least afford a fridge.", "claimIds": ["potinpot"] }
+  },
+  "derivedClass": "engineering-extrapolation",
+  "complexity": "low",
+  "limitations": [
+    "Weak in humid monsoon weather, exactly when the air is wettest.",
+    "Uses water: a cup or so a day per pot, more in very dry heat.",
+    "The improvement over a bare matka is a hypothesis until someone measures it side by side."
+  ],
+  "trl": [
+    { "component": "Clay pot evaporative cooling", "level": 9, "note": "In daily use for thousands of years.", "claimIds": ["matka-history"] },
+    { "component": "Jacket, drip ring, hood and stand together", "level": 2, "note": "Editorial concept; each part is ordinary, the combination is untested.", "claimIds": ["jacket-gain"] }
+  ],
+  "energyBudget": {
+    "title": "Water budget for cold water",
+    "question": "How much water must evaporate to cool a full matka by a given amount?",
+    "inputs": [
+      { "key": "litres", "label": "Water in the pot", "unit": "L", "value": 12, "min": 2, "max": 30, "step": 1, "assumption": "A large household matka." },
+      { "key": "dT", "label": "Cooling wanted", "unit": "°C", "value": 10, "min": 1, "max": 20, "step": 1, "assumption": "Plausible only in dry heat, where the wet-bulb temperature is far below air temperature." },
+      { "key": "cp", "label": "Specific heat of water", "unit": "kJ/kg·K", "value": 4.19, "assumption": "Textbook value." },
+      { "key": "latent", "label": "Heat taken by evaporating 1 kg of water", "unit": "kJ/kg", "value": 2440, "assumption": "Textbook latent heat of water near room temperature." },
+      { "key": "leak_x", "label": "Extra losses (heat leaking back in)", "unit": "×", "value": 3, "min": 1, "max": 10, "step": 0.5, "assumption": "Over a day the pot keeps absorbing heat from warm air; a guess." }
+    ],
+    "outputs": [
+      { "key": "heat_kj", "label": "Heat to remove once", "unit": "kJ", "expr": "litres * cp * dT" },
+      { "key": "evap_l", "label": "Water evaporated, ideal", "unit": "L", "expr": "heat_kj / latent", "digits": 2 },
+      { "key": "evap_day", "label": "Water evaporated per day with losses", "unit": "L", "expr": "evap_l * leak_x", "digits": 2 }
+    ],
+    "conclusion": "Cooling 12 litres by 10 °C costs only about a fifth of a litre of evaporated water; even with heat leaking back in all day it is well under a couple of litres. The air's dryness, not the water, sets the limit."
+  },
+  "art": {
+    "palette": { "bg": "#f3e6d8", "ink": "#3b2216", "accent": "#b5562f", "accent2": "#3f7f8c" },
+    "pattern": "pattern.svg",
+    "hero": "hero.svg",
+    "motif": "clay",
+    "layout": "blueprint"
+  },
+  "relatives": [
+    { "title": "Zeer / pot-in-pot cooler (Mohammed Bah Abba, Nigeria)", "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator", "note": "Two nested pots with wet sand between; won a Rolex Award for Enterprise in 2001.", "kind": "product" },
+    { "title": "Evaporative cooler (desert cooler)", "url": "https://en.wikipedia.org/wiki/Evaporative_cooler", "note": "The same physics, scaled up with a fan, in millions of Indian homes.", "kind": "product" }
+  ],
+  "smallestExperiment": "Buy two identical matkas. Leave one bare on the floor; give the other a damp jute sleeve, a cardboard-and-white-paint hood and a brick-and-slat stand. Log water temperature in both every hour for a week, along with air temperature and humidity.",
+  "concepts": ["clay pot evaporative cooling", "wet bulb temperature evaporative cooler"],
+  "wikipedia": ["Pot-in-pot_refrigerator", "Evaporative_cooler", "Wet-bulb_temperature"],
+  "lineage": {},
+  "version": 1,
+  "versions": [{ "version": 1, "date": "2026-12-24", "summary": "First editorial version." }],
+  "created": "2026-12-24",
+  "updated": "2026-12-24"
+}

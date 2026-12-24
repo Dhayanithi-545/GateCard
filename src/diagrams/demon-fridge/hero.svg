@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" class="gcd gcd-hero" role="img" aria-labelledby="demon-fridge-hero-t demon-fridge-hero-d" data-card="demon-fridge">
+<title id="demon-fridge-hero-t">Demon Fridge: the tired little doorkeeper</title>
+<desc id="demon-fridge-hero-d">A plug-less fridge with its door ajar. Inside the wall sits a tiny horned doorkeeper with a monocle, holding a minuscule door open for a slow, sleepy blue molecule while shooing away a zooming red one. Behind the demon, an enormous paper scroll of ones and zeros piles up to the ceiling and spills across the floor. A sign on the fridge reads NO PLUG NEEDED, with a big question mark stamped over it.</desc>
+<style>.gcd{color:var(--d-ink,currentColor)}
+.gcd text{fill:currentColor;font-size:12px}
+.gcd .ln,.gcd .hv,.gcd .th,.gcd .dsh,.gcd .ctr{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.gcd .ln{stroke-width:1.5}.gcd .hv{stroke-width:2.25}.gcd .th{stroke-width:.85}.gcd .dsh{stroke-width:1.1;stroke-dasharray:5 4}.gcd .ctr{stroke-width:.85;stroke-dasharray:14 3 2 3;stroke:var(--d-line,currentColor)}
+.gcd .ft{fill:var(--d-fill,none)}.gcd .fm{fill:currentColor;fill-opacity:.22}.gcd .fs{fill:currentColor}.gcd .fp{fill:var(--d-fill,none)}
+.gcd .acc{stroke:var(--d-accent,currentColor)}.gcd .wat{stroke:var(--d-cool,currentColor)}.gcd .sun{stroke:var(--d-hot,currentColor)}.gcd .mut{stroke:var(--d-line,currentColor)}
+.gcd .facc{fill:var(--d-accent,currentColor)}.gcd .fwat{fill:var(--d-cool,currentColor)}.gcd .fsun{fill:var(--d-hot,currentColor)}.gcd .fwt{fill:var(--d-cool,currentColor);fill-opacity:.25}
+.gcd text.sm{font-size:12px}.gcd text.lb{font-size:13px;font-weight:600;letter-spacing:.03em}.gcd text.hd{font-size:14px;font-weight:700;letter-spacing:.07em}
+.gcd text.mt{fill:var(--d-line,currentColor)}.gcd text.ta{fill:var(--d-accent,currentColor)}.gcd text.tw{fill:var(--d-cool,currentColor)}.gcd text.th2{fill:var(--d-hot,currentColor)}.gcd text.bn{font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:central}
+.gcd text.xl{font-size:22px;font-weight:700;letter-spacing:.04em}.gcd text.xxl{font-size:34px;font-weight:700;letter-spacing:.02em}.gcd .fh{fill:var(--d-hot,currentColor);fill-opacity:.25}.gcd .fa{fill:var(--d-accent,currentColor);fill-opacity:.25}.gcd .fbg{fill:var(--d-fill,none)}</style>
+<rect class="th" x="8" y="8" width="784" height="484"/>
+<g id="demon-fridge-hero-fridge"><rect class="hv" x="420" y="60" width="280" height="400" rx="16"/><path class="hv" d="M420 200H700"/><path class="hv" d="M440 120v40M440 240v80"/><path class="ln dsh" d="M700 300q50 10 60 50"/></g>
+<rect class="ln fa" x="540" y="300" width="80" height="24" rx="4"/><text class="sm" x="546" y="316">NO PLUG</text><text class="xxl th2" x="620" y="330">?</text>
+<g id="demon-fridge-hero-demon"><circle class="hv fbg" cx="300" cy="260" r="40"/><path class="ln" d="M272 228l-10-26l22 16M328 228l10-26l-22 16"/><circle class="ln" cx="316" cy="254" r="9"/><circle class="fs" cx="316" cy="254" r="2.5"/><circle class="fs" cx="286" cy="254" r="2.5"/><path class="ln" d="M286 278q14 8 28 0"/><path class="th" d="M325 254l16 30"/><path class="hv" d="M300 300v70M300 330l-30 20M300 330l40-10M300 370l-20 40M300 370l20 40"/><path class="ln" d="M300 380q-50 20-40 60l10-6"/></g>
+<rect class="hv" x="340" y="300" width="12" height="40"/>
+<path class="ln" d="M352 320l30 -14"/>
+<circle class="fwat" cx="390" cy="320" r="10"/><path class="th wat" d="M380 320h-8"/><path class="ln" d="M386 318h4M394 318h0"/>
+<circle class="fsun" cx="200" cy="150" r="10"/><path class="ln sun" d="M190 150H110M192 142H130M192 158H140"/>
+<path class="ln" d="M250 170q-10-10-20 0"/><text class="lb" x="120" y="120">NOT YOU, SPEEDY</text>
+<g id="demon-fridge-hero-scroll"><path class="ln" d="M60 460q30-40 0-80q30-40 0-80q30-40 0-80q30-40 0-80"/><path class="ln" d="M60 460H380"/><text class="sm mt" x="80" y="440">0110100111010</text><text class="sm mt" x="80" y="400">1001011100101</text><text class="sm mt" x="80" y="360">0101110010110</text><text class="sm mt" x="150" y="480">1101001010</text></g>
+<text class="xl" x="40" y="56">SORTING IS EASY. FORGETTING COSTS.</text>
+</svg>
