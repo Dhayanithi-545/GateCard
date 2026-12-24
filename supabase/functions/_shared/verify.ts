@@ -46,7 +46,7 @@ export function numberAppears(text: string, value: number, relTol = 0.005): bool
 }
 
 function words(s: string): string[] {
-  return normText(s).replace(/[^\p{L}\p{N}.%₹\- ]+/gu, " ").split(" ").filter(Boolean);
+  return normText(s).replace(/[^\p{L}\p{N}.%₹ ]+/gu, " ").split(" ").filter(Boolean);
 }
 
 /**

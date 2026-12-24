@@ -16,18 +16,18 @@ function quantile(sorted: number[], q: number): number {
 
 /**
  * Drop outliers: first anything outside [median/5, median*5] (accessories, bulk
- * lots), then Tukey fences (1.5 x IQR) when there are at least 4 prices.
+ * lots), then Tukey "far out" fences (3 x IQR) when there are at least 8 prices.
  */
 export function dropOutliers(prices: number[]): number[] {
   const s = prices.filter((p) => Number.isFinite(p) && p > 0).sort((a, b) => a - b);
   if (s.length < 3) return s;
   const m = median(s);
   let kept = s.filter((p) => p >= m / 5 && p <= m * 5);
-  if (kept.length >= 4) {
+  if (kept.length >= 8) {
     const q1 = quantile(kept, 0.25);
     const q3 = quantile(kept, 0.75);
     const iqr = q3 - q1;
-    kept = kept.filter((p) => p >= q1 - 1.5 * iqr && p <= q3 + 1.5 * iqr);
+    kept = kept.filter((p) => p >= q1 - 3 * iqr && p <= q3 + 3 * iqr);
   }
   return kept;
 }
